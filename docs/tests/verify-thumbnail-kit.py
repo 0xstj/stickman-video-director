@@ -87,7 +87,6 @@ roadmap_labels = {
 }
 for locale, roadmap in roadmap_labels.items():
     filename = 'README.md' if locale == 'en' else f'docs/i18n/README.{locale}.md'
-    prefix = '' if locale == 'en' else '../../'
     text = (root / filename).read_text()
     assert text.count(start) == text.count(end) == 1, filename
     finishing_link = text.split('</div>', 1)[1].split('<a id="style-gallery"></a>', 1)[0]
@@ -100,8 +99,8 @@ for locale, roadmap in roadmap_labels.items():
     button = f"assets/readme/thumbnails/browse-{'zh' if lang == 'zh' else locale}.svg"
     assert (root / button).is_file(), filename
     assert re.findall(r'<img src="([^"]+)"', localized) == [
-        prefix + image_paths[ids.index(code)] for code in featured
-    ] + [prefix + button], filename
+        pages + Path(image_paths[ids.index(code)]).name for code in featured
+    ] + [pages + Path(button).name], filename
     assert "B8 × T01" not in localized and "B8 × T18" not in localized, filename
     assert finishing_link.count("B8 × T05 × B7") == 1, filename
     assert len(re.findall(r'^- \*\*([^*]+)\*\*:', localized, re.M)) == 5, filename

@@ -210,8 +210,8 @@ for name in selected:
     assert expected_nav in text, (name, "navigation order and active language")
     assert text.count("[**") == 1, (name, "one active language")
     assert "FR（待同步）" not in text
-    button = "assets/readme/thumbnails/browse-" + ("zh" if active == "zh-CN" else active) + ".svg"
-    assert images(text) == [button if u == "assets/readme/thumbnails/browse-zh.svg" else u for u in expected_images], (name, "pinned images and order")
+    button = "https://doorlessai.github.io/stickman-video-director/thumbnails/browse-" + ("zh" if active == "zh-CN" else active) + ".svg"
+    assert images(text) == [button if u == "https://doorlessai.github.io/stickman-video-director/thumbnails/browse-zh.svg" else u for u in expected_images], (name, "pinned images and order")
     localized_anchors = expected_anchors.copy()
     assert anchors(text) == localized_anchors, (name, "shared anchors and section order")
     h2_headings = re.findall(r"^## (.+)$", text, re.M)

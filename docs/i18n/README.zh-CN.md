@@ -776,18 +776,18 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 <table width="100%">
   <tr>
-    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T03"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T03.jpg" alt="A3 × T03 · THE FIRST JOB" width="320"></a><br><b>A3</b> × T03</td>
-    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T05"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T05.jpg" alt="A5 × T05 · SAMURAI PAY TAXES?!" width="320"></a><br><b>A5</b> × T05</td>
-    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T10"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T10.jpg" alt="A10 × T10 · OPEN FOR SPRING" width="320"></a><br><b>A10</b> × T10</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T03"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T03.jpg" alt="A3 × T03 · THE FIRST JOB" width="320"></a><br><b>A3</b> × T03</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T05"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T05.jpg" alt="A5 × T05 · SAMURAI PAY TAXES?!" width="320"></a><br><b>A5</b> × T05</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T10"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T10.jpg" alt="A10 × T10 · OPEN FOR SPRING" width="320"></a><br><b>A10</b> × T10</td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T11"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T11.jpg" alt="B1 × T11 · NO CAMERA. NOW WHAT?" width="320"></a><br><b>B1</b> × T11</td>
-    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T15"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T15.jpg" alt="B5 × T15 · STOP FACE DRIFT" width="320"></a><br><b>B5</b> × T15</td>
-    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T17"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T17.jpg" alt="B7 × T17 · LAST CHANCE!" width="320"></a><br><b>B7</b> × T17</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T11"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T11.jpg" alt="B1 × T11 · NO CAMERA. NOW WHAT?" width="320"></a><br><b>B1</b> × T11</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T15"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T15.jpg" alt="B5 × T15 · STOP FACE DRIFT" width="320"></a><br><b>B5</b> × T15</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh/T17"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T17.jpg" alt="B7 × T17 · LAST CHANCE!" width="320"></a><br><b>B7</b> × T17</td>
   </tr>
 </table>
 
-<p align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh"><img src="../../assets/readme/thumbnails/browse-zh.svg" width="234" alt="浏览全部 20 款模板"></a></p>
+<p align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/browse-zh.svg" width="234" alt="浏览全部 20 款模板"></a></p>
 
 ### 工具包包含：
 
