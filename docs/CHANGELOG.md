@@ -6,6 +6,10 @@
 >
 > Older entries keep the mode names used at the time: **A · Director** is now **A · Model Engine**, and **B · Autopilot** is now **B · Code Engine**.
 
+## 2026-12-20 — Arabic README (docs)
+
+- Added `docs/i18n/README.ar-EG.md`, an Arabic (Modern Standard Arabic) translation of the README, and an Arabic `browse-ar-EG.svg` gallery button. The language navigation in all 11 READMEs now includes Arabic, the catalog table in `references/getting-started.md` routes `ar` to it, and the README checks (`verify-localized-readmes.py`, `verify-thumbnail-kit.py`, `verify-first-use-guidance.py`) cover the new locale. Docs only; no code changed.
+
 ## 2026-12-20 · YouTube thumbnails, voice selection and compatibility
 
 - Choose from 20 thumbnail layouts. Open one of six examples in the README or browse the gallery to copy a Skill request or an image prompt. Keep the video’s art by default, use the example’s art, or choose another A/B style for the thumbnail alone.

@@ -83,12 +83,12 @@ for image_path in image_paths:
 roadmap_labels = {
     'en': 'Roadmap', 'zh-CN': '路线图', 'ja': 'ロードマップ', 'ko': '로드맵',
     'fr': 'Roadmap', 'pt-BR': 'Roadmap',
-    'tr': 'Yol Haritası', 'id': 'Roadmap', 'es': 'Hoja de ruta',
+    'tr': 'Yol Haritası', 'id': 'Roadmap', 'es': 'Hoja de ruta', 'ar-EG': 'خريطة الطريق',
 }
 kit_labels = {
     'en': 'Thumbnail', 'zh-CN': '视频发布包', 'ja': 'サムネイル', 'ko': '썸네일',
     'fr': 'Miniatures', 'pt-BR': 'Miniaturas', 'tr': 'Küçük resim',
-    'id': 'Thumbnail', 'es': 'Miniaturas',
+    'id': 'Thumbnail', 'es': 'Miniaturas', 'ar-EG': 'الصور المصغرة',
 }
 for locale, roadmap in roadmap_labels.items():
     filename = 'README.md' if locale == 'en' else f'docs/i18n/README.{locale}.md'
