@@ -115,7 +115,12 @@ for locale, roadmap in roadmap_labels.items():
     assert all(token in prompt[0] for token in ('16:9', '1', '5', 'YouTube')), filename
     assert all(token in localized for token in ('YouTube Studio', 'SEO', 'Content-ID', 'TikTok')), filename
     nav = next(line for line in text.splitlines() if '](#quick-start)' in line and '](#faq)' in line)
-    assert nav.count('[Thumbnail](#thumbnail-publishing-kit)') == 1, filename
+    kit_label = '视频发布包' if locale == 'zh-CN' else 'Thumbnail'
+    assert nav.count(f'[{kit_label}](#thumbnail-publishing-kit)') == 1, filename
+    if locale == 'zh-CN':
+        assert '## 🎯 YouTube 视频发布包' in localized, filename
+        assert '20 款爆款封面模板' in localized, filename
+        assert '[视频发布包](#thumbnail-publishing-kit)' in finishing_link, filename
     assert text.count('<a id="thumbnail-publishing-kit"></a>') == localized.count('<a id="thumbnail-publishing-kit"></a>') == 1, filename
     targets = re.findall(r'\]\(([^)]+)\)', nav)
     assert targets == ['#quick-start', 'https://x.com/AveryRunsAI/status/2124444676937621723', '#thumbnail-publishing-kit', '#faq', '#road-to-10000-stars--creator-ecosystem', '#community'], (filename, targets)
@@ -124,7 +129,7 @@ for locale, roadmap in roadmap_labels.items():
         assert 'Your video is only as good as the click.' not in localized, filename
         assert '### What the kit delivers:' not in localized, filename
         assert 'A simple question and one clear symbol.' not in localized, filename
-    print(f'{filename}: localized kit, six featured covers and links to all 20 templates, five deliverables, trigger and Thumbnail → FAQ → Roadmap → Community navigation passed.')
+    print(f'{filename}: localized kit, six featured covers and links to all 20 templates, five deliverables, trigger and {kit_label} → FAQ → Roadmap → Community navigation passed.')
 
 # Shared routing must be included in the same installed Skill, not a new mode.
 skill = root / 'skills/directing-stickman-videos'

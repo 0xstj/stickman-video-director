@@ -16,7 +16,7 @@
 
 **告别繁琐动效手搓，不交每月几十刀的软件订阅税。日更内容，轻松无压力。**
 
-[快速上手](#quick-start) · [X 教程](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [常见问题](#faq) · [路线图](#road-to-10000-stars--creator-ecosystem) · [交流社区](#community)
+[快速上手](#quick-start) · [X 教程](https://x.com/AveryRunsAI/status/2124444676937621723) · [视频发布包](#thumbnail-publishing-kit) · [常见问题](#faq) · [路线图](#road-to-10000-stars--creator-ecosystem) · [交流社区](#community)
 
 *⭐ 欢迎点亮 Star，第一时间解锁最新画风与功能更新！*
 
@@ -286,7 +286,7 @@ https://github.com/doorlessai/stickman-video-director
 
 ### Step 3：一键生成封面与发布文案
 
-确认成片满意后，可继续制作[封面与发布工具包](#thumbnail-publishing-kit)，把这句话发给 AI 即可：
+确认成片满意后，可继续制作[视频发布包](#thumbnail-publishing-kit)，把这句话发给 AI 即可：
 
 ```text
 为刚才的视频生成封面与发布文案，沿用已确认的画风。
@@ -770,9 +770,11 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ YouTube 缩略图与发布套件
+## 🎯 YouTube 视频发布包
 
-**画风（A/B）和构图（T）可以自由搭配。** 点击喜欢的封面，换成自己的角色和故事。默认只用构图，画风跟随视频。
+**20 款爆款封面模板**，搭配吸睛标题、视频简介和互动文案，一次搞定视频发布前的准备工作。
+
+点击喜欢的封面，换成自己的角色和故事。默认沿用视频画风，也可以自由搭配画风（A/B）和构图（T）。
 
 <table width="100%">
   <tr>
@@ -789,7 +791,7 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 <p align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#zh"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/browse-zh.svg" width="234" alt="浏览全部 20 款模板"></a></p>
 
-### 工具包包含：
+### 视频发布包里有什么？
 
 - **封面图片**: 1 张匹配已确认角色、画风、配色与核心冲突的 16:9 横版封面。有可用生图工具且所需费用获准后，直接生成图片。
 - **5 个高点击率标题方案**: 兼顾搜索意图、好奇心缺口与广泛的观众吸引力，内置 30 套 [YouTube 标题公式参考库](../../skills/directing-stickman-videos/references/youtube-title-formats.md)。
@@ -797,12 +799,12 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 - **置顶评论互动钩子**: 1 个与视频相关、邀请观众真实交流的问题。
 - **发布前检查清单**: 核对手机端安全区、对比度、内容准确性和素材权利审核状态，不保证通过 Content-ID 或获得平台变现资格。
 
-### 如何触发：
+### 如何生成视频发布包？
 
-你确认成片满意后，AI 助手会询问是否需要这个可选收尾包。同意即可继续，也可以跳过，不影响视频交付，无需复制提示词。你也可以直接说：
+确认成片后，AI 助手会询问你是否需要视频发布包。直接同意即可生成，跳过也不影响视频交付。你也可以这样说：
 
 ```text
-为这个视频生成封面与发布工具包：
+请为刚才的成片生成视频发布包，包含以下内容：
 - 1 张匹配已确认画风的 16:9 横版封面图
 - 5 个 YouTube 标题方案
 - 简介、相关标签，以及有依据时提供的已核实时间戳
