@@ -16,7 +16,7 @@
 
 **面倒な動画編集・アニメ付けは不要。月額50ドルのSaaS税もゼロ。毎日投稿を、もっと楽に。**
 
-[クイックスタート](#quick-start) · [Xのガイド](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [FAQ](#faq) · [ロードマップ](#road-to-10000-stars--creator-ecosystem) · [コミュニティ](#community)
+[クイックスタート](#quick-start) · [Xのガイド](https://x.com/AveryRunsAI/status/2124444676937621723) · [サムネイル](#thumbnail-publishing-kit) · [FAQ](#faq) · [ロードマップ](#road-to-10000-stars--creator-ecosystem) · [コミュニティ](#community)
 
 *⭐ 次のスタイル追加や新機能を見逃さないよう、ぜひ Star をお願いします！*
 
@@ -286,7 +286,7 @@ Code Engine（Bモード）を使って、次のテーマ／記事を魅力的�
 
 ### Step 3：サムネイルと公開用テキストをワンステップで生成
 
-完成動画に納得したら、[サムネイル＆公開キット](#thumbnail-publishing-kit)の制作に進めます。次のひと言をAIに送ってください：
+動画の仕上がりに満足したら、[動画公開キット](#thumbnail-publishing-kit)を作成できます。次のようにAIに依頼してください。
 
 ```text
 今の動画のサムネイルと公開用テキストを、承認済みの画風で作成してください。
@@ -770,9 +770,11 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ YouTube サムネイルと公開キット
+## 🖼️ YouTube 動画公開キット｜サムネイル・タイトル・説明文
 
-**画風（A/B）と構図（T）は自由に組み合わせられます。** 好きなサムネイルを選び、自分の物語に合わせましょう。初期設定では動画の画風を引き継ぎます。
+**20種類のサムネイルテンプレート**から動画に合うものを選びましょう。AIがタイトル案5つと動画の説明文、視聴者に問いかける固定コメントをまとめて作成します。
+
+選んだ構図（T）に動画の画風を合わせます。サムネイルだけ別の画風（A/B）に変えることもできます。
 
 <table width="100%">
   <tr>

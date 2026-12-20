@@ -16,7 +16,7 @@ Guion, voz en off, subtítulos y sonido · 20 estilos probados · Para Claude Co
 
 **Sin After Effects. Sin impuesto SaaS de $50/mes. Publica a diario sin agotarte.**
 
-[Inicio rápido](#quick-start) · [Guía en X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [FAQ](#faq) · [Hoja de ruta](#road-to-10000-stars--creator-ecosystem) · [Comunidad](#community)
+[Inicio rápido](#quick-start) · [Guía en X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Miniaturas](#thumbnail-publishing-kit) · [FAQ](#faq) · [Hoja de ruta](#road-to-10000-stars--creator-ecosystem) · [Comunidad](#community)
 
 *⭐ Dale una estrella al proyecto para no perderte los próximos estilos y novedades.*
 
@@ -286,7 +286,7 @@ Cuando apruebe ambos, prepara automáticamente todos los recursos, escribe el c�
 
 ### Step 3: Crea una miniatura, un título y una descripción
 
-Cuando estés contento con el video terminado, continúa con el [Kit de miniaturas y publicación](#thumbnail-publishing-kit). Envía esto a tu agente:
+Cuando estés conforme con el video, puedes preparar el [kit para YouTube](#thumbnail-publishing-kit). Pídeselo a tu asistente con este mensaje.
 
 ```text
 Crea una miniatura, un título, una descripción y un comentario fijado para el video que acabamos de hacer, con el estilo visual aprobado.
@@ -769,9 +769,11 @@ Nuevos estilos de Code Engine y animaciones procedurales están en preparación.
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ Miniaturas de YouTube y kit de publicación
+## 🖼️ Kit para YouTube · Miniaturas, títulos y descripciones
 
-**Combina cualquier estilo visual (A/B) con cualquier composición (T).** Elige una miniatura y adáptala a tu historia. Por defecto se conserva el estilo del vídeo.
+Elige una de las **20 plantillas de miniaturas**. La IA te propone cinco títulos, redacta la descripción del video y sugiere una pregunta para iniciar la conversación en un comentario fijado.
+
+La miniatura combina la composición (T) que elijas con el estilo de tu video. Si prefieres otro estilo (A/B), puedes aplicarlo solo a la miniatura.
 
 <table width="100%">
   <tr>

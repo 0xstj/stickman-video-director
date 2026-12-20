@@ -85,6 +85,11 @@ roadmap_labels = {
     'fr': 'Roadmap', 'pt-BR': 'Roadmap',
     'tr': 'Yol Haritası', 'id': 'Roadmap', 'es': 'Hoja de ruta',
 }
+kit_labels = {
+    'en': 'Thumbnail', 'zh-CN': '视频发布包', 'ja': 'サムネイル', 'ko': '썸네일',
+    'fr': 'Miniatures', 'pt-BR': 'Miniaturas', 'tr': 'Küçük resim',
+    'id': 'Thumbnail', 'es': 'Miniaturas',
+}
 for locale, roadmap in roadmap_labels.items():
     filename = 'README.md' if locale == 'en' else f'docs/i18n/README.{locale}.md'
     text = (root / filename).read_text()
@@ -115,8 +120,13 @@ for locale, roadmap in roadmap_labels.items():
     assert all(token in prompt[0] for token in ('16:9', '1', '5', 'YouTube')), filename
     assert all(token in localized for token in ('YouTube Studio', 'SEO', 'Content-ID', 'TikTok')), filename
     nav = next(line for line in text.splitlines() if '](#quick-start)' in line and '](#faq)' in line)
-    kit_label = '视频发布包' if locale == 'zh-CN' else 'Thumbnail'
+    kit_label = kit_labels[locale]
     assert nav.count(f'[{kit_label}](#thumbnail-publishing-kit)') == 1, filename
+    if locale not in ('en', 'zh-CN'):
+        intro = localized.split('<table', 1)[0]
+        heading = re.search(r'^## 🖼️ (.+)$', intro, re.M)
+        assert heading and 'YouTube' in heading[1] and kit_label in heading[1], filename
+        assert all(token in intro for token in ('20', 'A/B', '(T)' if locale != 'ja' else '（T）')), filename
     if locale == 'zh-CN':
         assert '## 🎯 YouTube 视频发布包' in localized, filename
         assert '20 款爆款封面模板' in localized, filename

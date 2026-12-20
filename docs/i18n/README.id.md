@@ -286,7 +286,7 @@ setelah disetujui, selesaikan seluruh persiapan aset, penulisan kode, dan render
 
 ### Step 3: Buat thumbnail dan teks publikasi dengan satu permintaan
 
-Setelah puas dengan video akhirnya, Anda dapat melanjutkan pembuatan [paket thumbnail dan publikasi](#thumbnail-publishing-kit). Cukup kirim kalimat berikut ke AI:
+Setelah menyetujui hasil akhir video, Anda bisa menyiapkan [paket publikasi YouTube](#thumbnail-publishing-kit). Kirim pesan berikut kepada asisten AI Anda.
 
 ```text
 Buat thumbnail dan teks publikasi untuk video tadi dengan mempertahankan gaya visual yang sudah disetujui.
@@ -770,9 +770,11 @@ Gaya Code Engine dan animasi berbasis kode yang baru sedang disiapkan. [Beri Sta
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ Thumbnail YouTube dan Paket Publikasi
+## 🖼️ Paket Publikasi YouTube · Thumbnail, Judul, dan Deskripsi
 
-**Padukan gaya visual (A/B) dan tata letak (T) sesuka Anda.** Pilih thumbnail dan sesuaikan dengan cerita Anda. Secara default, thumbnail mengikuti gaya video.
+Pilih salah satu dari **20 templat thumbnail**. AI menyiapkan lima pilihan judul, deskripsi video, dan pertanyaan yang bisa Anda sematkan di kolom komentar untuk mengajak penonton berdiskusi.
+
+Thumbnail menggunakan tata letak (T) pilihan Anda dan mengikuti gaya visual video. Anda juga bisa memilih gaya lain (A/B) khusus untuk thumbnail.
 
 <table width="100%">
   <tr>

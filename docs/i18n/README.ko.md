@@ -16,7 +16,7 @@
 
 **복잡한 모션 그래픽 작업 불필요. 매달 50달러의 SaaS 구독료도 제로. 지치지 않고 매일 업로드.**
 
-[빠른 시작](#quick-start) · [X 가이드](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [FAQ](#faq) · [로드맵](#road-to-10000-stars--creator-ecosystem) · [커뮤니티](#community)
+[빠른 시작](#quick-start) · [X 가이드](https://x.com/AveryRunsAI/status/2124444676937621723) · [썸네일](#thumbnail-publishing-kit) · [FAQ](#faq) · [로드맵](#road-to-10000-stars--creator-ecosystem) · [커뮤니티](#community)
 
 *⭐ 저장소를 Star하고 다음 스타일 업데이트와 새로운 기능을 가장 먼저 확인하세요.*
 
@@ -286,7 +286,7 @@ Code Engine(B 모드)을 사용해 다음 주제/글을 흥미로운 스틱맨 �
 
 ### Step 3: 썸네일과 게시용 문구를 한 번에 생성
 
-완성 영상이 만족스럽다면 [썸네일 & 게시 키트](#thumbnail-publishing-kit)을 이어서 제작할 수 있습니다. 다음 문장을 AI에게 보내세요:
+완성된 영상이 마음에 들면 [YouTube 업로드 키트](#thumbnail-publishing-kit)도 만들어 보세요. AI에게 다음과 같이 요청하세요.
 
 ```text
 방금 만든 영상의 썸네일과 게시용 문구를 승인한 스타일로 만들어 주세요.
@@ -770,9 +770,11 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ YouTube 썸네일 및 게시 키트
+## 🖼️ YouTube 업로드 키트 · 썸네일, 제목, 설명
 
-**원하는 화풍(A/B)과 구도(T)를 자유롭게 조합하세요.** 썸네일을 골라 내 이야기에 맞춰 보세요. 기본적으로 영상의 화풍을 유지합니다.
+**썸네일 템플릿 20종** 중 영상에 어울리는 디자인을 골라 보세요. AI가 제목 후보 5개와 영상 설명, 시청자의 참여를 유도하는 고정 댓글까지 한 번에 작성합니다.
+
+선택한 구도(T)에 영상과 같은 그림체를 적용합니다. 썸네일에만 다른 그림체(A/B)를 적용할 수도 있습니다.
 
 <table width="100%">
   <tr>

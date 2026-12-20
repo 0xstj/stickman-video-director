@@ -16,7 +16,7 @@ Roteiro, locução, legendas e som · 20 estilos testados · Para Claude Code, C
 
 **Chega de sofrer no After Effects. Sem taxa de US$ 50/mês em SaaS. Poste todo dia sem esgotamento.**
 
-[Início Rápido](#quick-start) · [Guia no X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Comunidade](#community)
+[Início Rápido](#quick-start) · [Guia no X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Miniaturas](#thumbnail-publishing-kit) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Comunidade](#community)
 
 *⭐ Deixe uma estrela no projeto para acompanhar os próximos estilos e novidades.*
 
@@ -286,7 +286,7 @@ após minha aprovação, conclua automaticamente a preparação dos elementos, a
 
 ### Step 3: Gere a miniatura e os textos de publicação com um único pedido
 
-Quando estiver satisfeito com o vídeo final, continue com o [kit de miniatura e publicação](#thumbnail-publishing-kit). Basta enviar esta frase à IA:
+Depois de aprovar o vídeo, você pode preparar o [kit para YouTube](#thumbnail-publishing-kit). Basta enviar esta mensagem à IA.
 
 ```text
 Gere uma miniatura e os textos de publicação para o vídeo anterior, mantendo o estilo aprovado.
@@ -770,9 +770,11 @@ Novos estilos Code Engine e animações por código estão em preparação. [Dê
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ Miniaturas do YouTube e kit de publicação
+## 🖼️ Kit para YouTube · Miniaturas, títulos e descrições
 
-**Combine qualquer estilo visual (A/B) com qualquer composição (T).** Escolha uma miniatura e adapte-a à sua história. Por padrão, ela mantém o estilo do vídeo.
+Escolha um dos **20 modelos de miniatura**. A IA sugere cinco títulos, escreve a descrição do vídeo e cria uma pergunta para você fixar nos comentários e puxar conversa com o público.
+
+A miniatura combina a composição (T) escolhida com o estilo do vídeo. Se preferir, escolha outro estilo (A/B) só para ela.
 
 <table width="100%">
   <tr>

@@ -16,7 +16,7 @@ Script, voix off, sous-titres et son · 20 styles éprouvés · Pour Claude Code
 
 **Oubliez les galères sur After Effects. Fini la taxe SaaS à 50 $/mois. Publiez quotidiennement sans épuisement.**
 
-[Démarrage](#quick-start) · [Guide sur X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Communauté](#community)
+[Démarrage](#quick-start) · [Guide sur X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Miniatures](#thumbnail-publishing-kit) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Communauté](#community)
 
 *⭐ Ajoutez une étoile au projet pour ne manquer aucun nouveau style ni mise à jour.*
 
@@ -286,7 +286,7 @@ après mon approbation, réalise automatiquement la préparation des éléments,
 
 ### Step 3 : Générer une miniature et les textes de publication en une seule demande
 
-Une fois satisfait de la vidéo finale, passez au [kit de miniature et de publication](#thumbnail-publishing-kit) en envoyant simplement cette phrase à l’IA :
+Une fois la vidéo validée, vous pouvez préparer votre [kit YouTube](#thumbnail-publishing-kit). Envoyez ce message à votre assistant.
 
 ```text
 Génère une miniature et les textes de publication pour la vidéo précédente, en conservant le style validé.
@@ -770,9 +770,11 @@ De nouveaux styles Code Engine et de nouvelles animations par code sont en prép
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ Miniatures YouTube et kit de publication
+## 🖼️ Kit YouTube · Miniatures, titres et descriptions
 
-**Associez le style graphique (A/B) de votre choix à une composition (T).** Choisissez une miniature et adaptez-la à votre histoire. Par défaut, elle reprend le style de votre vidéo.
+Choisissez parmi **20 modèles de miniatures**. L’IA propose cinq titres, rédige la description de la vidéo et suggère une question à épingler en commentaire pour lancer la discussion.
+
+La miniature associe la composition (T) de votre choix au style de votre vidéo. Vous pouvez aussi lui donner un autre style graphique (A/B) sans modifier la vidéo.
 
 <table width="100%">
   <tr>

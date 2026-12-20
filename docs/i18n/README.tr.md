@@ -16,7 +16,7 @@ Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 20 stil · Claude Code, 
 
 **Karmaşık After Effects kurgularına son. Aylık 50$'lık SaaS vergisi yok. Tükenmeden her gün yayınlayın.**
 
-[Hızlı Başlangıç](#quick-start) · [X’te Rehber](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [SSS](#faq) · [Yol Haritası](#road-to-10000-stars--creator-ecosystem) · [Topluluk](#community)
+[Hızlı Başlangıç](#quick-start) · [X’te Rehber](https://x.com/AveryRunsAI/status/2124444676937621723) · [Küçük resim](#thumbnail-publishing-kit) · [SSS](#faq) · [Yol Haritası](#road-to-10000-stars--creator-ecosystem) · [Topluluk](#community)
 
 *⭐ Yeni stil güncellemelerini ve özellikleri kaçırmamak için projeye Star verin.*
 
@@ -286,7 +286,7 @@ onayımdan sonra tüm görsel öğelerin hazırlanmasını, kodlamayı ve yerel 
 
 ### Step 3: Kapak ve yayın metinlerini tek istekle oluşturun
 
-Tamamlanan videodan memnun kaldığınızda [kapak ve yayın paketini](#thumbnail-publishing-kit) hazırlamaya devam edebilirsiniz. AI'a şu cümleyi gönderin:
+Videoyu onayladıktan sonra [YouTube yayın paketini](#thumbnail-publishing-kit) de hazırlayabilirsiniz. Bunun için yapay zekâ asistanınıza şu mesajı gönderin.
 
 ```text
 Az önceki video için, onaylanan görsel stili koruyarak kapak ve yayın metinleri oluştur.
@@ -770,9 +770,11 @@ Yeni Code Engine stilleri ve kod tabanlı animasyonlar hazırlanıyor. [Projeye 
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ YouTube Küçük Resimleri ve Yayınlama Kiti
+## 🖼️ YouTube yayın paketi · Küçük resim, başlık ve açıklama
 
-**Dilediğiniz çizim tarzını (A/B) ve kompozisyonu (T) birleştirin.** Bir küçük resim seçip hikâyenize uyarlayın. Varsayılan olarak videonun çizim tarzı korunur.
+**20 küçük resim şablonu** arasından videonuza en uygun olanı seçin. Yapay zekâ beş başlık önerisi, video açıklaması ve sabitlenmiş yorumda izleyicilere sorabileceğiniz bir soru hazırlar.
+
+Seçtiğiniz kompozisyona (T) varsayılan olarak videonun çizim tarzı uygulanır. İsterseniz yalnızca küçük resim için farklı bir tarz (A/B) seçebilirsiniz.
 
 <table width="100%">
   <tr>
