@@ -87,7 +87,8 @@ test('CLI can be run from a new project without an install dependency',()=>{
 
 test('direct links and gallery tiles share the same layout-only default and independent cover options',()=>{
   assert.ok(picker.includes("tile.onclick=()=>show(c)"))
-  assert.ok(picker.includes("show(catalog.find(c=>c.id===id))"))
+  assert.ok(picker.includes("const next=layouts.get(id)"))
+  assert.ok(picker.includes("if(next&&(!$('detail').open||current!==next))show(next)"))
   assert.ok(picker.split('function show(c){')[1].split('update()')[0].includes("$('cover').value=''"))
   for (const id of ['useLayout','useSample'])assert.ok(picker.includes('id="'+id+'"'))
   const cli=read('scripts/thumbnail-prompt.mjs').split('function find(')[1].split('const help =')[0]
@@ -96,4 +97,22 @@ test('direct links and gallery tiles share the same layout-only default and inde
   const demo=prepare({video:'B8',template:'T05',cover:'B7'})
   assert.equal(demo.cover_style,'B7')
   assert.ok(demo.prompt.includes(cards[4].layout)&&demo.prompt.includes(cards[16].lettering))
+})
+
+test('Arabic offline labels cover every layout and preserve the prompt placeholders',()=>{
+  const translations=JSON.parse(picker.split('id="translations">')[1].split('</script>')[0])
+  const ar=translations['ar-EG']
+  assert.deepEqual(Object.keys(ar.styles),styles)
+  assert.deepEqual(Object.keys(ar.cards),cards.map(c=>c.id))
+  const variables=s=>(s.match(/\{\w+\}/g)||[]).sort()
+  for(const [key,value] of Object.entries(translations.en)){
+    if(Array.isArray(value)) assert.equal(ar[key].length,value.length)
+    else assert.deepEqual(variables(ar[key]),variables(value),key)
+  }
+  for(const {id,example_style} of cards){
+    const {name,slots,hint,lettering}=ar.cards[id]
+    assert.ok(ar.styles[example_style])
+    assert.equal(slots.length,2)
+    for(const text of [name,...slots,hint,lettering])assert.match(text,/\p{Script=Arabic}/u)
+  }
 })

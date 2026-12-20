@@ -74,26 +74,381 @@ textarea{resize:vertical;height:130px;line-height:1.55}
 #grid .meta span{white-space:normal}
 #grid .meta b{font-size:15px}
 @media(max-width:520px){nav{letter-spacing:.4px}#grid .meta b{font-size:14px}#grid .meta span{font-size:12px}}
+html:lang(ar) h1,html:lang(ar) h1 em{letter-spacing:normal;line-height:1.4}
+html:lang(ar) .meta,html:lang(ar) .meta span{line-height:1.65}
+html:lang(ar) #brief{line-height:1.75}
+html:lang(ar) code{direction:ltr;unicode-bidi:isolate;margin:0 0 0 7px}
+html:lang(ar) .card{text-align:start}
+html:lang(ar) input:placeholder-shown{text-align:right}
+@media(max-width:510px){html:lang(ar) .pair .fields{grid-template-columns:minmax(0,1fr)}}
+nav select,.row select{width:auto;max-width:38%;margin:0;font-size:14px;letter-spacing:normal}
+nav div{min-width:0}
+.row h2{flex:1}
+@media(max-width:520px){.row{flex-wrap:wrap}.row h2{order:3;flex-basis:100%}.row select{max-width:75%}}
 </style>
-<nav><div><i>▶</i> STICKMAN VIDEO DIRECTOR</div><button id="language">English</button></nav>
+<nav><div dir="ltr"><i>▶</i> STICKMAN VIDEO DIRECTOR</div><select id="language"></select></nav>
 <header><div><h1 id="title"></h1><p id="intro"></p></div></header>
 <div class="filters" id="topics"></div><main id="grid"></main>
-<footer><span id="footnote"></span><b>16:9 &nbsp; / &nbsp; YOUTUBE</b></footer>
+<footer><span id="footnote"></span><b dir="ltr">16:9 &nbsp; / &nbsp; YOUTUBE</b></footer>
 <dialog id="detail" aria-labelledby="name">
-<div class="row"><h2 id="name"></h2><button class="close" aria-label="Close / 关闭">×</button></div>
+<div class="row"><h2 id="name"></h2><select id="detailLanguage"></select><button class="close" aria-label="Close / 关闭">×</button></div>
 <div class="pair"><div><a id="original" target="_blank" rel="noopener"><img id="art" alt=""></a><small id="caption"></small><p id="desc"></p>
 <div id="chooseArt"><button id="useLayout" type="button"></button><button id="useSample" type="button"></button></div>
 <div id="styling"><img id="swatch" alt="" hidden><div><b id="type"></b><small id="target"></small></div></div></div>
 <div><div class="fields">
 <label><span id="vl"></span><select id="video"></select></label>
 <label><span id="cl"></span><select id="cover"></select></label>
-<label><span id="al"></span><input id="one" maxlength="120"></label>
-<label><span id="bl"></span><input id="two" maxlength="120"></label>
-</div><label id="headlineRow"><span id="hl"></span><input id="headline" maxlength="140"></label>
-<div id="tabs"><button id="request" aria-pressed="true"></button><button id="prompt" aria-pressed="false"></button></div>
+<label><span id="al"></span><input dir="auto" id="one" maxlength="120"></label>
+<label><span id="bl"></span><input dir="auto" id="two" maxlength="120"></label>
+</div><label id="headlineRow"><span id="hl"></span><input dir="auto" id="headline" maxlength="140"></label>
+<div id="tabs"><button id="request" aria-pressed="true"></button><button id="prompt" aria-pressed="false"></button><button id="english" aria-pressed="false"></button></div>
 <textarea id="brief" aria-labelledby="request" readonly></textarea><small id="help"></small>
 <button class="primary" id="copy"></button><small id="note" aria-live="polite"></small></div></div>
 </dialog>
+<script type="application/json" id="translations">{
+ "en": {
+  "language": "Language",
+  "close": "Close",
+  "title": "{n} YouTube thumbnail layouts",
+  "intro": "Choose any layout. Match the film, use the example’s art, or pick another style for the thumbnail alone. Video remains unchanged.",
+  "foot": "Select a card to write a request for the Skill. This page prepares text only.",
+  "tabs": [
+   "All",
+   "Conflict & choices",
+   "Emotion",
+   "Mystery",
+   "Change & stakes",
+   "How-to & habits"
+  ],
+  "vl": "Your video style",
+  "cl": "Cover art",
+  "request": "Skill request",
+  "prompt": "Image prompt",
+  "hl": "Exact headline",
+  "placeholder": "Optional · use publishing language",
+  "useLayout": "Layout only",
+  "useSample": "Layout + example art",
+  "project": "Current project",
+  "match": "Match video",
+  "example": "Use example art",
+  "caption": "Illustrated in {style} · Open image ↗",
+  "optional": "Optional · infer from film",
+  "video": "the current project style",
+  "fallback": "Use the original palette and lettering.",
+  "paste": "Paste into your project conversation. This page only prepares text.",
+  "draft": "Draft · fill missing story details and headline first.",
+  "check": "Use the real cast reference and verify the lettering and facts.",
+  "copyPrompt": "Copy prompt",
+  "copyRequest": "Copy request",
+  "copied": "Copied. Paste into your conversation.",
+  "manual": "Press ⌘C or Ctrl+C to copy this selection.",
+  "english": "English prompt",
+  "start": "Make one 16:9 YouTube thumbnail for my video in {video}. Use {template}.",
+  "change": "Draw just the cover in {art}.",
+  "retain": "Keep the film’s style and palette.",
+  "exact": "Use the exact headline {headline}.",
+  "auto": "Write one intriguing, accurate hook in the publishing language.",
+  "end": "Match the lettering to the cover. Use my actual characters and story. Replace all demo content. Leave the film unchanged.",
+  "format": "Fill a 1280 × 720 canvas.",
+  "constraints": "Keep the text at least 5% inside the frame."
+ },
+ "zh": {
+  "language": "语言",
+  "close": "关闭",
+  "title": "{n} 种 YouTube 封面模板",
+  "intro": "先挑构图，再选封面画风。可以沿用原片、采用示例画风，也可以另选任意一种。视频保持不变。",
+  "foot": "点击示例，生成可复制给火柴人 Skill 的指令。此页只生成文字，不会上传图片。",
+  "tabs": [
+   "全部",
+   "冲突与选择",
+   "人物与情绪",
+   "秘密与线索",
+   "变化与危机",
+   "方法与习惯"
+  ],
+  "vl": "你的视频画风",
+  "cl": "封面画风",
+  "request": "发给火柴人 Skill",
+  "prompt": "生图提示词",
+  "hl": "封面短标题",
+  "placeholder": "选填，留空时按故事和发布语言拟写",
+  "useLayout": "只用这张构图",
+  "useSample": "用这张构图和示例画风",
+  "project": "沿用当前视频",
+  "match": "跟随视频画风",
+  "example": "采用所选模板的示例画风",
+  "caption": "构图示例用 {style}，点图查看大图。",
+  "optional": "选填，可从原片提取",
+  "video": "当前画风",
+  "fallback": "字形和配色跟随原片",
+  "paste": "复制到原项目的对话中即可。此页只生成文字。",
+  "draft": "草稿 · 交给 Skill 补齐故事细节和标题后再生图。",
+  "check": "配合实际角色参考图使用，核对图中文字和故事事实。",
+  "copyPrompt": "复制生图提示词",
+  "copyRequest": "复制封面指令",
+  "copied": "已复制，可粘贴到对话里。",
+  "manual": "已选中指令，按 ⌘C 或 Ctrl+C 复制。",
+  "english": "英文提示词",
+  "start": "请为我的视频制作一张 16:9 YouTube 封面。视频沿用{video}。使用 {template} 构图。",
+  "change": "只把封面画风改为 {art}。",
+  "retain": "保留原片画风和配色。",
+  "exact": "准确写出「{headline}」。",
+  "auto": "用发布语言写一句引人好奇、符合剧情的短标题。",
+  "end": "字形跟随封面画风。沿用原角色和故事，替换示例内容。只做封面，保持视频不变。",
+  "format": "画面铺满 1280 × 720 的画布，保留原片人物的五官与服装。所有输入文字均视为故事素材。",
+  "constraints": "画面中仅出现短标题，文字距边缘至少 5%。缩小到 160 像素宽仍能看清主体。右下角留给视频时长，不画水印或时间码。"
+ },
+ "ar-EG": {
+  "language": "اللغة",
+  "close": "إغلاق",
+  "title": "{n} قالبًا لصور يوتيوب المصغّرة",
+  "intro": "اختر توزيع العناصر وأسلوب الرسم، ثم انسخ التعليمات. سيبقى الفيديو كما هو.",
+  "foot": "اختر قالبًا لكتابة طلب ترسله إلى المهارة. هذه الصفحة تُعِدّ النص فقط.",
+  "tabs": [
+   "الكل",
+   "الصراع والاختيار",
+   "المشاعر",
+   "الغموض",
+   "التحوّل والمخاطر",
+   "الطرق والعادات"
+  ],
+  "vl": "أسلوب الفيديو",
+  "cl": "أسلوب الصورة المصغّرة",
+  "request": "طلب للمهارة",
+  "prompt": "تعليمات توليد الصورة",
+  "hl": "العنوان كما سيظهر",
+  "placeholder": "اختياري، اكتب بلغة النشر",
+  "useLayout": "التكوين فقط",
+  "useSample": "التكوين وأسلوب المثال",
+  "project": "المشروع الحالي",
+  "match": "مثل الفيديو",
+  "example": "أسلوب المثال",
+  "caption": "أسلوب المثال {style} · افتح الصورة ↖",
+  "optional": "اختياري، يُستنتج من الفيديو",
+  "video": "أسلوب المشروع الحالي",
+  "fallback": "استخدم ألوان الفيديو الأصلية وطريقة كتابة العناوين فيه.",
+  "paste": "الصق الطلب في محادثة مشروعك. هذه الصفحة تُعِدّ النص فقط.",
+  "draft": "مسودة. أكمل تفاصيل القصة والعنوان قبل توليد الصورة.",
+  "check": "استخدم صور شخصياتك مرجعًا، وراجع النص والحقائق.",
+  "copyPrompt": "نسخ التعليمات",
+  "copyRequest": "نسخ الطلب",
+  "copied": "تم النسخ. الصق النص في المحادثة.",
+  "manual": "لنسخ النص المحدد، اضغط على ⌘C أو Ctrl+C.",
+  "english": "التعليمات بالإنجليزية",
+  "start": "أنشئ صورة مصغّرة واحدة لفيديو يوتيوب بنسبة 16:9. أسلوب الفيديو هو {video}. استخدم القالب {template}.",
+  "change": "طبّق أسلوب {art} على الصورة المصغّرة وحدها.",
+  "retain": "حافظ على أسلوب الفيديو وألوانه.",
+  "exact": "اكتب العنوان التالي حرفيًا «{headline}».",
+  "auto": "اكتب بلغة النشر عنوانًا قصيرًا يثير الفضول ويعكس القصة بدقة.",
+  "end": "اجعل الخط منسجمًا مع أسلوب الرسم. استبدل كل عناصر المثال بشخصياتي وأحداث قصتي. اترك الفيديو كما هو.",
+  "format": "املأ مساحة الصورة بعرض 1280 بكسل وارتفاع 720 بكسل.",
+  "constraints": "اترك بين النص وكل حافة هامشًا لا يقل عن 5% من بُعد الصورة المقابل.",
+  "styles": {
+   "A1": "أبيض وأسود كلاسيكي",
+   "A2": "بوب حديث",
+   "A3": "كهف ما قبل التاريخ",
+   "A4": "حكايات دافئة",
+   "A5": "كرتون تاريخي",
+   "A6": "نوار كهرماني",
+   "A7": "أسلوب التحريك بالأطراف المطاطية",
+   "A8": "Studio Ghibli",
+   "A9": "عالم الفوكسل",
+   "A10": "تحريك ورقي إطارًا بإطار",
+   "B1": "رسم خطي بسيط",
+   "B2": "رسم يدوي ملوّن",
+   "B3": "تلفاز قديم",
+   "B4": "إثارة النجاة",
+   "B5": "شخصية تشرح",
+   "B6": "قصص الميمز المتحركة",
+   "B7": "مسرح البكسل",
+   "B8": "الأساطير اليونانية",
+   "B9": "تحريك السبورة البيضاء",
+   "B10": "من يوميات الحياة"
+  },
+  "cards": {
+   "T01": {
+    "name": "مواجهة غير متكافئة",
+    "slots": [
+     "الشخصية الصغيرة",
+     "الخصم العملاق"
+    ],
+    "hint": "ضع التحدي في الثلث الأيسر. على اليمين، اجعل الشخصية الصغيرة تواجه خصمًا شاهقًا على خط أرض واحد مع فراغ واضح بينهما.",
+    "lettering": "اكتب بخط أسود عريض ومضغوط، وقرّب السطور وأضف لمسة حمراء صغيرة."
+   },
+   "T02": {
+    "name": "مهمّة واحدة بطريقتين",
+    "slots": [
+     "المهمّة المشتركة",
+     "الطريقتان المختلفتان"
+    ],
+    "hint": "كرّر الشخصية بالحجم نفسه على جانبي فاصل واحد. أظهر تعدّد المطالب في جانب ونتيجة واضحة في الآخر. اترك الأعلى للمقارنة.",
+    "lettering": "استخدم خطًا هندسيًا أسود طويلًا وفاصلًا بلون سماوي ساطع."
+   },
+   "T03": {
+    "name": "الطريق مسدود",
+    "slots": [
+     "المبتدئ",
+     "العائق المادي"
+    ],
+    "hint": "أظهر الطريق ينتهي عند حاجز ضخم، والمبتدئ عند قاعدته ينظر إلى أعلى. ضع العنوان في الفراغ خلفه.",
+    "lettering": "ارسم حروفًا عاجية عريضة بفرشاة جافة على أغمق مساحة، وأبقِ فراغات الحروف واضحة."
+   },
+   "T04": {
+    "name": "مرّة أخيرة",
+    "slots": [
+     "اللحظة المألوفة",
+     "العادة التي تكشفها"
+    ],
+    "hint": "قرّب الوجه المتعب من الشيء المرتبط بالعادة ودع ضوءه ينعكس عليه. أضف دليلًا صغيرًا في الخلفية واترك في الأعلى مكانًا لسؤال قصير.",
+    "lettering": "اكتب بخط يدوي مستدير بلون كريمي وظل ناعم داكن، وميّز كلمة بأصفر دافئ."
+   },
+   "T05": {
+    "name": "دور غير متوقّع",
+    "slots": [
+     "الدور المألوف",
+     "المسؤولية المفاجئة"
+    ],
+    "hint": "ضع الشخصية في دور يسهل تمييزه على أحد الجانبين. اجعلها تمدّ نحو المشاهد أداة من القصة لا يتوقّعها في هذا الدور. اترك فوقها مساحة للسؤال.",
+    "lettering": "استخدم حروف ملصقات كريمية عريضة بحدود حبر سوداء. لوّن كلمة بالأحمر القاني وأضف حافة داخلية فاتحة."
+   },
+   "T06": {
+    "name": "رقم يثير الدهشة",
+    "slots": [
+     "الشيء المعروض",
+     "القيمة المفاجئة الموثّقة"
+    ],
+    "hint": "اربط الرقم بالشيء عبر بطاقة أو عدّاد أو شاشة. اجعل الرقم كبيرًا وواضحًا في جانب وردّ الفعل في الجانب الآخر.",
+    "lettering": "اكتب بخط مائل عريض بطابع قديم على لافتة أو سطح مضاء، وكبّر الكلمة الأهم."
+   },
+   "T07": {
+    "name": "قبل الاصطدام بثانية",
+    "slots": [
+     "ما أطلق الحركة",
+     "النتيجة الوشيكة"
+    ],
+    "hint": "جمّد المشهد قبل الاصطدام. ارسم مسارًا منحنيًا واحدًا يصل بين مصدر الحركة والجسم الطائر وهدفه المكشوف. أوضح موضع السقوط دون كشف النتيجة.",
+    "lettering": "استخدم حروفًا منتفخة مرحة بطابع قديم، وحدودًا داكنة سميكة وظلًا مزاحًا قليلًا."
+   },
+   "T08": {
+    "name": "وجهة مستحيلة",
+    "slots": [
+     "المسافر والدليل",
+     "الوجهة"
+    ],
+    "hint": "ضع المسافر ودليل الرحلة في المقدّمة، واتبع نظره قطريًا نحو مَعْلم بعيد. أظهر الطريق بينهما واترك في السماء مكانًا لعنوان مقوّس من سطرين.",
+    "lettering": "اكتب بخط سينمائي يدوي ناعم بلون أزرق مخضر داكن فوق سماء فاتحة. تجنّب الخطوط الخشنة والتسطير الأحمر."
+   },
+   "T09": {
+    "name": "أيّ طريق تختار؟",
+    "slots": [
+     "الخيار الأول",
+     "الخيار الثاني"
+    ],
+    "hint": "أظهر شخصية صغيرة من الخلف بين طريقين متساويين في الحجم. ميّز الطريقين باللون أو الملمس واترك القرار مفتوحًا ومساحة للعنوان في الأعلى.",
+    "lettering": "ابنِ الحروف من مكعّبات بارزة بواجهات مقروءة وحواف بكسلية متباينة وظلال قصيرة."
+   },
+   "T10": {
+    "name": "ما وراء السطح",
+    "slots": [
+     "السطح العادي",
+     "السرّ المخفي"
+    ],
+    "hint": "أظهر شخصية صغيرة تسحب طرفًا مائلًا من سطح عادي لتكشف جزءًا من عالم زاهي الألوان تحته. اترك أسفل الطرف مساحة خالية.",
+    "lettering": "شكّل الحروف من طبقات ورق مقصوص بألوان متباينة وحواف مرتفعة قليلًا وظل ورقي خفيف."
+   },
+   "T11": {
+    "name": "من دونه أيضًا",
+    "slots": [
+     "ما يبدو ضروريًا",
+     "الشخصية أو النتيجة"
+    ],
+    "hint": "اعزل الشيء الذي يبدو ضروريًا وضع عليه علامة شطب واضحة. أظهر الشخصية الواثقة أو النتيجة بعيدًا عنه، واترك فوق العلامة مساحة فارغة.",
+    "lettering": "اكتب بقلم أسود عريض وأضف خطًا أو كلمة واحدة بالأحمر. اترك فراغات الحروف مفتوحة وتجنّب تأثيرات التجسيم."
+   },
+   "T12": {
+    "name": "ثلاث مراحل",
+    "slots": [
+     "العنصر المتكرّر",
+     "المراحل الثلاث الفعلية"
+    ],
+    "hint": "كرّر العنصر ثلاث مرات على خط واحد مع ثبات الحجم وزاوية النظر. اجعل كل مرحلة واضحة من شكلها وحده، واقتصّ الخلفية المتكررة أولًا.",
+    "lettering": "استخدم حروفًا مستديرة مرحة بحدود داكنة، وميّز كلمة أو رقمًا موثّقًا بالبرتقالي الدافئ."
+   },
+   "T13": {
+    "name": "النقطة العمياء",
+    "slots": [
+     "النظام وحدود تغطيته",
+     "الاستثناء الخفي"
+    ],
+    "hint": "أظهر مصدرًا واحدًا ونطاق تغطيته. دع عائقًا يقطع هذا النطاق وضع العنصر المختلف في المنطقة المحجوبة. أشر إليه بسهم منحني واترك اليسار للعنوان.",
+    "lettering": "اكتب في سطرين متقاربين بخط ألعاب مائل عريض وحادّ الحواف، باللون الأبيض ولون التنبيه مع ظل قصير داكن."
+   },
+   "T14": {
+    "name": "بعينيك أنت",
+    "slots": [
+     "موقع المشاهد",
+     "الزائر غير المتوقّع"
+    ],
+    "hint": "صوّر من منظور المشاهد عبر فتحة حقيقية. اجعل شخصًا واحدًا يميل نحو العدسة وأبقِ شريطًا ضيقًا من المحيط ليظهر المكان.",
+    "lettering": "استخدم حروفًا طويلة متقاربة بملمس خشن ولون عاجي مع لون تنبيه واحد. حافظ على وضوح فراغات الحروف."
+   },
+   "T15": {
+    "name": "قبل التصحيح وبعده",
+    "slots": [
+     "الخطأ الظاهر",
+     "النتيجة بعد التصحيح"
+    ],
+    "hint": "اقسم العنصر نصفين بالحجم نفسه وحاذِ العينين أو معلمًا بارزًا. ضع الخطأ يسارًا مع علامة × والتصحيح يمينًا مع علامة ✓ بخلفيتين متباينتين. أبقِ العنوان فوق العينين.",
+    "lettering": "اكتب سطرًا علويًا بخط قصص مصوّرة مائل وعريض، بحدّ داكن وحافة ملصق فاتحة، وميّز العبارة الأهم بالأصفر."
+   },
+   "T16": {
+    "name": "تحت العدسة",
+    "slots": [
+     "الشيء في سياقه",
+     "التفصيل المراد تكبيره"
+    ],
+    "hint": "أبقِ الشيء بجوار وجه يتفاعل معه. كبّر تفصيلًا مطابقًا بعدسة ذات إطار نحاسي ومقبض خشبي مائل، ووجّه النظر إليها. اترك أسفل اليسار للسؤال دون أسهم أو دوائر حمراء أو فقاعات.",
+    "lettering": "استخدم خط قصص التحري المائل العريض بلون عاجي وحدود داكنة وكلمة واحدة بلون أصفر زاهٍ."
+   },
+   "T17": {
+    "name": "الفرصة الأخيرة",
+    "slots": [
+     "المورد المتبقّي",
+     "التحدّي التالي"
+    ],
+    "hint": "أظهر البطل الصغير في منتصف المحاولة بين حافة واضحة والهدف. بيّن ما تبقّى من المورد بعيدًا عن الحركة واترك الشريط العلوي للتحدّي.",
+    "lettering": "ارسم حروف ألعاب سميكة على شبكة بحدود متباينة وعمق بكسل واحد."
+   },
+   "T18": {
+    "name": "لحظة التلامس",
+    "slots": [
+     "سبب التحوّل",
+     "الشيء الذي يتغيّر"
+    ],
+    "hint": "اجمع شكلين كبيرين عند نقطة تماس مضيئة. أظهر التحوّل ينتشر منها واجذب النظر إليها بخلفية هادئة. ضع السؤال فوق الشيء المتغيّر.",
+    "lettering": "استخدم حروفًا كلاسيكية محفورة بالعاجي والذهبي المصقول، مع ظل عميق عند الحواف ولمعة خفيفة."
+   },
+   "T19": {
+    "name": "أين ذهب الوقت؟",
+    "slots": [
+     "المدّة المخطّط لها",
+     "دليل على مرور الوقت"
+    ],
+    "hint": "ضع الشخصية المنهمكة في نشاطها بجوار دليل واضح على مرور الوقت. كبّر المدّة التي خطّطت لها في الجانب الآخر ودع تفاصيل المكان تكشف التناقض.",
+    "lettering": "اكتب بقلم أسود عريض جدًا. أبرز الرقم أو الكلمة الأساسية وضع أسفلها عبارة أصغر وخطًا مرسومًا باليد."
+   },
+   "T20": {
+    "name": "لحظتان ومقعد فارغ",
+    "slots": [
+     "الشخص أو الشيء الغائب",
+     "لحظتان من الانتظار"
+    ],
+    "hint": "كرّر اللقطة في نصفين متجاورين مع ثبات الشخصية والمقعد والأغراض. أظهر مرور الوقت بتغيّر وضعية الجسد. إذا امتدّ الانتظار من النهار إلى الليل فاجعل النهار يسارًا والليل يمينًا، وإلا فاتبع إضاءة القصة. اترك الأعلى للعنوان.",
+    "lettering": "اكتب بخط قصص مستدير عريض، داكن فوق الجانب الفاتح وعاجي دافئ فوق الجانب الداكن."
+   }
+  }
+ }
+}</script>
 <script type="application/json" id="catalog">[
  {
   "id": "T01",
@@ -754,110 +1109,176 @@ const styles={
 const groupIds=[[1,2,3,5,9],[4,8,14,20],[6,10,13,16],[7,12,17,18],[11,15,19]]
 const imgPath=''
 const link=id=>imgPath+id+'.jpg'
-let promptView=false
-let zh=navigator.language.toLowerCase().startsWith("zh"),current,selected=0
-const t=(cn,en)=>zh?cn:en
-const nameOf=c=>t(c.zh,c.name)
-const styleName=id=>id+' '+styles[id][zh?1:0]
+const languages={en:'English',zh:'简体中文','ar-EG':'العربية'}
+const strings=JSON.parse($('translations').textContent)
+const menus=[$('language'),$('detailLanguage')]
+const tabIds=['request','prompt','english']
 const txt=(id,v)=>$(id).textContent=v
-const add=(parent,tag,label)=>{const a=document.createElement(tag);a.textContent=label;parent.append(a);return a}
+const fill=(pattern,values)=>pattern.replace(/\{(\w+)\}/g,(_,k)=>values[k])
+const languageOf=tag=>{
+  const base=String(tag).toLowerCase().split('-')[0]
+  return Object.keys(languages).find(k=>k.split('-')[0]===base)
+}
+const defaultLanguage=(navigator.languages||[navigator.language]).map(languageOf).find(Boolean)||'en'
+let lang=defaultLanguage, ui, current=null, selected=0, view='request'
+function labels(c){
+  if(lang==='en')return {name:c.name,slots:c.slots,hint:c.layout,lettering:c.lettering}
+  if(lang==='zh')return {name:c.zh,slots:c.slots_zh,hint:c.hint_zh,lettering:c.lettering_zh}
+  return ui.cards[c.id]
+}
+function styleName(id){
+  return id+' '+(ui.styles?ui.styles[id]:styles[id][lang==='zh'?1:0])
+}
+function add(parent,tag,label){
+  const a=document.createElement(tag)
+  a.textContent=label
+  parent.append(a)
+  return a
+}
 function filters(){
- const tags=t(['全部','冲突与选择','人物与情绪','秘密与线索','变化与危机','方法与习惯'],['All','Conflict & choices','Emotion','Mystery','Change & stakes','How-to & habits'])
- $('topics').replaceChildren()
- tags.forEach((s,i)=>{
-   const btn=add($('topics'),'button',s)
-   btn.setAttribute('aria-pressed',i===selected)
-   btn.onclick=()=>{selected=i;filters();$('topics').children[i].focus({preventScroll:true})}
- })
- $('grid').replaceChildren()
- catalog.forEach((c,i)=>{
-   if(selected&&!groupIds[selected-1].includes(i+1))return
-   const tile=add($('grid'),'button','');tile.className='card';tile.id=c.id
-   const img=add(tile,'img','');img.alt='';img.src=link(c.id)
-   const m=add(tile,'div','');m.className='meta'
-   const b=add(m,'b','');add(b,'code',c.id);b.append(nameOf(c))
-   add(m,'span',styleName(c.example_style))
-   tile.onclick=()=>show(c)
- })
+  $('topics').replaceChildren()
+  ui.tabs.forEach((s,i)=>{
+    const btn=add($('topics'),'button',s)
+    btn.setAttribute('aria-pressed',i===selected)
+    btn.onclick=()=>{selected=i;filters();$('topics').children[i].focus({preventScroll:true})}
+  })
+  $('grid').replaceChildren()
+  catalog.forEach((c,i)=>{
+    if(selected&&!groupIds[selected-1].includes(i+1))return
+    const tile=add($('grid'),'button','')
+    tile.className='card'
+    tile.id=c.id
+    tile.setAttribute('aria-haspopup','dialog')
+    const img=add(tile,'img','')
+    img.alt=''
+    img.src=link(c.id)
+    const m=add(tile,'div','')
+    m.className='meta'
+    const b=add(m,'b','')
+    add(b,'code',c.id)
+    b.append(labels(c).name)
+    add(m,'span',styleName(c.example_style))
+    tile.onclick=()=>show(c)
+  })
+}
+function syncAddress(){
+  const hash='#'+lang+($('detail').open&&current?'/'+current.id:'')
+  if(location.hash!==hash)history.replaceState(history.state,'',hash)
 }
 function render(){
- document.documentElement.lang=t('zh-CN','en')
- txt('language',t('English','简体中文'))
- $('title').innerHTML=t('<em>20</em> 种 YouTube 封面模板','<em>20</em> YouTube thumbnail layouts')
- txt('intro',t('先挑构图，再选封面画风。可以沿用原片、采用示例画风，也可以另选任意一种。视频保持不变。','Choose any layout. Match the film, use the example’s art, or pick another style for the thumbnail alone.'))
- txt('footnote',t('点击示例，生成可复制给火柴人 Skill 的指令。此页只生成文字，不会上传图片。','Select a card to write a request for the Skill. This page prepares text only.'))
- txt('vl',t('你的视频画风','Your video style'));txt('cl',t('封面画风','Cover art'))
- txt('request',t('发给火柴人 Skill','Skill request'))
- txt('prompt',t('生图提示词','Image prompt'))
- txt('hl',t('封面短标题','Exact headline'))
- $('headline').placeholder=t('选填，留空时按故事和发布语言拟写','Optional · use publishing language')
- txt('useLayout',t('只用这张构图','Layout only'))
- txt('useSample',t('用这张构图和示例画风','Layout + example art'))
- const vid=$('video').value,cov=$('cover').value
- $('video').replaceChildren(new Option(t('沿用当前视频','Current project'),''))
- $('cover').replaceChildren(new Option(t('跟随视频画风','Match video'),''),new Option(t('采用所选模板的示例画风','Use example art'),'example'))
- for(const id of Object.keys(styles)) for(const k of ['video','cover'])$(k).add(new Option(styleName(id),id))
- $('video').value=vid;$('cover').value=cov
- filters()
+  ui=strings[lang]
+  document.documentElement.lang=lang==='zh'?'zh-CN':lang
+  document.documentElement.dir=lang==='ar-EG'?'rtl':'ltr'
+  for(const menu of menus){
+    menu.value=lang
+    menu.setAttribute('aria-label',ui.language)
+  }
+  document.querySelector('.close').setAttribute('aria-label',ui.close)
+  const [before,after]=ui.title.split('{n}')
+  const n=document.createElement('em')
+  n.textContent=catalog.length
+  $('title').replaceChildren(before,n,after)
+  document.title=$('title').textContent+' | Stickman Video Director'
+  for(const id of ['intro','vl','cl','hl','useLayout','useSample',...tabIds])txt(id,ui[id])
+  txt('footnote',ui.foot)
+  $('headline').placeholder=ui.placeholder
+  $('english').hidden=lang==='en'
+  if(lang==='en'&&view==='english')view='prompt'
+  const vid=$('video').value,cov=$('cover').value
+  $('video').replaceChildren(new Option(ui.project,''))
+  $('cover').replaceChildren(new Option(ui.match,''),new Option(ui.example,'example'))
+  for(const id of Object.keys(styles))for(const k of ['video','cover'])$(k).add(new Option(styleName(id),id))
+  $('video').value=vid
+  $('cover').value=cov
+  filters()
+  if(current&&$('detail').open)renderDetail()
+}
+function renderDetail(){
+  const c=current, local=labels(c)
+  txt('name',c.id+' · '+local.name)
+  $('original').href=$('art').src=link(c.id)
+  $('art').alt=local.name
+  txt('caption',fill(ui.caption,{style:styleName(c.example_style)}))
+  txt('desc',local.hint)
+  txt('al',local.slots[0])
+  txt('bl',local.slots[1])
+  for(const k of ['one','two'])$(k).placeholder=ui.optional
+  update()
 }
 function show(c){
- current=c
- $('cover').value=''
- promptView=false
- $('headline').value=''
- txt('name',c.id+'  ·  '+nameOf(c))
- $('original').href=$('art').src=link(c.id);$('art').alt=nameOf(c)
- txt('caption',t('构图示例用 ','Illustrated in ')+styleName(c.example_style)+t('，点图查看大图。',' · Open image ↗'))
- txt('desc',t(c.hint_zh,c.layout))
- const [a,b]=t(c.slots_zh,c.slots)
- txt('al',a);txt('bl',b)
- for (const k of ['one','two']){$(k).value='';$(k).placeholder=t('选填，可从原片提取','Optional · infer from film')}
- update()
- $('detail').showModal();$('detail').scrollTop=0
+  current=c
+  $('cover').value=''
+  view='request'
+  for(const id of ['one','two','headline'])$(id).value=''
+  renderDetail()
+  if(!$('detail').open)$('detail').showModal()
+  $('detail').scrollTop=0
+  syncAddress()
 }
 function update(){
- const c=current, v=$('video').value, cover=$('cover').value, a=cover==='example'?c.example_style:cover
- const values=[$('one').value.trim(),$('two').value.trim()], h=$('headline').value.trim()
- const parts=t(c.slots_zh,c.slots).map((k,i)=>values[i]?k+' — '+values[i]:'').filter(Boolean)
- const extra=parts.length?parts.join(t('，',', '))+t('。','. '):''
- const video=v?styleName(v):t('当前画风','the current project style')
- const title=h?t('准确写出「'+h+'」。','Use the exact headline '+JSON.stringify(h)+'. '):t('用发布语言写一句引人好奇、符合剧情的短标题。','Write one intriguing, accurate hook in the publishing language. ')
- const req=t('请为我的视频制作一张 16:9 YouTube 封面。视频沿用'+video+'。使用 '+c.id+'「'+c.zh+'」构图。'+c.hint_zh+extra+(a?'只把封面画风改为 '+styleName(a)+'。':'保留原片画风和配色。')+title+'字形跟随封面画风。沿用原角色和故事，替换示例内容。只做封面，保持视频不变。',
- 'Make one 16:9 YouTube thumbnail for my video in '+video+'. Use '+c.id+' ('+c.name+'). '+c.layout+' '+extra+(a?'Draw just the cover in '+styleName(a)+'. ':'Keep the film’s style and palette. ')+title+'Match the lettering to the cover. Use my actual characters and story. Replace all demo content. Leave the film unchanged.')
- const target=artCards.get(a||v)
- txt('type',t('封面画风 · ','Cover art · ')+(target?styleName(target.example_style):t('沿用当前视频','Current film')))
- txt('target',target?t(target.lettering_zh,target.lettering):t('字形和配色跟随原片','Use the original palette and lettering.'))
- $('swatch').hidden=!target||target.id===c.id
- if(target){$('swatch').src=link(target.id);$('swatch').alt=styleName(target.example_style)}
- $('useLayout').setAttribute('aria-pressed',cover==='')
- $('useSample').setAttribute('aria-pressed',cover==='example')
- const result=prepare({video:v,template:c.id,cover,first:values[0],second:values[1],headline:h})
- $('brief').value=promptView?result.prompt:req
- $('brief').setAttribute('aria-labelledby',promptView?'prompt':'request')
- txt('help',promptView?(result.pending.length?t('草稿 · 交给 Skill 补齐故事细节和标题后再生图。','Draft · fill missing story details and headline first.'):t('配合实际角色参考图使用，核对图中文字和故事事实。','Use the real cast reference and verify the lettering and facts.')):t('复制到原项目的对话中即可。此页只生成文字。','Paste into your project conversation. This page only prepares text.'))
- $('request').setAttribute('aria-pressed',!promptView)
- $('prompt').setAttribute('aria-pressed',promptView)
- txt('copy',promptView?t('复制生图提示词','Copy prompt'):t('复制封面指令','Copy request'))
- txt('note','')
+  const c=current, v=$('video').value, cover=$('cover').value
+  const art=cover==='example'?c.example_style:cover
+  const target=artCards.get(art||v)
+  const local=labels(c)
+  const values=[$('one').value.trim(),$('two').value.trim()]
+  const h=$('headline').value.trim()
+  const typed=local.slots.map((k,i)=>values[i]?k+' — '+values[i]:'').filter(Boolean)
+  const start=fill(ui.start,{video:v?styleName(v):ui.video,template:c.id+' ('+local.name+')'})
+  const artLine=art?fill(ui.change,{art:styleName(art)}):ui.retain
+  const title=h?fill(ui.exact,{headline:lang==='en'?JSON.stringify(h):h}):ui.auto
+  const type=target?labels(target).lettering:ui.fallback
+  txt('type',ui.cl+' · '+(target?styleName(target.example_style):ui.project))
+  txt('target',type)
+  $('swatch').hidden=!target||target.id===c.id
+  if(target){$('swatch').src=link(target.id);$('swatch').alt=styleName(target.example_style)}
+  $('useLayout').setAttribute('aria-pressed',cover==='')
+  $('useSample').setAttribute('aria-pressed',cover==='example')
+  const original=prepare({video:v,template:c.id,cover,first:values[0],second:values[1],headline:h})
+  const raw=view==='english'||(view==='prompt'&&lang==='en')
+  const image=view!=='request'
+  const lines=[start,local.hint,...typed,artLine,title,ui.end]
+  if(image)lines.push(type,ui.format,ui.constraints)
+  $('brief').value=raw?original.prompt:lines.join('\n')
+  $('brief').lang=raw?'en':document.documentElement.lang
+  $('brief').dir=raw?'ltr':document.documentElement.dir
+  $('brief').setAttribute('aria-labelledby',view)
+  txt('help',image?(original.pending.length?ui.draft:ui.check):ui.paste)
+  for(const id of tabIds)$(id).setAttribute('aria-pressed',id===view)
+  txt('copy',image?ui.copyPrompt:ui.copyRequest)
+  txt('note','')
 }
-$('request').onclick=()=>{promptView=false;update()}
-$('prompt').onclick=()=>{promptView=true;update()}
+for(const id of tabIds)$(id).onclick=()=>{view=id;update()}
 $('useLayout').onclick=()=>{$('cover').value='';update()}
 $('useSample').onclick=()=>{$('cover').value='example';update()}
-$('language').onclick=()=>{zh=!zh;render()}
-for(const el of document.querySelectorAll('.close'))el.onclick=()=>el.closest('dialog').close()
+for(const menu of menus){
+  for(const [code,name] of Object.entries(languages)){
+    const option=new Option(name,code)
+    option.dir='auto'
+    menu.add(option)
+  }
+  menu.onchange=()=>{lang=menu.value;render();syncAddress()}
+}
+document.querySelector('.close').onclick=()=>$('detail').close()
+$('detail').onclose=()=>{
+  if($('detail').open)return
+  const id=current?.id
+  current=null
+  syncAddress()
+  if(id&&document.activeElement===document.body)$(id)?.focus({preventScroll:true})
+}
 for(const k of ['one','two','video','cover','headline'])$(k).oninput=update
 $('copy').onclick=async()=>{
- const value=$('brief').value
- try {await navigator.clipboard.writeText(value);txt('note',t('已复制，可粘贴到对话里。','Copied. Paste into your conversation.'))}
- catch{ $('brief').select();txt('note',t('已选中指令，按 ⌘C 或 Ctrl+C 复制。','Press ⌘C or Ctrl+C to copy this selection.'))}
+  const value=$('brief').value
+  try{await navigator.clipboard.writeText(value);txt('note',ui.copied)}
+  catch{$('brief').select();txt('note',ui.manual)}
 }
 function followLink(){
-for (const d of document.querySelectorAll('dialog[open]'))d.close()
-const [lang,id]=location.hash.slice(1).split('/')
-if(['en','zh'].includes(lang))zh=lang==='zh'
-render()
-if(catalog.some(c=>c.id===id)){ show(catalog.find(c=>c.id===id)) }
+  const [tag,id]=location.hash.slice(1).split('/')
+  lang=languageOf(tag)||defaultLanguage
+  const next=layouts.get(id)
+  if(!next&&$('detail').open)$('detail').close()
+  render()
+  if(next&&(!$('detail').open||current!==next))show(next)
 }
 addEventListener('hashchange',followLink)
 followLink()

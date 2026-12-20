@@ -2,9 +2,10 @@
 
 [🇺🇸 English](CHANGELOG.md) · [🇨🇳 简体中文](CHANGELOG.zh-CN.md)
 
-## 2026-12-20 — 阿拉伯语 README（docs）
+## 2026-12-20 — 阿拉伯语 README 和缩略图模板库
 
-- 新增阿拉伯语（现代标准阿拉伯语）README `docs/i18n/README.ar-EG.md` 与阿拉伯语模板库按钮 `browse-ar-EG.svg`。10 份 README 的语言导航均已加入阿拉伯语，`references/getting-started.md` 的目录表将 `ar` 指向该版本，README 检查（`verify-localized-readmes.py`、`verify-thumbnail-kit.py`、`verify-first-use-guidance.py`）也覆盖新语言。仅文档改动，未改代码。
+- 新增阿拉伯语（现代标准阿拉伯语）README `docs/i18n/README.ar-EG.md` 与阿拉伯语模板库按钮 `browse-ar-EG.svg`。10 份 README 的语言导航均已加入阿拉伯语，`references/getting-started.md` 的目录表将 `ar` 指向该版本，README 检查（`verify-localized-readmes.py`、`verify-thumbnail-kit.py`、`verify-first-use-guidance.py`）也覆盖新语言。
+- 官网新增阿拉伯语首页。在线和离线缩略图模板库支持从右到左排版，20 款模板的构图说明、输入提示与可复制指令均已翻译。
 
 ## 2026-12-20 · YouTube 封面、配音选择与兼容性
 
