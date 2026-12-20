@@ -778,18 +778,18 @@ La miniature associe la composition (T) de votre choix au style de votre vidéo.
 
 <table width="100%">
   <tr>
-    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T03"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T03.jpg" alt="A3 × T03 · THE FIRST JOB" width="320"></a><br><b>A3</b> × T03</td>
-    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T05"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T05.jpg" alt="A5 × T05 · SAMURAI PAY TAXES?!" width="320"></a><br><b>A5</b> × T05</td>
-    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T10"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T10.jpg" alt="A10 × T10 · OPEN FOR SPRING" width="320"></a><br><b>A10</b> × T10</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#fr/T03"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T03.jpg" alt="A3 × T03 · THE FIRST JOB" width="320"></a><br><b>A3</b> × T03</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#fr/T05"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T05.jpg" alt="A5 × T05 · SAMURAI PAY TAXES?!" width="320"></a><br><b>A5</b> × T05</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#fr/T10"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T10.jpg" alt="A10 × T10 · OPEN FOR SPRING" width="320"></a><br><b>A10</b> × T10</td>
   </tr>
   <tr>
-    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T11"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T11.jpg" alt="B1 × T11 · NO CAMERA. NOW WHAT?" width="320"></a><br><b>B1</b> × T11</td>
-    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T15"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T15.jpg" alt="B5 × T15 · STOP FACE DRIFT" width="320"></a><br><b>B5</b> × T15</td>
-    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T17"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T17.jpg" alt="B7 × T17 · LAST CHANCE!" width="320"></a><br><b>B7</b> × T17</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#fr/T11"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T11.jpg" alt="B1 × T11 · NO CAMERA. NOW WHAT?" width="320"></a><br><b>B1</b> × T11</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#fr/T15"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T15.jpg" alt="B5 × T15 · STOP FACE DRIFT" width="320"></a><br><b>B5</b> × T15</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#fr/T17"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/T17.jpg" alt="B7 × T17 · LAST CHANCE!" width="320"></a><br><b>B7</b> × T17</td>
   </tr>
 </table>
 
-<p align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/browse-fr.svg" width="274" alt="Voir les 20 modèles"></a></p>
+<p align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#fr"><img src="https://doorlessai.github.io/stickman-video-director/thumbnails/browse-fr.svg" width="274" alt="Voir les 20 modèles"></a></p>
 
 ### Ce que contient le kit :
 

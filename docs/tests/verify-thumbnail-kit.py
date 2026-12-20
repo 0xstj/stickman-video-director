@@ -98,7 +98,7 @@ for locale, roadmap in roadmap_labels.items():
     assert re.search(r'\]\(#thumbnail-publishing-kit\)', finishing_link), filename
     localized = text.split(start, 1)[1].split(end, 1)[0]
     assert text.index('<a id="b2"></a>') < text.index(start) < text.index('<a id="faq"></a>'), filename
-    lang = "zh" if locale == "zh-CN" else "en"
+    lang = "zh" if locale == "zh-CN" else locale
     url = pages + "#" + lang
     assert re.findall(r'<a href="([^"]+)"', localized) == [url + "/" + code for code in featured] + [url], filename
     button = f"assets/readme/thumbnails/browse-{'zh' if lang == 'zh' else locale}.svg"
