@@ -83,12 +83,12 @@ for image_path in image_paths:
 roadmap_labels = {
     'en': 'Roadmap', 'zh-CN': '路线图', 'ja': 'ロードマップ', 'ko': '로드맵',
     'fr': 'Roadmap', 'pt-BR': 'Roadmap',
-    'tr': 'Yol Haritası', 'id': 'Roadmap', 'es': 'Hoja de ruta',
+    'tr': 'Yol Haritası', 'id': 'Roadmap', 'es': 'Hoja de ruta', 'ar-EG': 'خريطة الطريق',
 }
 kit_labels = {
     'en': 'Thumbnail', 'zh-CN': '视频发布包', 'ja': 'サムネイル', 'ko': '썸네일',
     'fr': 'Miniatures', 'pt-BR': 'Miniaturas', 'tr': 'Küçük resim',
-    'id': 'Thumbnail', 'es': 'Miniaturas',
+    'id': 'Thumbnail', 'es': 'Miniaturas', 'ar-EG': 'الصور المصغرة',
 }
 for locale, roadmap in roadmap_labels.items():
     filename = 'README.md' if locale == 'en' else f'docs/i18n/README.{locale}.md'
@@ -159,4 +159,4 @@ for document in (skill / 'SKILL.md', skill / 'references/getting-started.md',
         if not target.startswith(('https://', 'http://')):
             assert (document.parent / target).is_file(), (document, target)
 assert len(re.findall(r'^\d\. \*\*', finishing.read_text(), re.M)) == 5
-print("All nine READMEs, 20 landscape covers and the shared layout picker passed.")
+print(f"All {len(roadmap_labels)} READMEs, 20 landscape covers and the shared layout picker passed.")

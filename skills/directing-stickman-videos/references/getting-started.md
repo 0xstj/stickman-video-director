@@ -39,6 +39,7 @@ Resolve the guidance language using the priority above, then select its README f
 | tr | Turkish | [docs/i18n/README.tr.md](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.tr.md) |
 | id | Indonesian | [docs/i18n/README.id.md](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.id.md) |
 | es | Spanish | [docs/i18n/README.es.md](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.es.md) |
+| ar | Arabic | [docs/i18n/README.ar-EG.md](https://github.com/doorlessai/stickman-video-director/blob/main/docs/i18n/README.ar-EG.md) |
 
 Append `#a-styles` for the Model Engine catalog and `#b-styles` for the Code Engine catalog; these anchors are shared by every listed edition. Localize the visible link labels as well as choosing the right destination. For an unsupported language, keep the guidance and link labels in that language but use `README.md` for the catalog. Do not invent a translated filename or anchor, or silently fall back to Chinese.
 

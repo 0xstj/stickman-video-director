@@ -142,7 +142,8 @@ catalog_routing = guide_text.split("### Choose the public catalog language\n", 1
 catalog_rows = re.findall(r"^\| ([a-z]{2}) \| [^|]+ \| \[([^\]]+\.md)\]\((https://[^)]+)\) \|$", catalog_routing, re.M)
 expected_catalogs = {"en": "README.md", "zh": "docs/i18n/README.zh-CN.md", "ja": "docs/i18n/README.ja.md",
                      "ko": "docs/i18n/README.ko.md", "fr": "docs/i18n/README.fr.md", "pt": "docs/i18n/README.pt-BR.md",
-                     "tr": "docs/i18n/README.tr.md", "id": "docs/i18n/README.id.md", "es": "docs/i18n/README.es.md"}
+                     "tr": "docs/i18n/README.tr.md", "id": "docs/i18n/README.id.md", "es": "docs/i18n/README.es.md",
+                     "ar": "docs/i18n/README.ar-EG.md"}
 assert len(catalog_rows) == len(expected_catalogs)
 assert {language: filename for language, filename, _ in catalog_rows} == expected_catalogs
 for language, filename, url in catalog_rows:
@@ -246,7 +247,7 @@ print("Unified A onboarding, A1–A10 style routes, reference/package integrity 
 print("Prompt-only delivery, authorized Flow trial, runtime/edit mapping, recovery and scoped repair guidance passed.")
 print("Optional A references and proactive, non-blocking A5 guidance passed; visual/voice byte protection remains in verify-ab-preservation.py.")
 print("Independent B-style settings, defaults precedence and unchanged demo-voice policy passed.")
-print("Eight-language catalog destinations, shared anchors and English fallback instruction checks passed.")
+print(f"Catalog destinations for {len(expected_catalogs)} languages, shared anchors and English fallback instruction checks passed.")
 print("Static checks only; fresh-host conversational acceptance remains a separate test.")
 
 # Old public names still bypass the picker and route directly to the same IDs.
