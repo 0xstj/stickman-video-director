@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check eight-language parity against the approved Chinese A/B layout.
+"""Check localized README parity against the approved Chinese A/B layout.
 
 Wording is localized, not required to be a literal translation. These checks
 protect navigation, structure, examples, pinned media and setup boundaries.
@@ -669,4 +669,4 @@ for name in selected:
     assert "api.star-history.com/svg" in text
     print(f"{name}: navigation, A/B structure, 7 FAQs, media, links and examples passed.")
 
-print("Eight languages share the approved A/B layout; French follows Korean.")
+print(f"{len(navigation)} languages share the approved A/B layout; French follows Korean.")

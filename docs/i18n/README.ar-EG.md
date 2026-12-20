@@ -92,8 +92,8 @@
 <tr>
 <!-- a7:hero:start -->
 <td width="50%" align="center">
-<b>A7-</b><strong>تحريك الخرطوم المطاطي</strong><br>
-<a href="#a7"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · تحريك الخرطوم المطاطي" width="90%"></a>
+<b>A7-</b><strong>أسلوب التحريك بالأطراف المطاطية</strong><br>
+<a href="#a7"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · أسلوب التحريك بالأطراف المطاطية" width="90%"></a>
 </td>
 <!-- a7:hero:end -->
 <!-- b7:hero:start -->
@@ -207,7 +207,7 @@
 <table>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="شعار DeepTime" width="64"><br><strong>DeepTime</strong></a></td>
-<td><p>تقدم DeepTime وصولًا عبر API بالدفع حسب الاستخدام إلى نماذج ذكاء اصطناعي صينية رائدة؛ ولّد مقاطع متحركة ومقاطع رجال عصويين باستخدام Seedance (ابتداءً من 0.028 دولارًا في الثانية عند 480 بكسل) أو MiniMax H3، بالإضافة إلى DeepSeek وGLM وKimi وQwen.</p><p>عرض لفترة محدودة: رصيد مماثل 1:1 عند الشحن المؤهل — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">احصل على رصيد API إضافي حتى 15 دولارًا</a>.</p></td>
+<td><p>تقدم DeepTime وصولًا عبر API بالدفع حسب الاستخدام إلى نماذج ذكاء اصطناعي صينية رائدة؛ ولّد مقاطع متحركة ومقاطع رجال عصويين باستخدام Seedance (ابتداءً من 0.028 دولارًا في الثانية بدقة 480p) أو MiniMax H3، بالإضافة إلى DeepSeek وGLM وKimi وQwen.</p><p>عرض لفترة محدودة: رصيد مماثل 1:1 عند الشحن المؤهل — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">احصل على رصيد API إضافي حتى 15 دولارًا</a>.</p></td>
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="راعي مشروع APIMart" width="110"></a></td>
@@ -219,7 +219,7 @@
 </tr>
 <tr>
 <td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
-<td><p>لقطات واقعية أو مقدّمون بالذكاء الاصطناعي أو إعلانات منتجات؟ أضف مرجعًا أو فكرة: أفضل نماذج الفيديو بالذكاء الاصطناعي باشتراك واحد وشخصيات ثابتة الهيئة.</p><p>تحرّر Cutting Room الترجمة النصية والصوت تلقائيًا في دقائق على الويب، أو الهاتف المحمول، أو Claude Code / Codex عبر MCP — مع فيديو بدقة 1080 بكسل ابتداءً من 0.033 دولارًا في الثانية.</p><p>🔥 <strong>خصم 79% على اشتراك Advanced السنوي لفترة محدودة — أقل من 1.40 دولارًا في اليوم، نماذج شائعة غير محدودة للأعضاء الجدد.</strong> <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612">افتح الاستخدام غير المحدود + خصم 79%&nbsp;→</a></p></td>
+<td><p>لقطات واقعية أو مقدّمون بالذكاء الاصطناعي أو إعلانات منتجات؟ أضف مرجعًا أو فكرة: أفضل نماذج الفيديو بالذكاء الاصطناعي باشتراك واحد وشخصيات ثابتة الهيئة.</p><p>تحرّر Cutting Room الترجمة النصية والصوت تلقائيًا في دقائق على الويب، أو الهاتف المحمول، أو Claude Code / Codex عبر MCP — مع فيديو بدقة 1080p ابتداءً من 0.033 دولارًا في الثانية.</p><p>🔥 <strong>خصم 79% على اشتراك Advanced السنوي لفترة محدودة — أقل من 1.40 دولارًا في اليوم، نماذج شائعة غير محدودة للأعضاء الجدد.</strong> <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612">افتح الاستخدام غير المحدود + خصم 79%&nbsp;→</a></p></td>
 </tr>
 </table>
 
@@ -409,7 +409,7 @@ https://github.com/doorlessai/stickman-video-director
 
 <a id="a7"></a>
 
-### A7: تحريك الخرطوم المطاطي (Rubber Hose)
+### A7: أسلوب التحريك بالأطراف المطاطية (Rubber Hose)
 
 رجل عصوي بخطوط رفيعة يدخل مناظر عتيقة غنية بالتفاصيل، ويحوّل المواقف اليومية المحرجة إلى كوميديا مسرحية بإيماءات مطاطية ووجه معبّر وأداء متواصل. ألوان المريمية الهادئة والعاجي ولمسات حمراء باهتة صغيرة تحفظ سحر تلك الحقبة وتُبقي الشخصية واضحة.
 
@@ -418,7 +418,7 @@ https://github.com/doorlessai/stickman-video-director
 
 | مثال 1: سحابة تطارده | مثال 2: شارع ممطر |
 |:---:|:---:|
-| <a href="../../assets/readme/style-7-rubber-hose.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · تحريك الخرطوم المطاطي · مثال 1: سحابة تطارده" width="360"></a> | <a href="../../assets/readme/style-7-rubber-hose-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose-2.gif" alt="A7 · تحريك الخرطوم المطاطي · مثال 2: شارع ممطر" width="360"></a> |
+| <a href="../../assets/readme/style-7-rubber-hose.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose.gif" alt="A7 · أسلوب التحريك بالأطراف المطاطية · مثال 1: سحابة تطارده" width="360"></a> | <a href="../../assets/readme/style-7-rubber-hose-2.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4e621f1f91abe012715df94fc44897d5a61777b0/assets/readme/previews/style-7-rubber-hose-2.gif" alt="A7 · أسلوب التحريك بالأطراف المطاطية · مثال 2: شارع ممطر" width="360"></a> |
 | شوارع عتيقة مرسومة باليد · أداء مطاطي للشخصية | أجواء ممطرة · تفاعل مع الأدوات ولقطات ردود الفعل |
 
 ---

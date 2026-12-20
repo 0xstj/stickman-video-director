@@ -247,7 +247,7 @@ print("Unified A onboarding, A1–A10 style routes, reference/package integrity 
 print("Prompt-only delivery, authorized Flow trial, runtime/edit mapping, recovery and scoped repair guidance passed.")
 print("Optional A references and proactive, non-blocking A5 guidance passed; visual/voice byte protection remains in verify-ab-preservation.py.")
 print("Independent B-style settings, defaults precedence and unchanged demo-voice policy passed.")
-print("Eight-language catalog destinations, shared anchors and English fallback instruction checks passed.")
+print(f"Catalog destinations for {len(expected_catalogs)} languages, shared anchors and English fallback instruction checks passed.")
 print("Static checks only; fresh-host conversational acceptance remains a separate test.")
 
 # Old public names still bypass the picker and route directly to the same IDs.

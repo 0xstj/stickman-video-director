@@ -159,4 +159,4 @@ for document in (skill / 'SKILL.md', skill / 'references/getting-started.md',
         if not target.startswith(('https://', 'http://')):
             assert (document.parent / target).is_file(), (document, target)
 assert len(re.findall(r'^\d\. \*\*', finishing.read_text(), re.M)) == 5
-print("All nine READMEs, 20 landscape covers and the shared layout picker passed.")
+print(f"All {len(roadmap_labels)} READMEs, 20 landscape covers and the shared layout picker passed.")
