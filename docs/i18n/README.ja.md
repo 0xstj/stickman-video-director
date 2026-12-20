@@ -16,7 +16,7 @@
 
 **面倒な動画編集・アニメ付けは不要。月額50ドルのSaaS税もゼロ。毎日投稿を、もっと楽に。**
 
-[クイックスタート](#quick-start) · [Xのガイド](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [ロードマップ](#road-to-10000-stars--creator-ecosystem) · [コミュニティ](#community)
+[クイックスタート](#quick-start) · [Xのガイド](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [FAQ](#faq) · [ロードマップ](#road-to-10000-stars--creator-ecosystem) · [コミュニティ](#community)
 
 *⭐ 次のスタイル追加や新機能を見逃さないよう、ぜひ Star をお願いします！*
 
@@ -293,6 +293,10 @@ Code Engine（Bモード）を使って、次のテーマ／記事を魅力的�
 ```
 
 AIが画風に合ったサムネイル画像、動画タイトル、概要欄、固定コメントをまとめて生成します。モードの切り替えや再設定は不要です。
+
+> **B8 × T05 × B7**
+>
+> B8 の動画はそのままにして、サムネイルだけを T05 の構図と B7 のドット絵で作ってください。
 
 <a id="style-gallery"></a>
 
@@ -766,39 +770,24 @@ Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で�
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ 高クリック率サムネイル＆公開キット
+## 🖼️ YouTube サムネイルと公開キット
 
-**動画の魅力は、まずクリックされてこそ伝わります。** アニメーション完成後も同じワークフローで、画風に合ったサムネイル、高クリック率を狙うタイトル、視聴者の反応を引き出すフックをまとめて用意できます。
-
-**Model Engine と Code Engine** の両方で使える仕上げパックです。承認済みのキャラクターと画風に合わせたビジュアルフックに加え、公開用の YouTube メタデータを生成します。
+**画風（A/B）と構図（T）は自由に組み合わせられます。** 好きなサムネイルを選び、自分の物語に合わせましょう。初期設定では動画の画風を引き継ぎます。
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — 表情豊かな手描きの棒人間と、取り消し線の入ったカメラ" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — 巨大な石の障害物に向き合う先史時代のキャラクター" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — セル画調の侍、江戸の街並み、木版画風のセリフ書体" width="280"></a></td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T03"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T03.jpg" alt="A3 × T03 · THE FIRST JOB" width="320"></a><br><b>A3</b> × T03</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T05"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T05.jpg" alt="A5 × T05 · SAMURAI PAY TAXES?!" width="320"></a><br><b>A5</b> × T05</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T10"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T10.jpg" alt="A10 × T10 · OPEN FOR SPRING" width="320"></a><br><b>A10</b> × T10</td>
   </tr>
   <tr>
-    <td align="center">シンプルな問いと、一つの明確なシンボル。</td>
-    <td align="center">巨大な障害物で物語を立ち上げる。</td>
-    <td align="center">時代衣装、背景、見出し書体を統一。</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T11"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T11.jpg" alt="B1 × T11 · NO CAMERA. NOW WHAT?" width="320"></a><br><b>B1</b> × T11</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T15"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T15.jpg" alt="B5 × T15 · STOP FACE DRIFT" width="320"></a><br><b>B5</b> × T15</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T17"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T17.jpg" alt="B7 × T17 · LAST CHANCE!" width="320"></a><br><b>B7</b> × T17</td>
   </tr>
 </table>
 
-<table width="100%">
-  <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — 巨大な自分に向き合う小さな黒い棒人間と控えめな赤いアクセント" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — 作業カードに埋もれる赤い帽子のキャラクターと、一つの作業に集中する姿の対比" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — 深夜のスマホ、青い画面光、柔らかな手描き文字" width="280"></a></td>
-  </tr>
-  <tr>
-    <td align="center">極端なサイズ差で一つの対立を描く。</td>
-    <td align="center">忙しさと成果の違いをひと目で伝える。</td>
-    <td align="center">共感できる場面、絵画的な光、手描き文字。</td>
-  </tr>
-</table>
-
-*すべてのサムネイル案は、実績のある YouTube のパッケージング心理学を軸に設計しています。大胆な視覚的矛盾、明快なシルエット、スマホでも読みやすい文字を重視します。*
+<p align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en"><img src="../../assets/readme/thumbnails/browse-ja.svg" width="320" alt="全20種類のテンプレートを見る"></a></p>
 
 ### キットの内容：
 

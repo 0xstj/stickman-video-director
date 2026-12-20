@@ -16,7 +16,7 @@
 
 **복잡한 모션 그래픽 작업 불필요. 매달 50달러의 SaaS 구독료도 제로. 지치지 않고 매일 업로드.**
 
-[빠른 시작](#quick-start) · [X 가이드](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [로드맵](#road-to-10000-stars--creator-ecosystem) · [커뮤니티](#community)
+[빠른 시작](#quick-start) · [X 가이드](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [FAQ](#faq) · [로드맵](#road-to-10000-stars--creator-ecosystem) · [커뮤니티](#community)
 
 *⭐ 저장소를 Star하고 다음 스타일 업데이트와 새로운 기능을 가장 먼저 확인하세요.*
 
@@ -293,6 +293,10 @@ Code Engine(B 모드)을 사용해 다음 주제/글을 흥미로운 스틱맨 �
 ```
 
 AI가 스타일에 맞는 썸네일 이미지, 영상 제목, 설명, 고정 댓글 문구를 한 번에 생성합니다. 모드를 바꾸거나 다시 설정할 필요가 없습니다.
+
+> **B8 × T05 × B7**
+>
+> B8 영상은 그대로 두고 썸네일만 T05 구도와 B7 픽셀 아트로 만들어 줘.
 
 <a id="style-gallery"></a>
 
@@ -766,39 +770,24 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ 고클릭률 썸네일 & 게시 키트
+## 🖼️ YouTube 썸네일 및 게시 키트
 
-**아무리 좋은 영상도 먼저 클릭을 받아야 합니다.** 애니메이션을 완성한 뒤 같은 워크플로에서 화풍에 맞는 썸네일, 높은 클릭률을 노리는 제목, 시청자 참여를 유도하는 훅까지 준비하세요.
-
-**Model Engine과 Code Engine** 모두를 위한 통합 마무리 패키지입니다. 영상에서 승인한 캐릭터와 화풍에 맞춰 시각적 훅을 만들고, 바로 게시할 수 있는 YouTube 메타데이터를 함께 제공합니다.
+**원하는 화풍(A/B)과 구도(T)를 자유롭게 조합하세요.** 썸네일을 골라 내 이야기에 맞춰 보세요. 기본적으로 영상의 화풍을 유지합니다.
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — 표정이 풍부한 손그림 스틱맨과 취소선이 그어진 카메라" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — 거대한 돌 장애물에 맞서는 선사시대 캐릭터" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — 셀 셰이딩 사무라이, 에도 거리, 목판화풍 세리프 글자" width="280"></a></td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T03"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T03.jpg" alt="A3 × T03 · THE FIRST JOB" width="320"></a><br><b>A3</b> × T03</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T05"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T05.jpg" alt="A5 × T05 · SAMURAI PAY TAXES?!" width="320"></a><br><b>A5</b> × T05</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T10"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T10.jpg" alt="A10 × T10 · OPEN FOR SPRING" width="320"></a><br><b>A10</b> × T10</td>
   </tr>
   <tr>
-    <td align="center">간단한 질문과 명확한 상징 하나.</td>
-    <td align="center">거대한 장애물로 시작하는 이야기.</td>
-    <td align="center">시대 의상, 배경, 제목 글자의 조화.</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T11"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T11.jpg" alt="B1 × T11 · NO CAMERA. NOW WHAT?" width="320"></a><br><b>B1</b> × T11</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T15"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T15.jpg" alt="B5 × T15 · STOP FACE DRIFT" width="320"></a><br><b>B5</b> × T15</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T17"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T17.jpg" alt="B7 × T17 · LAST CHANCE!" width="320"></a><br><b>B7</b> × T17</td>
   </tr>
 </table>
 
-<table width="100%">
-  <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — 거대한 자신과 마주한 작은 검은 스틱맨, 절제된 붉은 포인트" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — 작업 카드에 파묻힌 빨간 모자 캐릭터와 한 가지 일에 집중하는 모습의 대비" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — 심야 스마트폰 스크롤, 푸른 화면빛, 부드러운 손글씨" width="280"></a></td>
-  </tr>
-  <tr>
-    <td align="center">극단적인 크기 차이로 보여주는 갈등 하나.</td>
-    <td align="center">바쁨과 효율의 차이를 한눈에.</td>
-    <td align="center">공감 가는 장면, 회화적 조명과 손글씨.</td>
-  </tr>
-</table>
-
-*모든 썸네일 콘셉트는 검증된 YouTube 패키징 심리학을 바탕으로 설계합니다. 강렬한 시각적 모순, 명확한 실루엣, 모바일에서도 읽기 쉬운 타이포그래피를 활용합니다.*
+<p align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en"><img src="../../assets/readme/thumbnails/browse-ko.svg" width="274" alt="템플릿 20개 모두 보기"></a></p>
 
 ### 키트 구성:
 

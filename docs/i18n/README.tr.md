@@ -16,7 +16,7 @@ Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 20 stil · Claude Code, 
 
 **Karmaşık After Effects kurgularına son. Aylık 50$'lık SaaS vergisi yok. Tükenmeden her gün yayınlayın.**
 
-[Hızlı Başlangıç](#quick-start) · [X’te Rehber](https://x.com/AveryRunsAI/status/2124444676937621723) · [SSS](#faq) · [Yol Haritası](#road-to-10000-stars--creator-ecosystem) · [Topluluk](#community)
+[Hızlı Başlangıç](#quick-start) · [X’te Rehber](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [SSS](#faq) · [Yol Haritası](#road-to-10000-stars--creator-ecosystem) · [Topluluk](#community)
 
 *⭐ Yeni stil güncellemelerini ve özellikleri kaçırmamak için projeye Star verin.*
 
@@ -293,6 +293,10 @@ Az önceki video için, onaylanan görsel stili koruyarak kapak ve yayın metinl
 ```
 
 AI, mod değiştirmeye veya yeniden yapılandırmaya gerek kalmadan stile uygun kapak görselini, video başlığını, açıklamayı ve sabitlenecek yorum metnini tek istekle hazırlar.
+
+> **B8 × T05 × B7**
+>
+> B8 videomu olduğu gibi bırak. Yalnızca küçük resim için T05 kompozisyonunu ve B7 piksel sanatı tarzını kullan.
 
 <a id="style-gallery"></a>
 
@@ -766,39 +770,24 @@ Yeni Code Engine stilleri ve kod tabanlı animasyonlar hazırlanıyor. [Projeye 
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ Yüksek Tıklanma Oranlı Küçük Resim ve Yayınlama Kiti
+## 🖼️ YouTube Küçük Resimleri ve Yayınlama Kiti
 
-**En iyi video bile önce tıklanmayı hak etmelidir.** Animasyon tamamlandığında aynı iş akışında görsel stile uygun küçük resimler, yüksek tıklanma oranını hedefleyen başlıklar ve izleyici etkileşimi sağlayan kancalar hazırlayın.
-
-Hem **Model Engine hem de Code Engine** için entegre bir son dokunuş paketi: videonuzun onaylanmış karakterine ve görsel stiline uygun görsel kancalar ile yayına hazır YouTube meta verileri üretir.
+**Dilediğiniz çizim tarzını (A/B) ve kompozisyonu (T) birleştirin.** Bir küçük resim seçip hikâyenize uyarlayın. Varsayılan olarak videonun çizim tarzı korunur.
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — etkileyici yüz ifadeli el çizimi çöp adam ve üzeri çizilmiş kamera" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — dev bir taş engelle karşılaşan tarih öncesi karakter" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — cel shading samuray, Edo sokağı ve ahşap baskı esintili serif yazılar" width="280"></a></td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T03"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T03.jpg" alt="A3 × T03 · THE FIRST JOB" width="320"></a><br><b>A3</b> × T03</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T05"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T05.jpg" alt="A5 × T05 · SAMURAI PAY TAXES?!" width="320"></a><br><b>A5</b> × T05</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T10"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T10.jpg" alt="A10 × T10 · OPEN FOR SPRING" width="320"></a><br><b>A10</b> × T10</td>
   </tr>
   <tr>
-    <td align="center">Basit bir soru ve tek, net bir simge.</td>
-    <td align="center">Dev bir engelle kurulan hikâye.</td>
-    <td align="center">Dönem kıyafeti, dekor ve başlık tipografisi.</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T11"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T11.jpg" alt="B1 × T11 · NO CAMERA. NOW WHAT?" width="320"></a><br><b>B1</b> × T11</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T15"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T15.jpg" alt="B5 × T15 · STOP FACE DRIFT" width="320"></a><br><b>B5</b> × T15</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T17"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T17.jpg" alt="B7 × T17 · LAST CHANCE!" width="320"></a><br><b>B7</b> × T17</td>
   </tr>
 </table>
 
-<table width="100%">
-  <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — devasa benliğiyle yüzleşen minik siyah çöp adam ve ölçülü kırmızı vurgu" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — iş akışı kartları altında kalan kırmızı bereli karaktere karşı tek ve net bir görev" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — gece geç saatte telefon kaydırma, mavi ekran ışığı ve yumuşak el yazısı" width="280"></a></td>
-  </tr>
-  <tr>
-    <td align="center">Aşırı ölçek farkıyla anlatılan tek çatışma.</td>
-    <td align="center">Meşgul mü, verimli mi? Bir bakışta anlaşılır.</td>
-    <td align="center">Tanıdık bir sahne, resimsel ışık ve el yazısı.</td>
-  </tr>
-</table>
-
-*Tüm küçük resim konseptleri, YouTube’da kanıtlanmış sunum psikolojisine dayanır: güçlü görsel çelişkiler, net siluetler ve mobilde okunaklı tipografi.*
+<p align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en"><img src="../../assets/readme/thumbnails/browse-tr.svg" width="274" alt="20 şablonun tümünü gör"></a></p>
 
 ### Kitin içeriği:
 

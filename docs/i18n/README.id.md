@@ -16,7 +16,7 @@ Naskah, voiceover, subtitle & suara · 20 gaya teruji · Untuk Claude Code, Code
 
 **Tanpa ribet animasi After Effects. Tanpa pajak langganan SaaS $50/bulan. Upload tiap hari tanpa burnout.**
 
-[Panduan Cepat](#quick-start) · [Panduan di X](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Komunitas](#community)
+[Panduan Cepat](#quick-start) · [Panduan di X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [FAQ](#faq) · [Roadmap](#road-to-10000-stars--creator-ecosystem) · [Komunitas](#community)
 
 *⭐ Berikan Star pada repositori ini untuk mendapatkan rilis gaya dan fitur terbaru.*
 
@@ -293,6 +293,10 @@ Buat thumbnail dan teks publikasi untuk video tadi dengan mempertahankan gaya vi
 ```
 
 AI akan membuat gambar thumbnail, judul video, deskripsi, dan teks komentar tersemat yang sesuai dengan gaya, tanpa perlu berpindah mode atau mengatur ulang konfigurasi.
+
+> **B8 × T05 × B7**
+>
+> Biarkan video B8 saya tetap seperti semula. Gunakan tata letak T05 dan gaya seni piksel B7 hanya untuk thumbnail.
 
 <a id="style-gallery"></a>
 
@@ -766,39 +770,24 @@ Gaya Code Engine dan animasi berbasis kode yang baru sedang disiapkan. [Beri Sta
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ Kit Thumbnail CTR Tinggi & Publikasi
+## 🖼️ Thumbnail YouTube dan Paket Publikasi
 
-**Video yang bagus tetap harus menarik klik terlebih dahulu.** Setelah animasi selesai, siapkan thumbnail yang sesuai, judul berpotensi CTR tinggi, dan pemantik interaksi penonton dalam alur kerja yang sama.
-
-Paket penyelesaian terpadu untuk **Model Engine dan Code Engine**: menghasilkan daya tarik visual yang sesuai dengan karakter dan gaya video yang sudah disetujui, lengkap dengan metadata YouTube siap tayang.
+**Padukan gaya visual (A/B) dan tata letak (T) sesuka Anda.** Pilih thumbnail dan sesuaikan dengan cerita Anda. Secara default, thumbnail mengikuti gaya video.
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="NO CAMERA? — stickman sketsa tangan ekspresif dan kamera yang dicoret" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="THE FIRST JOB — karakter prasejarah menghadapi rintangan batu raksasa" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURAI VS TAXES — samurai cel shading, jalanan Edo, dan huruf serif terinspirasi cetak cukil kayu" width="280"></a></td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T03"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T03.jpg" alt="A3 × T03 · THE FIRST JOB" width="320"></a><br><b>A3</b> × T03</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T05"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T05.jpg" alt="A5 × T05 · SAMURAI PAY TAXES?!" width="320"></a><br><b>A5</b> × T05</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T10"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T10.jpg" alt="A10 × T10 · OPEN FOR SPRING" width="320"></a><br><b>A10</b> × T10</td>
   </tr>
   <tr>
-    <td align="center">Satu pertanyaan sederhana dan satu simbol yang jelas.</td>
-    <td align="center">Awal cerita dengan rintangan yang sangat besar.</td>
-    <td align="center">Kostum zaman, latar, dan tipografi judul yang selaras.</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T11"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T11.jpg" alt="B1 × T11 · NO CAMERA. NOW WHAT?" width="320"></a><br><b>B1</b> × T11</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T15"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T15.jpg" alt="B5 × T15 · STOP FACE DRIFT" width="320"></a><br><b>B5</b> × T15</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T17"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T17.jpg" alt="B7 × T17 · LAST CHANCE!" width="320"></a><br><b>B7</b> × T17</td>
   </tr>
 </table>
 
-<table width="100%">
-  <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="YOU vs YOU — stickman hitam kecil berhadapan dengan versi dirinya yang raksasa, dengan aksen merah sederhana" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="BUSY ≠ BETTER — karakter bertopi merah tertimbun kartu pekerjaan dibandingkan dengan satu tugas yang jelas" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. AGAIN. — menggulir ponsel larut malam, cahaya layar biru, dan tulisan tangan lembut" width="280"></a></td>
-  </tr>
-  <tr>
-    <td align="center">Satu konflik melalui perbedaan skala ekstrem.</td>
-    <td align="center">Sibuk atau efektif, langsung terlihat.</td>
-    <td align="center">Adegan yang akrab, cahaya lukis, dan tulisan tangan.</td>
-  </tr>
-</table>
-
-*Semua konsep thumbnail dirancang dengan psikologi pengemasan YouTube yang telah teruji: kontradiksi visual yang kuat, siluet bersih, dan tipografi yang terbaca di ponsel.*
+<p align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en"><img src="../../assets/readme/thumbnails/browse-id.svg" width="274" alt="Lihat semua 20 templat"></a></p>
 
 ### Isi kit:
 

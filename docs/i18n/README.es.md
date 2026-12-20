@@ -16,7 +16,7 @@ Guion, voz en off, subtítulos y sonido · 20 estilos probados · Para Claude Co
 
 **Sin After Effects. Sin impuesto SaaS de $50/mes. Publica a diario sin agotarte.**
 
-[Inicio rápido](#quick-start) · [Guía en X](https://x.com/AveryRunsAI/status/2124444676937621723) · [FAQ](#faq) · [Hoja de ruta](#road-to-10000-stars--creator-ecosystem) · [Comunidad](#community)
+[Inicio rápido](#quick-start) · [Guía en X](https://x.com/AveryRunsAI/status/2124444676937621723) · [Thumbnail](#thumbnail-publishing-kit) · [FAQ](#faq) · [Hoja de ruta](#road-to-10000-stars--creator-ecosystem) · [Comunidad](#community)
 
 *⭐ Dale una estrella al proyecto para no perderte los próximos estilos y novedades.*
 
@@ -293,6 +293,10 @@ Crea una miniatura, un título, una descripción y un comentario fijado para el 
 ```
 
 La IA generará una miniatura, un título, una descripción y un comentario fijado a juego en un solo paso, sin cambiar de modo ni reconfigurar nada.
+
+> **B8 × T05 × B7**
+>
+> Mantén mi vídeo B8 tal como está. Usa la composición T05 y el estilo pixel art B7 solo para la miniatura.
 
 <a id="style-gallery"></a>
 
@@ -765,39 +769,24 @@ Nuevos estilos de Code Engine y animaciones procedurales están en preparación.
 <!-- thumbnail-publishing-kit:start -->
 <a id="thumbnail-publishing-kit"></a>
 
-## 🖼️ Kit de miniaturas de alto CTR y publicación
+## 🖼️ Miniaturas de YouTube y kit de publicación
 
-**Tu video solo vale lo que vale el clic.** Cuando tu animación esté completa, orquesta en el mismo flujo miniaturas a juego, títulos de alto CTR y ganchos de interacción con los espectadores.
-
-Un paquete de acabado integrado para **Model Engine y Code Engine**: genera ganchos visuales adaptados al personaje y al estilo artístico aprobados de tu video, con metadatos de YouTube listos para publicar.
+**Combina cualquier estilo visual (A/B) con cualquier composición (T).** Elige una miniatura y adáptala a tu historia. Por defecto se conserva el estilo del vídeo.
 
 <table width="100%">
   <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/no-camera.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/no-camera.jpg" alt="¿SIN CÁMARA? — stickman expresivo dibujado a mano y cámara tachada" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/first-job.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/first-job.jpg" alt="EL PRIMER TRABAJO — personaje prehistórico frente a un obstáculo de bloques de piedra" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a5-samurai-taxes.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a5-samurai-taxes.jpg" alt="SAMURÁI VS IMPUESTOS — samurái con sombreado cel, calle de Edo y letras serif inspiradas en grabados de madera" width="280"></a></td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T03"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T03.jpg" alt="A3 × T03 · THE FIRST JOB" width="320"></a><br><b>A3</b> × T03</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T05"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T05.jpg" alt="A5 × T05 · SAMURAI PAY TAXES?!" width="320"></a><br><b>A5</b> × T05</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T10"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T10.jpg" alt="A10 × T10 · OPEN FOR SPRING" width="320"></a><br><b>A10</b> × T10</td>
   </tr>
   <tr>
-    <td align="center">Una pregunta simple y un símbolo claro.</td>
-    <td align="center">Un planteamiento de historia con un obstáculo enorme.</td>
-    <td align="center">Vestuario de época, escenario y letras decorativas.</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T11"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T11.jpg" alt="B1 × T11 · NO CAMERA. NOW WHAT?" width="320"></a><br><b>B1</b> × T11</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T15"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T15.jpg" alt="B5 × T15 · STOP FACE DRIFT" width="320"></a><br><b>B5</b> × T15</td>
+    <td width="33%" align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en/T17"><img src="../../skills/directing-stickman-videos/assets/thumbnail-templates/T17.jpg" alt="B7 × T17 · LAST CHANCE!" width="320"></a><br><b>B7</b> × T17</td>
   </tr>
 </table>
 
-<table width="100%">
-  <tr>
-    <td align="center"><a href="../../assets/readme/thumbnails/a1-you-vs-you.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a1-you-vs-you.jpg" alt="TÚ vs TÚ — una diminuta figura de palitos negra enfrentando a su yo enorme, con un acento rojo contenido" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a2-busy-vs-better.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a2-busy-vs-better.jpg" alt="OCUPADO ≠ MEJOR — personaje de gorro rojo saturado de tarjetas de trabajo frente a una sola tarea clara" width="280"></a></td>
-    <td align="center"><a href="../../assets/readme/thumbnails/a4-3am-again.jpg"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@ae1685ba812f9686463f319fe6f0d4eb7d581433/assets/readme/thumbnails/a4-3am-again.jpg" alt="3AM. OTRA VEZ. — desplazamiento nocturno, luz azul del teléfono y tipografía suave escrita a mano" width="280"></a></td>
-  </tr>
-  <tr>
-    <td align="center">Un conflicto, contado con escala extrema.</td>
-    <td align="center">Ocupado contra efectivo, de un vistazo.</td>
-    <td align="center">Una escena con la que identificarse, luz pintada y letras a mano.</td>
-  </tr>
-</table>
-
-*Todos los conceptos de miniatura se diseñan con la psicología probada del empaquetado de YouTube: contradicciones visuales marcadas, siluetas limpias y tipografía legible en el móvil.*
+<p align="center"><a href="https://doorlessai.github.io/stickman-video-director/thumbnails/#en"><img src="../../assets/readme/thumbnails/browse-es.svg" width="274" alt="Ver las 20 plantillas"></a></p>
 
 ### Qué incluye el kit:
 

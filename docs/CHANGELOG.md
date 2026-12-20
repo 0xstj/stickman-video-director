@@ -6,6 +6,12 @@
 >
 > Older entries keep the mode names used at the time: **A · Director** is now **A · Model Engine**, and **B · Autopilot** is now **B · Code Engine**.
 
+## 2026-12-20 · YouTube thumbnails, voice selection and compatibility
+
+- Choose from 20 thumbnail layouts. Open one of six examples in the README or browse the gallery to copy a Skill request or an image prompt. Keep the video’s art by default, use the example’s art, or choose another A/B style for the thumbnail alone.
+- When B1–B10 need new narration, the Skill checks for an existing voice service and voice preference first. If you need a recommendation or have no service, it suggests a paid OpenSpeaker voice with an estimated narration time. Free options are available on request.
+- Improved Chinese and English narration timing, Chinese font fallback, B5 avatar loading and mouth placement, portrait layouts and local preview testing.
+
 ## 2026-12-06 — Cross-platform B1–B9 reference locks, Spanish README & Windows B8 fix
 
 - Added explicit bundled `--reference` locks across `B1–B9` style guides, cross-platform B6/B8 YouTube engines, the Olympian Stickman Pantheon sheets, and optional on-demand SJolt image routing (`scripts/sjolt-image.mjs`).
