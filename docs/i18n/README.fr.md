@@ -85,7 +85,7 @@ Script, voix off, sous-titres et son · 20 styles éprouvés · Pour Claude Code
 <!-- b6:hero:start -->
 <td width="50%" align="center">
 <b>B6-</b><strong>Meme Story Animation</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
@@ -622,24 +622,24 @@ Faites de votre avatar préféré la voix de votre chaîne ; l’utilisation de 
 
 ### B6 : Meme Story Animation
 
-Des expressions de meme, des traits dessinés à la main et des couleurs douces transforment les récits insolites en courts dessins animés pleins de vie. Les décors larges laissent de la place aux personnages, aux accessoires et à la caméra. Le style visuel s’inspire de la chaîne YouTube [@RicksClips3000](https://www.youtube.com/@RicksClips3000) (**environ 180 000 abonnés**).
+Des mimiques exagérées dignes des mèmes, un trait irrégulier à main levée et des couleurs douces. De rapides travellings à travers des décors tout en profondeur donnent du relief aux récits qui défient le bon sens. Un style inspiré de [@RicksClips3000](https://www.youtube.com/@RicksClips3000) sur YouTube (**plus de 250 000 abonnés**).
 
-- **À l’écran** : Des traits d’encre d’épaisseur variable, une peinture mate et une lumière douce donnent à la tête, au corps et au décor une touche dessinée à la main cohérente, **pour un meilleur rendu en format vertical**.
-- **En mouvement** : Travellings latéraux, profondeur par plans, échanges d’objets et gros plans de réaction suivent le récit, avec des pauses pour lire chaque gag.
-- **Pour raconter** : Anecdotes historiques, escroqueries, comédies absurdes et récits à chute.
+- **À l’écran** : De grosses têtes et des membres fins se détachent sur des décors dessinés à la main tout en profondeur. De loin, on lit la posture. De près, un sourcil levé suffit à faire rire. À privilégier **pour un meilleur rendu en format vertical**.
+- **En mouvement** : Un plan large situe l’action. La caméra suit le geste jusqu’au détail décisif, recule pour en révéler les conséquences et s’attarde sur la réaction des personnages.
+- **Pour raconter** : Anecdotes historiques, curiosités scientifiques, expériences de psychologie, arnaques et failles du règlement.
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">Exemple 1 : L’homme qui a vendu la tour Eiffel</th>
-    <th width="50%" align="center">Exemple 2 : Hong Kong des années 1990 · Brioches et arcade</th>
+    <th width="50%" align="center">Exemple 1 : Le vœu du pissenlit</th>
+    <th width="50%" align="center">Exemple 2 : Le magicien qui disparaît</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="Exemple 1 : L’homme qui a vendu la tour Eiffel" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="Exemple 2 : Hong Kong des années 1990 · Brioches et arcade" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-dandelion-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="Exemple 1 : Le vœu du pissenlit" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-magician-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-magician-16x9.gif" alt="Exemple 2 : Le magicien qui disparaît" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">Expressions exagérées · Animation de personnages dessinés à la main · Rebondissements</td>
-    <td align="center">Narration The Pharaoh 3 · Interactions entre personnages · Changements de décor</td>
+    <td align="center">Narration The Pharaoh 3 · Suivi de la graine · Vue sur le pré fleuri</td>
+    <td align="center">Narration The Pharaoh 3 · Jeu en duo · Chute comique</td>
   </tr>
 </table>
 

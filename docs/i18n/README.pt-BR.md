@@ -85,7 +85,7 @@ Roteiro, locução, legendas e som · 20 estilos testados · Para Claude Code, C
 <!-- b6:hero:start -->
 <td width="50%" align="center">
 <b>B6-</b><strong>Meme Story Animation</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
@@ -622,24 +622,24 @@ Transforme seu avatar favorito no apresentador do canal; o uso de personagens co
 
 ### B6: Meme Story Animation
 
-Expressões de meme, traços soltos à mão e cores suaves transformam histórias curiosas em animações curtas e vivas. Cenários amplos dão espaço aos personagens, objetos e movimentos de câmera. O estilo visual se inspira no canal do YouTube [@RicksClips3000](https://www.youtube.com/@RicksClips3000) (**cerca de 180 mil inscritos**).
+Expressões exageradas de meme, traços irregulares feitos à mão e cores suaves dão o tom. A câmera segue os personagens em alta velocidade por cenários cheios de profundidade, dando força dramática a histórias que desafiam o senso comum. Estilo inspirado em [@RicksClips3000](https://www.youtube.com/@RicksClips3000) no YouTube (**mais de 250 mil inscritos**).
 
-- **O visual**: Traços de tinta de espessura variável, pintura fosca e luz suave mantêm a cabeça, o corpo e o cenário no mesmo estilo desenhado à mão, **com melhor resultado no formato vertical**.
-- **O movimento**: Travellings laterais, profundidade em camadas, entrega de objetos e closes de reação acompanham a história, com pausas para entender cada gag.
-- **Para contar**: Curiosidades históricas, golpes, comédia absurda e histórias curtas com reviravolta.
+- **O visual**: Cabeças grandes e membros finos se destacam em cenários desenhados à mão com vários planos de profundidade. De longe, dá para ler a postura. De perto, basta levantar uma sobrancelha para fazer graça, **com melhor resultado no formato vertical**.
+- **O movimento**: O plano aberto situa os personagens. A câmera acompanha o gesto até o detalhe decisivo, recua para mostrar o resultado e faz uma pausa na reação.
+- **Para contar**: Curiosidades históricas, ciência que desafia a intuição, experimentos de psicologia e histórias que revelam golpes ou brechas nas regras.
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">Exemplo 1: O homem que vendeu a Torre Eiffel</th>
-    <th width="50%" align="center">Exemplo 2: Hong Kong dos anos 1990 · Pães e fliperamas</th>
+    <th width="50%" align="center">Exemplo 1: O desejo do dente-de-leão</th>
+    <th width="50%" align="center">Exemplo 2: O mágico que desapareceu</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="Exemplo 1: O homem que vendeu a Torre Eiffel" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="Exemplo 2: Hong Kong dos anos 1990 · Pães e fliperamas" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-dandelion-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="Exemplo 1: O desejo do dente-de-leão" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-magician-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-magician-16x9.gif" alt="Exemplo 2: O mágico que desapareceu" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">Expressões exageradas · Animação de personagens desenhados à mão · Reviravoltas</td>
-    <td align="center">Narração The Pharaoh 3 · Interação entre personagens · Mudanças de cena</td>
+    <td align="center">Narração The Pharaoh 3 · Câmera segue a semente · Campo florido</td>
+    <td align="center">Narração The Pharaoh 3 · Dupla em cena · Reviravolta cômica</td>
   </tr>
 </table>
 

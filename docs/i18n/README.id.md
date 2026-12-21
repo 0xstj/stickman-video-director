@@ -85,7 +85,7 @@ Naskah, voiceover, subtitle & suara · 20 gaya teruji · Untuk Claude Code, Code
 <!-- b6:hero:start -->
 <td width="50%" align="center">
 <b>B6-</b><strong>Meme Story Animation</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
@@ -622,24 +622,24 @@ Jadikan avatar favorit Anda pembawa acara di channel Anda; penggunaan karakter t
 
 ### B6: Meme Story Animation
 
-Ekspresi meme yang berlebihan, garis gambar tangan yang lepas, dan warna lembut menghidupkan kisah unik menjadi animasi pendek. Gaya visualnya terinspirasi oleh [@RicksClips3000](https://www.youtube.com/@RicksClips3000) di YouTube (**sekitar 180 ribu subscriber**). Latar yang luas memberi ruang gerak bagi tokoh, properti, dan kamera.
+Ekspresi berlebihan ala meme berpadu dengan goresan tangan yang tak beraturan dan warna lembut. Kamera mengikuti gerak tokoh dengan cepat di tengah latar berlapis yang terasa berdimensi, membuat kisah yang bertentangan dengan intuisi terasa lebih dramatis. Terinspirasi oleh [@RicksClips3000](https://www.youtube.com/@RicksClips3000) di YouTube (**lebih dari 250 ribu subscriber**).
 
-- **Tampilannya**: Garis tinta dengan ketebalan bervariasi, cat matte, dan pencahayaan lembut menjaga keselarasan gaya gambar tangan pada kepala, tubuh, dan latar; **hasilnya lebih baik dalam format vertikal**.
-- **Gerak**: Pelacakan menyamping, kedalaman berlapis, penyerahan benda, dan close-up reaksi mengikuti cerita, dengan jeda agar setiap aksi dan lelucon terbaca.
-- **Cocok untuk**: Keanehan sejarah, kisah penipuan, komedi absurd, dan cerita pendek dengan kejutan di akhir.
+- **Tampilannya**: Kepala besar dan anggota tubuh yang ramping menonjol di latar gambar tangan yang berlapis. Dari jauh, gerak seluruh tubuh terlihat jelas. Dari dekat, satu alis terangkat saja sudah lucu. Untuk gaya ini, **hasilnya lebih baik dalam format vertikal**.
+- **Gerak**: Mulai dengan bidikan lebar untuk memperlihatkan tokoh dan lingkungan. Kamera mengikuti gerakan hingga ke detail penentu, mundur untuk menunjukkan akibatnya, lalu berhenti sejenak pada reaksi tokoh.
+- **Cocok untuk**: Kisah unik dalam sejarah, sains di luar dugaan, eksperimen psikologi, serta cerita yang membongkar penipuan dan celah aturan.
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">Contoh 1: Pria yang menjual Menara Eiffel</th>
-    <th width="50%" align="center">Contoh 2: Hong Kong 1990-an · Roti dan arkade</th>
+    <th width="50%" align="center">Contoh 1: Harapan Bunga Dandelion</th>
+    <th width="50%" align="center">Contoh 2: Pesulap yang Menghilang</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="Contoh 1: Pria yang menjual Menara Eiffel" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="Contoh 2: Hong Kong 1990-an · Roti dan arkade" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-dandelion-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="Contoh 1: Harapan Bunga Dandelion" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-magician-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-magician-16x9.gif" alt="Contoh 2: Pesulap yang Menghilang" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">Ekspresi berlebihan · Animasi karakter gambar tangan · Kejutan cerita</td>
-    <td align="center">Narasi The Pharaoh 3 · Interaksi antartokoh · Pergantian adegan</td>
+    <td align="center">Narasi The Pharaoh 3 · Mengikuti benih · Hamparan bunga</td>
+    <td align="center">Narasi The Pharaoh 3 · Interaksi dua tokoh · Kejutan lucu</td>
   </tr>
 </table>
 

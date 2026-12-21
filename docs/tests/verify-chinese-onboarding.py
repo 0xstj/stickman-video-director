@@ -211,8 +211,8 @@ for filename in ("style-8-graphic-novel.gif", "style-8-graphic-novel-2.gif", "b8
     assert f"assets/readme/previews/{filename}" in previews
 assert "assets/readme/previews/b5-character-explainer.gif" in previews
 assert "assets/readme/previews/b5-character-explainer-crazymei.gif" in previews
-assert "assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" in previews
-assert "assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" in previews
+assert "assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" in previews
+assert "assets/readme/previews/b6-dynamic-meme-magician-16x9.gif" in previews
 for name in ("b4-dispatch", "b4-death-clock"):
     assert f"assets/readme/previews/{name}.gif" in previews
 for a6_name in ("flow", "mcp"):

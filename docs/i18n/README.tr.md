@@ -85,7 +85,7 @@ Senaryo, seslendirme, altyazı ve ses · Kanıtlanmış 20 stil · Claude Code, 
 <!-- b6:hero:start -->
 <td width="50%" align="center">
 <b>B6-</b><strong>Meme Story Animation</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
@@ -622,24 +622,24 @@ Sevdiğiniz avatarı kanalınızın sunucusuna dönüştürün; tanınmış kara
 
 ### B6: Meme Story Animation
 
-Abartılı meme ifadeleri, serbest el çizgileri ve yumuşak renkler, sıra dışı hikâyeleri canlı kısa animasyonlara dönüştürür. Görsel tarz, YouTube’daki [@RicksClips3000](https://www.youtube.com/@RicksClips3000) kanalından (**yaklaşık 180 bin abone**) ilham alır. Geniş sahneler karakterlere, nesnelere ve kameraya hareket alanı açar.
+İnternet mizahına özgü abartılı yüz ifadeleri, elde çizilmiş düzensiz çizgiler ve yumuşak renkler bir araya gelir. Derinlikli sahnelerde karakterleri hızla takip eden kamera, bildiklerimizi tersine çeviren hikâyelere gerilim katar. Bu tarz, YouTube’daki [@RicksClips3000](https://www.youtube.com/@RicksClips3000) kanalından (**250 binden fazla abone**) esinleniyor.
 
-- **Görünüm**: Kalınlığı değişen mürekkep çizgileri, mat boyama ve yumuşak ışık, başı, bedeni ve sahneyi tutarlı bir el çizimi tarzında birleştirir; **dikey formatta daha iyi sonuç verir**.
-- **Hareket**: Yanal takip, katmanlı derinlik, nesne alışverişi ve tepki yakın planları hikâyeyi izler; her esprinin anlaşılması için duraklamalar bırakır.
-- **İyi anlattığı konular**: Tarihin tuhaf olayları, dolandırıcılık hikâyeleri, absürt komedi ve sürpriz sonlu kısa öyküler.
+- **Görünüm**: Büyük başlı, ince kollu ve bacaklı karakterler derinlikli el çizimi sahnelerde öne çıkar. Uzaktan tüm beden hareketleri okunur, yakından tek bir kaş hareketi güldürür. Bu tarz **dikey formatta daha iyi sonuç verir**.
+- **Hareket**: Geniş plan karakterleri ve çevreyi tanıtır. Kamera hareketi izleyerek kilit ayrıntıya yaklaşır, sonucu göstermek için geri çekilir ve karakterin tepkisinde bir an durur.
+- **İyi anlattığı konular**: Tarihten tuhaf olaylar, şaşırtıcı bilimsel gerçekler, psikoloji deneyleri, dolandırıcılık yöntemleri ve kurallardaki açıklar.
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">Örnek 1: Eyfel Kulesi’ni satan adam</th>
-    <th width="50%" align="center">Örnek 2: 1990’lar Hong Kong’u · Çörek ve atari</th>
+    <th width="50%" align="center">Örnek 1: Karahindibanın dileği</th>
+    <th width="50%" align="center">Örnek 2: Kaybolan sihirbaz</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="Örnek 1: Eyfel Kulesi’ni satan adam" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="Örnek 2: 1990’lar Hong Kong’u · Çörek ve atari" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-dandelion-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="Örnek 1: Karahindibanın dileği" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-magician-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-magician-16x9.gif" alt="Örnek 2: Kaybolan sihirbaz" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">Abartılı ifadeler · El çizimi karakter animasyonu · Öyküde sürprizler</td>
-    <td align="center">The Pharaoh 3 anlatımı · Karakter etkileşimleri · Sahne geçişleri</td>
+    <td align="center">The Pharaoh 3 anlatımı · Tohum takibi · Çiçek tarlası</td>
+    <td align="center">The Pharaoh 3 anlatımı · İkili sahne · Komik sürpriz</td>
   </tr>
 </table>
 

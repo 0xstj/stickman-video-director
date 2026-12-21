@@ -85,7 +85,7 @@
 <!-- b6:hero:start -->
 <td width="50%" align="center">
 <b>B6-</b><strong>动感 Meme 风</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · 动感 Meme 风" width="90%"></a>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="B6 · 动感 Meme 风" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
@@ -622,24 +622,24 @@ AI 将为你一键生成匹配画风的封面图、视频标题、简介和置�
 
 ### B6：动感 Meme 风
 
-夸张的 Meme 表情、不规则手绘线条和柔和色彩，把离奇故事演成有笑点的短动画。画风灵感来自 YouTube [@RicksClips3000](https://www.youtube.com/@RicksClips3000)（**约 18 万订阅者**）。宽大的场景让人物、道具和镜头都有活动空间。
+夸张的 Meme 表情、不规则的手绘线条和柔和的色彩，配合富有纵深感的场景与快速跟拍，让反常识的故事充满戏剧张力。画风灵感来自 YouTube [@RicksClips3000](https://www.youtube.com/@RicksClips3000)（**超过 25 万订阅者**）。
 
-- **视觉亮点**：轻重不一的墨线、哑光颜料和柔和光影，头部、身体与场景保持统一的手绘笔触，**竖屏效果更好**。
-- **动态表现**：横向跟拍、前后景视差、道具交接和反应特写随剧情衔接，快慢之间留出看清动作与笑点的停顿。
-- **适合内容**：历史奇闻、骗局故事、荒诞喜剧，以及结尾有反转的短故事。
+- **视觉亮点**：手绘场景有纵深。远景看全身动作，特写里大头火柴人挑个眉就有戏。**竖屏效果更好**。
+- **动态表现**：镜头拉远交代全貌，跟着人物穿过不同场景，快速推近关键道具，再停一拍看人物的反应。
+- **适合内容**：历史奇闻、反常识科普、心理实验，以及拆解骗局和规则漏洞的短故事。
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">样片 1：卖掉埃菲尔铁塔的人</th>
-    <th width="50%" align="center">样片 2：90 年代香港 · 菠萝包与街机</th>
+    <th width="50%" align="center">样片 1：蒲公英的愿望</th>
+    <th width="50%" align="center">样片 2：消失的魔术师</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="样片 1：卖掉埃菲尔铁塔的人" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="样片 2：90 年代香港 · 菠萝包与街机" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-dandelion-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="样片 1：蒲公英的愿望" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-magician-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-magician-16x9.gif" alt="样片 2：消失的魔术师" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">夸张表情 · 手绘角色动画 · 剧情反转</td>
-    <td align="center">The Pharaoh 3 旁白 · 多人互动 · 场景切换</td>
+    <td align="center">The Pharaoh 3 旁白 · 跟拍种子 · 花海远景</td>
+    <td align="center">The Pharaoh 3 旁白 · 双人互动 · 喜剧反转</td>
   </tr>
 </table>
 

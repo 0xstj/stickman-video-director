@@ -85,7 +85,7 @@
 <!-- b6:hero:start -->
 <td width="50%" align="center">
 <b>B6-</b><strong>Meme Story Animation</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
@@ -622,24 +622,24 @@ B1, B2, B3… 순서로 추가하며, 각 스타일에 해당하는 완성 영�
 
 ### B6: Meme Story Animation
 
-과장된 밈 표정, 자유로운 손그림 선, 부드러운 색으로 기묘한 이야기를 생동감 있는 짧은 애니메이션으로 만듭니다. 넓은 장면은 인물과 소품, 카메라가 움직일 공간을 제공합니다. 이 스타일은 YouTube의 [@RicksClips3000](https://www.youtube.com/@RicksClips3000)(**구독자 약 18만 명**)에서 영감을 받았습니다.
+인터넷 밈처럼 과장된 표정에 손으로 그린 듯한 불규칙한 선과 부드러운 색감이 어우러집니다. 깊이감 있는 공간을 누비는 인물을 카메라가 빠르게 따라가며 상식을 뒤집는 이야기에 긴장감을 더합니다. 유튜브 채널 [@RicksClips3000](https://www.youtube.com/@RicksClips3000)(**구독자 25만 명 이상**)에서 영감을 받은 그림체입니다.
 
-- **화면의 매력**: 굵기에 변화가 있는 잉크 선, 무광 채색과 부드러운 빛으로 머리·몸·배경의 손그림 질감을 통일하며, **세로형에서 효과가 더 좋습니다**.
-- **움직임**: 가로 추적, 전경과 배경의 시차, 소품 전달과 반응 클로즈업을 이야기에 맞춰 연결하고 동작과 웃음을 읽을 여유를 둡니다.
-- **잘 어울리는 이야기**: 역사의 기이한 사건, 사기 이야기, 부조리 코미디와 반전 단편.
+- **화면의 매력**: 깊이감 있는 손그림 배경에 머리가 크고 팔다리가 가는 스틱맨이 돋보입니다. 멀리서는 온몸의 움직임이 또렷하고, 가까이서는 눈썹만 올려도 웃음을 줍니다. **세로형에서 효과가 더 좋습니다**.
+- **움직임**: 넓은 화면으로 인물과 주변을 보여 준 뒤 동작을 따라 핵심 단서에 다가갑니다. 다시 화면을 넓혀 결과를 보여 주고 인물의 반응에서 한 박자 쉽니다.
+- **잘 어울리는 이야기**: 역사 속 기이한 사건, 상식을 뒤집는 과학 이야기, 심리 실험, 사기 수법과 규칙의 허점을 파헤치는 이야기.
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">예시 1: 에펠탑을 판 남자</th>
-    <th width="50%" align="center">예시 2: 1990년대 홍콩 · 파인애플번과 오락실</th>
+    <th width="50%" align="center">예시 1: 민들레의 소원</th>
+    <th width="50%" align="center">예시 2: 사라진 마술사</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="예시 1: 에펠탑을 판 남자" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="예시 2: 1990년대 홍콩 · 파인애플번과 오락실" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-dandelion-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="예시 1: 민들레의 소원" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-magician-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-magician-16x9.gif" alt="예시 2: 사라진 마술사" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">과장된 표정 · 손그림 캐릭터 애니메이션 · 반전 있는 이야기</td>
-    <td align="center">The Pharaoh 3 내레이션 · 인물 간 상호작용 · 장면 전환</td>
+    <td align="center">The Pharaoh 3 내레이션 · 씨앗을 따라가는 카메라 · 꽃밭 전경</td>
+    <td align="center">The Pharaoh 3 내레이션 · 두 사람의 호흡 · 코믹한 반전</td>
   </tr>
 </table>
 

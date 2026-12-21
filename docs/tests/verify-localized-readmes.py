@@ -136,8 +136,8 @@ expected_images = images(cn)
 assert len(expected_images) == 72 and len(set(expected_images)) == 53
 pinned = "https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@"
 b6_previews = [
-    pinned + "7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/" + filename
-    for filename in ("b6-dynamic-meme-eiffel-16x9.gif", "b6-dynamic-meme-hong-kong-v90-20s.gif")
+    pinned + "788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/" + filename
+    for filename in ("b6-dynamic-meme-dandelion-16x9.gif", "b6-dynamic-meme-magician-16x9.gif")
 ]
 local_previews = {
     "assets/readme/previews/b7-pixel-theater.gif",
@@ -430,22 +430,22 @@ for name in selected:
         assert (root / video).is_file(), (name, video)
     assert "Character Explainer Style" not in text, name
     b6 = section(text, "b6", '<!-- b6:section:end -->')
-    b6_videos = ["assets/readme/b6-dynamic-meme-eiffel-16x9.mp4", "assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"]
+    b6_videos = ["assets/readme/b6-dynamic-meme-dandelion-16x9.mp4", "assets/readme/b6-dynamic-meme-magician-16x9.mp4"]
     assert mp4s(b6) == b6_videos, (name, "approved B6 landscape pair")
     assert b6.count('<th width="50%"') == 2 and b6.count('width="360"') == 2, (name, "paired B6 gallery")
     assert len(re.findall(r"^- \*\*", b6, re.M)) == 3, (name, "B6 visuals, motion and use cases")
     # The approved gallery uses story titles instead of duration/ratio labels.
     sample_titles = {
-        "en": ["Example 1: The Man Who Sold the Eiffel Tower", "Example 2: 1990s Hong Kong · Buns and Arcades"],
-        "zh-CN": ["样片 1：卖掉埃菲尔铁塔的人", "样片 2：90 年代香港 · 菠萝包与街机"],
-        "ja": ["作例1：エッフェル塔を売った男", "作例2：90年代の香港 · パイナップルパンとゲームセンター"],
-        "ko": ["예시 1: 에펠탑을 판 남자", "예시 2: 1990년대 홍콩 · 파인애플번과 오락실"],
-        "fr": ["Exemple 1 : L’homme qui a vendu la tour Eiffel", "Exemple 2 : Hong Kong des années 1990 · Brioches et arcade"],
-        "pt-BR": ["Exemplo 1: O homem que vendeu a Torre Eiffel", "Exemplo 2: Hong Kong dos anos 1990 · Pães e fliperamas"],
-        "tr": ["Örnek 1: Eyfel Kulesi’ni satan adam", "Örnek 2: 1990’lar Hong Kong’u · Çörek ve atari"],
-        "id": ["Contoh 1: Pria yang menjual Menara Eiffel", "Contoh 2: Hong Kong 1990-an · Roti dan arkade"],
-        "es": ["Ejemplo 1: El hombre que vendió la Torre Eiffel", "Ejemplo 2: Hong Kong de los 90 · Bollos y arcades"],
-        "ar-EG": ["مثال 1: الرجل الذي باع برج إيفل", "مثال 2: هونغ كونغ التسعينيات · كعك وصالات ألعاب"],
+        "en": ["Example 1: A Dandelion Wish", "Example 2: The Vanishing Magician"],
+        "zh-CN": ["样片 1：蒲公英的愿望", "样片 2：消失的魔术师"],
+        "ja": ["作例1：タンポポの願い", "作例2：消えたマジシャン"],
+        "ko": ["예시 1: 민들레의 소원", "예시 2: 사라진 마술사"],
+        "fr": ["Exemple 1 : Le vœu du pissenlit", "Exemple 2 : Le magicien qui disparaît"],
+        "pt-BR": ["Exemplo 1: O desejo do dente-de-leão", "Exemplo 2: O mágico que desapareceu"],
+        "tr": ["Örnek 1: Karahindibanın dileği", "Örnek 2: Kaybolan sihirbaz"],
+        "id": ["Contoh 1: Harapan Bunga Dandelion", "Contoh 2: Pesulap yang Menghilang"],
+        "es": ["Ejemplo 1: El deseo del diente de león", "Ejemplo 2: El mago que desapareció"],
+        "ar-EG": ["مثال 1: أمنية زهرة الهندباء", "مثال 2: الساحر الذي اختفى"],
     }
     assert re.findall(r'<th\b[^>]*>(.*?)</th>', b6) == sample_titles[active], (name, "localized B6 sample titles")
     assert re.findall(r'<img\b[^>]*\balt="([^"]+)"', b6) == sample_titles[active], (name, "localized B6 sample alt text")

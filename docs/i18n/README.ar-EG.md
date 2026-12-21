@@ -85,7 +85,7 @@
 <!-- b6:hero:start -->
 <td width="50%" align="center">
 <b>B6-</b><strong>قصص الميمز المتحركة</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · قصص الميمز المتحركة" width="90%"></a>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="B6 · قصص الميمز المتحركة" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
@@ -622,24 +622,24 @@ https://github.com/doorlessai/stickman-video-director
 
 ### B6: قصص الميمز المتحركة
 
-وجوه ميمز معبّرة وخطوط يدوية حرة وألوان هادئة تحوّل القصص الغريبة إلى رسوم كرتونية قصيرة مفعمة بالحياة. الأسلوب مستوحى من قناة YouTube [@RicksClips3000](https://www.youtube.com/@RicksClips3000) (**نحو 180,000 مشترك**). المشاهد الواسعة تمنح الشخصيات والأدوات وحركة الكاميرا مساحة للعب.
+تعابير وجه مبالغ فيها على طريقة الميمز، وخطوط يدوية غير منتظمة، وألوان هادئة. تتبع الكاميرا الشخصيات بسرعة وسط مشاهد غنية بالعمق، فتضفي توترًا دراميًا على قصص تخالف ما نتوقعه بالفطرة. الأسلوب مستوحى من قناة [@RicksClips3000](https://www.youtube.com/@RicksClips3000) على YouTube (**أكثر من 250 ألف مشترك**).
 
-- **المظهر**: خطوط حبر متفاوتة السُّمك وطلاء مطفأ وإضاءة ناعمة تُبقي الرأس والجسم والمشهد بأسلوب يدوي واحد، **مع نتائج أفضل في الوضع العمودي**.
-- **الحركة**: تتبّع جانبي وعمق متعدد الطبقات وتسليم أشياء بين الشخصيات ولقطات قريبة لردود الأفعال تتبع القصة، مع وقفات واضحة لكل نكتة بصرية.
-- **يناسب**: غرائب التاريخ وقصص الاحتيال والكوميديا العبثية والقصص القصيرة ذات النهايات المفاجئة.
+- **المظهر**: تبرز الرؤوس الكبيرة والأطراف الرفيعة وسط خلفيات مرسومة يدويًا توحي بالعمق. من بعيد تتضح حركة الجسم كله، ومن قريب تكفي رفعة حاجب لإضحاك المشاهد، **مع نتائج أفضل في الوضع العمودي**.
+- **الحركة**: تبدأ الكاميرا بلقطة واسعة تعرض الشخصيات والمكان، ثم تتبع الحركة وتقترب من التفصيل الحاسم. تبتعد لتكشف النتيجة وتتوقف لحظة عند رد الفعل.
+- **يناسب**: غرائب التاريخ والظواهر العلمية غير المتوقعة والتجارب النفسية والقصص التي تكشف أساليب الاحتيال وثغرات القوانين.
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">مثال 1: الرجل الذي باع برج إيفل</th>
-    <th width="50%" align="center">مثال 2: هونغ كونغ التسعينيات · كعك وصالات ألعاب</th>
+    <th width="50%" align="center">مثال 1: أمنية زهرة الهندباء</th>
+    <th width="50%" align="center">مثال 2: الساحر الذي اختفى</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="مثال 1: الرجل الذي باع برج إيفل" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="مثال 2: هونغ كونغ التسعينيات · كعك وصالات ألعاب" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-dandelion-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="مثال 1: أمنية زهرة الهندباء" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-magician-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-magician-16x9.gif" alt="مثال 2: الساحر الذي اختفى" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">وجوه معبرة · تحريك يدوي للشخصيات · مفاجآت القصة</td>
-    <td align="center">بصوت The Pharaoh 3 · تفاعل الشخصيات · تبدّل المشاهد</td>
+    <td align="center">بصوت The Pharaoh 3 · تتبّع البذرة · مشهد واسع لحقل الزهور</td>
+    <td align="center">بصوت The Pharaoh 3 · تفاعل شخصيتين · مفاجأة كوميدية</td>
   </tr>
 </table>
 

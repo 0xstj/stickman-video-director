@@ -85,7 +85,7 @@
 <!-- b6:hero:start -->
 <td width="50%" align="center">
 <b>B6-</b><strong>Meme Story Animation</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
@@ -622,24 +622,24 @@ B1、B2、B3…の順に追加し、各画風に対応する完成動画のサ�
 
 ### B6：Meme Story Animation
 
-Memeらしい大げさな表情、ラフな手描き線、柔らかな色彩で、奇妙な物語を生き生きとした短編アニメに。広い背景が、人物・小道具・カメラの動きを支えます。画風の着想元はYouTubeの[@RicksClips3000](https://www.youtube.com/@RicksClips3000)（**チャンネル登録者数：約18万人**）です。
+ミームのような大げさな表情に、手描きならではの揺らぎのある線と柔らかな色彩。奥行きのある空間を駆け抜けるキャラクターをカメラが追い、常識を覆す物語をドラマチックに描きます。画風の着想元は YouTube の [@RicksClips3000](https://www.youtube.com/@RicksClips3000)（**チャンネル登録者数25万人超**）です。
 
-- **見た目**：強弱のあるインク線、マットな塗り、柔らかな光で、頭・体・背景の手描きのタッチを統一し、**縦型でよりよい仕上がりに**。
-- **動き**：横移動、前景と背景の視差、物の受け渡し、リアクションの寄りを物語に沿ってつなぎ、動作と笑いが伝わる間を確保。
-- **得意な題材**：歴史の珍事件、詐欺の物語、不条理コメディ、意外な結末の短編。
+- **見た目**：奥行きのある手描きの背景に、大きな頭と細い手足の棒人間。引きでは全身の動きが伝わり、寄りでは眉を上げるだけで笑いを誘います。**縦型でよりよい仕上がりに**。
+- **動き**：引きで人物と周囲の位置関係を見せ、動きを追って鍵となるものに寄ります。再び引いて結果を見せ、表情が変わる瞬間に一拍置きます。
+- **得意な題材**：歴史の珍事件、意外な科学の仕組み、心理実験、詐欺の手口やルールの抜け穴を解き明かす話。
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">作例1：エッフェル塔を売った男</th>
-    <th width="50%" align="center">作例2：90年代の香港 · パイナップルパンとゲームセンター</th>
+    <th width="50%" align="center">作例1：タンポポの願い</th>
+    <th width="50%" align="center">作例2：消えたマジシャン</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="作例1：エッフェル塔を売った男" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="作例2：90年代の香港 · パイナップルパンとゲームセンター" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-dandelion-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="作例1：タンポポの願い" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-magician-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-magician-16x9.gif" alt="作例2：消えたマジシャン" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">大げさな表情 · 手描きキャラクターアニメ · 意外な展開</td>
-    <td align="center">The Pharaoh 3の語り · 人物同士のやりとり · 場面転換</td>
+    <td align="center">The Pharaoh 3の語り · 綿毛を追うカメラ · 一面の花畑</td>
+    <td align="center">The Pharaoh 3の語り · 二人の掛け合い · 意外なオチ</td>
   </tr>
 </table>
 

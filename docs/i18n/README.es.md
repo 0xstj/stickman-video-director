@@ -85,7 +85,7 @@ Guion, voz en off, subtítulos y sonido · 20 estilos probados · Para Claude Co
 <!-- b6:hero:start -->
 <td width="50%" align="center">
 <b>B6-</b><strong>Animación de historias meme</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Animación de historias meme" width="90%"></a>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="B6 · Animación de historias meme" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
@@ -622,24 +622,24 @@ Dale a tu avatar favorito un papel protagonista. (El uso de personajes conocidos
 
 ### B6: Animación de historias meme
 
-Las caras expresivas de meme, las líneas sueltas dibujadas a mano y los colores suaves convierten historias inusuales en caricaturas cortas y animadas. El estilo está inspirado en el canal de YouTube [@RicksClips3000](https://www.youtube.com/@RicksClips3000) (**alrededor de 180,000 suscriptores**). Las escenas amplias dan espacio para que personajes, objetos y movimientos de cámara jueguen.
+Gestos exagerados de meme, trazos irregulares a mano alzada y colores suaves. La cámara sigue a toda velocidad a los personajes por escenarios con gran profundidad y da fuerza dramática a historias que desafían el sentido común. Estilo inspirado en [@RicksClips3000](https://www.youtube.com/@RicksClips3000) en YouTube (**más de 250 000 suscriptores**).
 
-- **El estilo**: Las líneas de tinta de distinto grosor, la pintura mate y la iluminación suave mantienen la cabeza, el cuerpo y el escenario en un estilo consistente dibujado a mano, **con mejor resultado en vertical**.
-- **El movimiento**: Los seguimientos laterales, la profundidad en capas, los traspasos y los primeros planos de reacción siguen la historia, con pausas claras para cada remate visual.
-- **Ideal para**: Rarezas históricas, historias de estafas, comedia absurda e historias cortas con un giro.
+- **El estilo**: Las cabezas grandes y las extremidades finas destacan sobre fondos dibujados a mano con sensación de profundidad. De lejos se entiende cada gesto y de cerca basta con levantar una ceja para hacer reír, **con mejor resultado en vertical**.
+- **El movimiento**: Un plano general sitúa a los personajes. La cámara sigue el movimiento hasta el detalle clave, se aleja para revelar el resultado y se detiene un instante en la reacción.
+- **Ideal para**: Anécdotas históricas, ciencia sorprendente, experimentos de psicología e historias que destapan estafas o vacíos legales.
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">Ejemplo 1: El hombre que vendió la Torre Eiffel</th>
-    <th width="50%" align="center">Ejemplo 2: Hong Kong de los 90 · Bollos y arcades</th>
+    <th width="50%" align="center">Ejemplo 1: El deseo del diente de león</th>
+    <th width="50%" align="center">Ejemplo 2: El mago que desapareció</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="Ejemplo 1: El hombre que vendió la Torre Eiffel" width="360"></a></td>
-    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="Ejemplo 2: Hong Kong de los 90 · Bollos y arcades" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-dandelion-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="Ejemplo 1: El deseo del diente de león" width="360"></a></td>
+    <td width="50%" align="center"><a href="../../assets/readme/b6-dynamic-meme-magician-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-magician-16x9.gif" alt="Ejemplo 2: El mago que desapareció" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">Caras expresivas · Animación de personajes dibujada a mano · Giros de historia</td>
-    <td align="center">Narración de The Pharaoh 3 · Interacciones entre personajes · Cambios de escena</td>
+    <td align="center">Narración de The Pharaoh 3 · Seguimiento de la semilla · Campo en flor</td>
+    <td align="center">Narración de The Pharaoh 3 · Juego a dúo · Giro cómico</td>
   </tr>
 </table>
 

@@ -85,7 +85,7 @@ Script, voiceover, captions & sound · 20 battle-tested styles · For Claude Cod
 <!-- b6:hero:start -->
 <td width="50%" align="center">
 <b>B6-</b><strong>Meme Story Animation</strong><br>
-<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
+<a href="#b6"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="B6 · Meme Story Animation" width="90%"></a>
 </td>
 <!-- b6:hero:end -->
 </tr>
@@ -622,24 +622,24 @@ Give your favorite avatar a starring role. (Using a well-known character require
 
 ### B6: Meme Story Animation
 
-Expressive meme faces, loose hand-drawn lines and soft colors turn unusual stories into lively short cartoons. The style is inspired by YouTube's [@RicksClips3000](https://www.youtube.com/@RicksClips3000) (**about 180,000 subscribers**). Wide scenes give characters, props and camera moves room to play.
+Over-the-top meme faces, loose hand-drawn lines and soft colors set the tone. Fast tracking shots through layered scenes bring drama to stories that defy common sense. Inspired by [@RicksClips3000](https://www.youtube.com/@RicksClips3000) on YouTube (**over 250,000 subscribers**).
 
-- **The look**: Ink lines of varying weight, matte paint and soft lighting keep the head, body and scenery in a consistent hand-drawn style, **with better results in portrait**.
-- **The motion**: Lateral tracking, layered depth, handoffs and reaction close-ups follow the story, with clear pauses for each visual punchline.
-- **Made for**: Historical oddities, con stories, absurd comedy and short stories with a twist.
+- **The look**: Big heads and slender limbs stand out against layered, hand-drawn scenery. A full-body pose reads from a distance, and a raised eyebrow lands the joke in close-up, **with better results in portrait**.
+- **The motion**: Pull back to set the scene, follow a character from place to place, then push in on the clue that explains it all. Hold for the reaction.
+- **Made for**: Strange moments in history, surprising science, psychology experiments and stories that uncover scams or loopholes.
 
 <table width="100%">
   <tr>
-    <th width="50%" align="center">Example 1: The Man Who Sold the Eiffel Tower</th>
-    <th width="50%" align="center">Example 2: 1990s Hong Kong · Buns and Arcades</th>
+    <th width="50%" align="center">Example 1: A Dandelion Wish</th>
+    <th width="50%" align="center">Example 2: The Vanishing Magician</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="assets/readme/b6-dynamic-meme-eiffel-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-eiffel-16x9.gif" alt="Example 1: The Man Who Sold the Eiffel Tower" width="360"></a></td>
-    <td width="50%" align="center"><a href="assets/readme/b6-dynamic-meme-hong-kong-v90-20s.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@7d611fb27f103aebc38a656d29edc1b1181cbd62/assets/readme/previews/b6-dynamic-meme-hong-kong-v90-20s.gif" alt="Example 2: 1990s Hong Kong · Buns and Arcades" width="360"></a></td>
+    <td width="50%" align="center"><a href="assets/readme/b6-dynamic-meme-dandelion-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-dandelion-16x9.gif" alt="Example 1: A Dandelion Wish" width="360"></a></td>
+    <td width="50%" align="center"><a href="assets/readme/b6-dynamic-meme-magician-16x9.mp4"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@788046298737ae6ca501e22bbf35c91730e17cd8/assets/readme/previews/b6-dynamic-meme-magician-16x9.gif" alt="Example 2: The Vanishing Magician" width="360"></a></td>
   </tr>
   <tr>
-    <td align="center">Expressive faces · Hand-drawn character animation · Story twists</td>
-    <td align="center">The Pharaoh 3 narration · Character interactions · Scene changes</td>
+    <td align="center">The Pharaoh 3 narration · Tracking the seed · Wide meadow reveal</td>
+    <td align="center">The Pharaoh 3 narration · Two-character exchange · Comic twist</td>
   </tr>
 </table>
 
