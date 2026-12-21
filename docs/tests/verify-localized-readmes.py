@@ -431,7 +431,8 @@ for name in selected:
     assert "Character Explainer Style" not in text, name
     b6 = section(text, "b6", '<!-- b6:section:end -->')
     b6_videos = ["assets/readme/b6-dynamic-meme-dandelion-16x9.mp4", "assets/readme/b6-dynamic-meme-magician-16x9.mp4"]
-    assert mp4s(b6) == b6_videos, (name, "approved B6 landscape pair")
+    b6_source = "https://doorlessai.github.io/stickman-video-director/b6/"
+    assert re.findall(r'<a href="([^"]+\.mp4)">', b6) == [b6_source + Path(video).name for video in b6_videos], (name, "approved B6 landscape pair")
     assert b6.count('<th width="50%"') == 2 and b6.count('width="360"') == 2, (name, "paired B6 gallery")
     assert len(re.findall(r"^- \*\*", b6, re.M)) == 3, (name, "B6 visuals, motion and use cases")
     # The approved gallery uses story titles instead of duration/ratio labels.
@@ -465,7 +466,7 @@ for name in selected:
     assert portrait_terms[active] in b6, (name, "localized portrait preference")
     assert images(hero)[gallery_styles.index("b6")] == b6_previews[0], (name, "B6 homepage preview uses immutable CDN")
     assert images(b6) == b6_previews, (name, "B6 sample previews use immutable CDN")
-    for video in mp4s(b6):
+    for video in b6_videos:
         assert (root / video).is_file(), (name, video)
     if is_english:
         assert [int(number) for number in re.findall(r"^### A(\d+): ", text, re.M)] == list(range(1, 11)), name
