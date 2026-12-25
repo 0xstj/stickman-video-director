@@ -1,0 +1,33 @@
+Stage: final
+{"duration": 60.0, "shots": 21, "objects": 148, "captions": 63, "t_roll": 9.74, "t_arrive": 48.01, "bz_end": 49.92}
+frames 1800 shots 21
+WARN [26, 27, 'Check the phrase across this short gap. Keep the verb, object, name or unit together.']
+WARN [35, 36, 'Check the phrase across this short gap. Keep the verb, object, name or unit together.']
+WARN [39, 40, 'Check the phrase across this short gap. Keep the verb, object, name or unit together.']
+WARN [41, 42, 'Check the phrase across this short gap. Keep the verb, object, name or unit together.']
+WARN [51, 52, 'Check the phrase across this short gap. Keep the verb, object, name or unit together.']
+WARN [53, 54, 'Check the phrase across this short gap. Keep the verb, object, name or unit together.']
+WARN [56, 57, 'Check the phrase across this short gap. Keep the verb, object, name or unit together.']
+WARN [58, 59, 'Check the phrase across this short gap. Keep the verb, object, name or unit together.']
+WARN [61, 62, 'Check the phrase across this short gap. Keep the verb, object, name or unit together.']
+WARN [16, 'Inspect reading time and neighboring phrases at normal speed. No automatic retiming.']
+WARN [18, 'Inspect reading time and neighboring phrases at normal speed. No automatic retiming.']
+WARN [20, 'Inspect reading time and neighboring phrases at normal speed. No automatic retiming.']
+WARN [26, 'Inspect reading time and neighboring phrases at normal speed. No automatic retiming.']
+WARN [30, 'Inspect reading time and neighboring phrases at normal speed. No automatic retiming.']
+WARN [31, 'Inspect reading time and neighboring phrases at normal speed. No automatic retiming.']
+WARN [32, 'Inspect reading time and neighboring phrases at normal speed. No automatic retiming.']
+WARN [33, 'Inspect reading time and neighboring phrases at normal speed. No automatic retiming.']
+WARN [36, 'Inspect reading time and neighboring phrases at normal speed. No automatic retiming.']
+WARN [46, 'Inspect reading time and neighboring phrases at normal speed. No automatic retiming.']
+WARN [48, 'Inspect reading time and neighboring phrases at normal speed. No automatic retiming.']
+WARN [55, 'Inspect reading time and neighboring phrases at normal speed. No automatic retiming.']
+WARN [56, 'Inspect reading time and neighboring phrases at normal speed. No automatic retiming.']
+WARN [61, 'Inspect reading time and neighboring phrases at normal speed. No automatic retiming.']
+WARN B6 camera held-frame 56.8–59.967s: inspect and reblock unless motivated
+preview: 415s
+<GPUAdapterInfo dict with vendor='llvmpipe', architecture='', device='llvmpipe (LLVM 20.1.2, 256 bits)', description='Mesa 25.2.8-0ubuntu0.24.04.5 (LLVM 20.1.2)', stackgroup_min_size=4, stackgroup_max_size=128, vendor_id=65541, device_id=0, adapter_type='CPU', backend_type='Vulkan'>
+DEVICE {"device": "llvmpipe (LLVM 20.1.2, 256 bits)", "adapter_type": "CPU", "backend_type": "Vulkan"}
+render 1080: 2293s
+stream|codec_name=h264|width=1080|height=1920|duration=60.000000|nb_frames=1800
+stream|codec_name=aac|duration=60.000000|nb_frames=2814
