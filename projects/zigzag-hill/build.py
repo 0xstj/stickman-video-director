@@ -596,8 +596,8 @@ sh(ls(19), "Silver zigzag trail down the whole hill",
    (w(19, 5) - 0.1, P(0.2, YTOP - 3.0, 0), 6.0, 10.0, 0.0, 1.32))
 # 21. Last Tuesday. Hold on the three of them.
 sh(w(19, 5) - 0.05, "Final tableau: Bruno caught out, Ivy winks, snail smug",
-   (w(19, 5) - 0.05, P(0.3, YTOP + 0.6, 0.75), 3.4, 4.8, 1.0, 0.12),
-   (DUR - 0.05, P(0.35, YTOP + 0.7, 0.7), 3.1, 4.6, 1.02, 0.13))
+   (w(19, 5) - 0.05, P(-0.15, YTOP + 0.5, 0.75), 4.3, 5.4, 1.0, 0.12),
+   (DUR - 0.05, P(-0.1, YTOP + 0.6, 0.7), 4.0, 5.2, 1.02, 0.13))
 
 S.mark(t_push, w(2, 3), t_half, t_roll, t_bottom, w(4, 0), w(4, 3), w(5, 4), t_leg0, t_turn1,
        w(8, 1), w(10, 2), w(10, 3), w(10, 4), ls(15) + 0.6, t_arrive, bz_end, w(18, 8), w(19, 5))
