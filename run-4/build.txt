@@ -1,0 +1,1 @@
+{"duration": 60.0, "shots": 21, "objects": 148, "captions": 63, "t_roll": 9.74, "t_arrive": 48.01, "bz_end": 49.92}
