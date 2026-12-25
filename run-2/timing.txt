@@ -1,0 +1,2 @@
+probe 5 frames @540: 10s
+probe 1 frame @1080: 10s
