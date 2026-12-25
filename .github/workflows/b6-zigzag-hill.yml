@@ -1,0 +1,66 @@
+name: B6 render - Zigzag Hill
+
+# Renders the B6 "Meme Story Animation" short in projects/zigzag-hill on a
+# GitHub-hosted runner: Kokoro TTS voiceover, B6 Studio 62 frames on a CPU
+# Vulkan adapter (Mesa lavapipe), FFmpeg encode. No secrets are used.
+on:
+  push:
+    branches: [kiro/b6-zigzag-hill]
+    paths:
+      - "projects/zigzag-hill/**"
+      - ".github/workflows/b6-zigzag-hill.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: b6-zigzag-hill
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: System packages (FFmpeg, espeak-ng, Mesa Vulkan CPU driver)
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg espeak-ng mesa-vulkan-drivers libvulkan1 vulkan-tools
+          vulkaninfo --summary | head -40 || true
+
+      - name: Cache Python environments
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/venv-b6
+            ~/venv-tts
+            ~/.cache/huggingface
+          key: venvs-v1-${{ hashFiles('skills/directing-stickman-videos/assets/b6/studio/requirements.txt') }}
+
+      - name: B6 Studio environment
+        run: |
+          [ -x ~/venv-b6/bin/python ] || python -m venv ~/venv-b6
+          ~/venv-b6/bin/pip install -q -r skills/directing-stickman-videos/assets/b6/studio/requirements.txt
+          cd skills/directing-stickman-videos && npm ci --silent
+          B6_PYTHON=~/venv-b6/bin/python node scripts/autopilot.mjs doctor --style B6
+
+      - name: Run pipeline
+        env:
+          B6_PYTHON: /home/runner/venv-b6/bin/python
+          RUN_ID: ${{ github.run_number }}
+        run: bash projects/zigzag-hill/ci.sh
+
+      - name: Upload outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: zigzag-hill-run-${{ github.run_number }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: ignore

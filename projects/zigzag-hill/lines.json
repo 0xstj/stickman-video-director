@@ -1,0 +1,29 @@
+{
+  "voice": "am_michael",
+  "speed": 1.0,
+  "duration": 60.0,
+  "lead_in": 0.45,
+  "tail": 1.7,
+  "lines": [
+    {"text": "Bruno had one job.", "pause": 1},
+    {"text": "Get this giant ball to the top of the hill.", "pause": 2},
+    {"text": "He pushed. He sweated. He pushed even harder.", "pause": 2},
+    {"text": "Halfway up... it rolled right back down.", "pause": 3},
+    {"text": "Seven tries. Seven losses.", "pause": 3},
+    {"text": "Then Ivy walked by, eating an apple.", "pause": 2},
+    {"text": "She didn't push straight up.", "pause": 1},
+    {"text": "She pushed sideways... turned... then sideways again.", "pause": 2},
+    {"text": "Bruno laughed. You're going the wrong way!", "pause": 2},
+    {"text": "But her ball kept climbing.", "pause": 1},
+    {"text": "Slowly. Easily. Zig. Zag. Zig.", "pause": 3},
+    {"text": "Straight up, the hill fought him on every step.", "pause": 1},
+    {"text": "The zigzag path was longer, but every step was gentler.", "pause": 2},
+    {"text": "Same height. Less force. More steps.", "pause": 3},
+    {"text": "That's why mountain roads twist like spaghetti,", "pause": 1},
+    {"text": "and why screws spin instead of punching in.", "pause": 3},
+    {"text": "Ivy reached the top first.", "pause": 1},
+    {"text": "Bruno, eventually, second.", "pause": 3},
+    {"text": "And waiting for them up there... was a snail.", "pause": 2},
+    {"text": "It took the zigzag route. Last Tuesday.", "pause": 0}
+  ]
+}
