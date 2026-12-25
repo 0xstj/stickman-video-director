@@ -1,0 +1,814 @@
+{
+ "duration": 60.0,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "pause_unit": 0.145,
+ "speech": 53.275,
+ "lines": [
+  {
+   "text": "Bruno had one job.",
+   "start": 0.45,
+   "end": 2.205,
+   "words": [
+    {
+     "text": "Bruno",
+     "start": 0.49,
+     "end": 0.84
+    },
+    {
+     "text": "had",
+     "start": 0.84,
+     "end": 1.065
+    },
+    {
+     "text": "one",
+     "start": 1.065,
+     "end": 1.327
+    },
+    {
+     "text": "job.",
+     "start": 1.327,
+     "end": 2.065
+    }
+   ]
+  },
+  {
+   "text": "Get this giant ball to the top of the hill.",
+   "start": 2.35,
+   "end": 5.08,
+   "words": [
+    {
+     "text": "Get",
+     "start": 2.39,
+     "end": 2.59
+    },
+    {
+     "text": "this",
+     "start": 2.59,
+     "end": 2.84
+    },
+    {
+     "text": "giant",
+     "start": 2.84,
+     "end": 3.277
+    },
+    {
+     "text": "ball",
+     "start": 3.277,
+     "end": 3.665
+    },
+    {
+     "text": "to",
+     "start": 3.665,
+     "end": 3.752
+    },
+    {
+     "text": "the",
+     "start": 3.752,
+     "end": 3.84
+    },
+    {
+     "text": "top",
+     "start": 3.84,
+     "end": 4.077
+    },
+    {
+     "text": "of",
+     "start": 4.077,
+     "end": 4.152
+    },
+    {
+     "text": "the",
+     "start": 4.152,
+     "end": 4.24
+    },
+    {
+     "text": "hill.",
+     "start": 4.24,
+     "end": 4.94
+    }
+   ]
+  },
+  {
+   "text": "He pushed. He sweated. He pushed even harder.",
+   "start": 5.311,
+   "end": 8.541,
+   "words": [
+    {
+     "text": "He",
+     "start": 5.351,
+     "end": 5.489
+    },
+    {
+     "text": "pushed.",
+     "start": 5.489,
+     "end": 5.901
+    },
+    {
+     "text": "He",
+     "start": 5.951,
+     "end": 6.126
+    },
+    {
+     "text": "sweated.",
+     "start": 6.126,
+     "end": 6.751
+    },
+    {
+     "text": "He",
+     "start": 6.851,
+     "end": 7.001
+    },
+    {
+     "text": "pushed",
+     "start": 7.001,
+     "end": 7.301
+    },
+    {
+     "text": "even",
+     "start": 7.301,
+     "end": 7.614
+    },
+    {
+     "text": "harder.",
+     "start": 7.614,
+     "end": 8.401
+    }
+   ]
+  },
+  {
+   "text": "Halfway up... it rolled right back down.",
+   "start": 8.773,
+   "end": 11.553,
+   "words": [
+    {
+     "text": "Halfway",
+     "start": 8.813,
+     "end": 9.288
+    },
+    {
+     "text": "up...",
+     "start": 9.288,
+     "end": 9.588
+    },
+    {
+     "text": "it",
+     "start": 9.713,
+     "end": 9.838
+    },
+    {
+     "text": "rolled",
+     "start": 9.838,
+     "end": 10.188
+    },
+    {
+     "text": "right",
+     "start": 10.188,
+     "end": 10.438
+    },
+    {
+     "text": "back",
+     "start": 10.438,
+     "end": 10.713
+    },
+    {
+     "text": "down.",
+     "start": 10.713,
+     "end": 11.413
+    }
+   ]
+  },
+  {
+   "text": "Seven tries. Seven losses.",
+   "start": 11.901,
+   "end": 14.231,
+   "words": [
+    {
+     "text": "Seven",
+     "start": 11.941,
+     "end": 12.266
+    },
+    {
+     "text": "tries.",
+     "start": 12.266,
+     "end": 12.766
+    },
+    {
+     "text": "Seven",
+     "start": 12.853,
+     "end": 13.216
+    },
+    {
+     "text": "losses.",
+     "start": 13.216,
+     "end": 14.091
+    }
+   ]
+  },
+  {
+   "text": "Then Ivy walked by, eating an apple.",
+   "start": 14.578,
+   "end": 17.258,
+   "words": [
+    {
+     "text": "Then",
+     "start": 14.618,
+     "end": 14.781
+    },
+    {
+     "text": "Ivy",
+     "start": 14.781,
+     "end": 15.093
+    },
+    {
+     "text": "walked",
+     "start": 15.093,
+     "end": 15.418
+    },
+    {
+     "text": "by,",
+     "start": 15.418,
+     "end": 15.818
+    },
+    {
+     "text": "eating",
+     "start": 15.943,
+     "end": 16.206
+    },
+    {
+     "text": "an",
+     "start": 16.206,
+     "end": 16.343
+    },
+    {
+     "text": "apple.",
+     "start": 16.343,
+     "end": 17.118
+    }
+   ]
+  },
+  {
+   "text": "She didn't push straight up.",
+   "start": 17.49,
+   "end": 19.095,
+   "words": [
+    {
+     "text": "She",
+     "start": 17.53,
+     "end": 17.617
+    },
+    {
+     "text": "didn't",
+     "start": 17.617,
+     "end": 17.83
+    },
+    {
+     "text": "push",
+     "start": 17.83,
+     "end": 18.092
+    },
+    {
+     "text": "straight",
+     "start": 18.092,
+     "end": 18.455
+    },
+    {
+     "text": "up.",
+     "start": 18.455,
+     "end": 18.955
+    }
+   ]
+  },
+  {
+   "text": "She pushed sideways... turned... then sideways again.",
+   "start": 19.239,
+   "end": 22.919,
+   "words": [
+    {
+     "text": "She",
+     "start": 19.279,
+     "end": 19.404
+    },
+    {
+     "text": "pushed",
+     "start": 19.404,
+     "end": 19.692
+    },
+    {
+     "text": "sideways...",
+     "start": 19.692,
+     "end": 20.379
+    },
+    {
+     "text": "turned...",
+     "start": 20.504,
+     "end": 21.054
+    },
+    {
+     "text": "then",
+     "start": 21.179,
+     "end": 21.404
+    },
+    {
+     "text": "sideways",
+     "start": 21.404,
+     "end": 22.004
+    },
+    {
+     "text": "again.",
+     "start": 22.004,
+     "end": 22.779
+    }
+   ]
+  },
+  {
+   "text": "Bruno laughed. You're going the wrong way!",
+   "start": 23.151,
+   "end": 25.856,
+   "words": [
+    {
+     "text": "Bruno",
+     "start": 23.191,
+     "end": 23.591
+    },
+    {
+     "text": "laughed.",
+     "start": 23.591,
+     "end": 24.116
+    },
+    {
+     "text": "You're",
+     "start": 24.216,
+     "end": 24.366
+    },
+    {
+     "text": "going",
+     "start": 24.366,
+     "end": 24.604
+    },
+    {
+     "text": "the",
+     "start": 24.604,
+     "end": 24.716
+    },
+    {
+     "text": "wrong",
+     "start": 24.716,
+     "end": 25.041
+    },
+    {
+     "text": "way!",
+     "start": 25.041,
+     "end": 25.716
+    }
+   ]
+  },
+  {
+   "text": "But her ball kept climbing.",
+   "start": 26.088,
+   "end": 28.043,
+   "words": [
+    {
+     "text": "But",
+     "start": 26.128,
+     "end": 26.24
+    },
+    {
+     "text": "her",
+     "start": 26.24,
+     "end": 26.39
+    },
+    {
+     "text": "ball",
+     "start": 26.39,
+     "end": 26.728
+    },
+    {
+     "text": "kept",
+     "start": 26.728,
+     "end": 27.04
+    },
+    {
+     "text": "climbing.",
+     "start": 27.04,
+     "end": 27.903
+    }
+   ]
+  },
+  {
+   "text": "Slowly. Easily. Zig. Zag. Zig.",
+   "start": 28.187,
+   "end": 30.892,
+   "words": [
+    {
+     "text": "Slowly.",
+     "start": 28.227,
+     "end": 28.677
+    },
+    {
+     "text": "Easily.",
+     "start": 28.727,
+     "end": 29.127
+    },
+    {
+     "text": "Zig.",
+     "start": 29.215,
+     "end": 29.527
+    },
+    {
+     "text": "Zag.",
+     "start": 29.64,
+     "end": 30.027
+    },
+    {
+     "text": "Zig.",
+     "start": 30.09,
+     "end": 30.752
+    }
+   ]
+  },
+  {
+   "text": "Straight up, the hill fought him on every step.",
+   "start": 31.24,
+   "end": 34.045,
+   "words": [
+    {
+     "text": "Straight",
+     "start": 31.28,
+     "end": 31.63
+    },
+    {
+     "text": "up,",
+     "start": 31.63,
+     "end": 31.905
+    },
+    {
+     "text": "the",
+     "start": 31.942,
+     "end": 32.03
+    },
+    {
+     "text": "hill",
+     "start": 32.03,
+     "end": 32.28
+    },
+    {
+     "text": "fought",
+     "start": 32.28,
+     "end": 32.542
+    },
+    {
+     "text": "him",
+     "start": 32.542,
+     "end": 32.667
+    },
+    {
+     "text": "on",
+     "start": 32.667,
+     "end": 32.842
+    },
+    {
+     "text": "every",
+     "start": 32.842,
+     "end": 33.192
+    },
+    {
+     "text": "step.",
+     "start": 33.192,
+     "end": 33.905
+    }
+   ]
+  },
+  {
+   "text": "The zigzag path was longer, but every step was gentler.",
+   "start": 34.19,
+   "end": 38.295,
+   "words": [
+    {
+     "text": "The",
+     "start": 34.23,
+     "end": 34.342
+    },
+    {
+     "text": "zigzag",
+     "start": 34.342,
+     "end": 34.892
+    },
+    {
+     "text": "path",
+     "start": 34.892,
+     "end": 35.28
+    },
+    {
+     "text": "was",
+     "start": 35.28,
+     "end": 35.467
+    },
+    {
+     "text": "longer,",
+     "start": 35.467,
+     "end": 36.18
+    },
+    {
+     "text": "but",
+     "start": 36.28,
+     "end": 36.467
+    },
+    {
+     "text": "every",
+     "start": 36.467,
+     "end": 36.817
+    },
+    {
+     "text": "step",
+     "start": 36.817,
+     "end": 37.155
+    },
+    {
+     "text": "was",
+     "start": 37.155,
+     "end": 37.342
+    },
+    {
+     "text": "gentler.",
+     "start": 37.342,
+     "end": 38.155
+    }
+   ]
+  },
+  {
+   "text": "Same height. Less force. More steps.",
+   "start": 38.526,
+   "end": 41.031,
+   "words": [
+    {
+     "text": "Same",
+     "start": 38.566,
+     "end": 38.816
+    },
+    {
+     "text": "height.",
+     "start": 38.816,
+     "end": 39.166
+    },
+    {
+     "text": "Less",
+     "start": 39.241,
+     "end": 39.504
+    },
+    {
+     "text": "force.",
+     "start": 39.504,
+     "end": 39.891
+    },
+    {
+     "text": "More",
+     "start": 39.941,
+     "end": 40.166
+    },
+    {
+     "text": "steps.",
+     "start": 40.166,
+     "end": 40.891
+    }
+   ]
+  },
+  {
+   "text": "That's why mountain roads twist like spaghetti,",
+   "start": 41.379,
+   "end": 44.384,
+   "words": [
+    {
+     "text": "That's",
+     "start": 41.419,
+     "end": 41.719
+    },
+    {
+     "text": "why",
+     "start": 41.719,
+     "end": 41.906
+    },
+    {
+     "text": "mountain",
+     "start": 41.906,
+     "end": 42.344
+    },
+    {
+     "text": "roads",
+     "start": 42.344,
+     "end": 42.756
+    },
+    {
+     "text": "twist",
+     "start": 42.756,
+     "end": 43.119
+    },
+    {
+     "text": "like",
+     "start": 43.119,
+     "end": 43.344
+    },
+    {
+     "text": "spaghetti,",
+     "start": 43.344,
+     "end": 44.244
+    }
+   ]
+  },
+  {
+   "text": "and why screws spin instead of punching in.",
+   "start": 44.529,
+   "end": 47.309,
+   "words": [
+    {
+     "text": "and",
+     "start": 44.569,
+     "end": 44.656
+    },
+    {
+     "text": "why",
+     "start": 44.656,
+     "end": 44.831
+    },
+    {
+     "text": "screws",
+     "start": 44.831,
+     "end": 45.256
+    },
+    {
+     "text": "spin",
+     "start": 45.256,
+     "end": 45.719
+    },
+    {
+     "text": "instead",
+     "start": 45.719,
+     "end": 46.056
+    },
+    {
+     "text": "of",
+     "start": 46.056,
+     "end": 46.144
+    },
+    {
+     "text": "punching",
+     "start": 46.144,
+     "end": 46.594
+    },
+    {
+     "text": "in.",
+     "start": 46.594,
+     "end": 47.169
+    }
+   ]
+  },
+  {
+   "text": "Ivy reached the top first.",
+   "start": 47.656,
+   "end": 49.536,
+   "words": [
+    {
+     "text": "Ivy",
+     "start": 47.696,
+     "end": 48.046
+    },
+    {
+     "text": "reached",
+     "start": 48.046,
+     "end": 48.309
+    },
+    {
+     "text": "the",
+     "start": 48.309,
+     "end": 48.396
+    },
+    {
+     "text": "top",
+     "start": 48.396,
+     "end": 48.684
+    },
+    {
+     "text": "first.",
+     "start": 48.684,
+     "end": 49.396
+    }
+   ]
+  },
+  {
+   "text": "Bruno, eventually, second.",
+   "start": 49.681,
+   "end": 51.686,
+   "words": [
+    {
+     "text": "Bruno,",
+     "start": 49.721,
+     "end": 50.121
+    },
+    {
+     "text": "eventually,",
+     "start": 50.171,
+     "end": 50.746
+    },
+    {
+     "text": "second.",
+     "start": 50.808,
+     "end": 51.546
+    }
+   ]
+  },
+  {
+   "text": "And waiting for them up there... was a snail.",
+   "start": 52.033,
+   "end": 54.963,
+   "words": [
+    {
+     "text": "And",
+     "start": 52.073,
+     "end": 52.223
+    },
+    {
+     "text": "waiting",
+     "start": 52.223,
+     "end": 52.598
+    },
+    {
+     "text": "for",
+     "start": 52.598,
+     "end": 52.711
+    },
+    {
+     "text": "them",
+     "start": 52.711,
+     "end": 52.836
+    },
+    {
+     "text": "up",
+     "start": 52.836,
+     "end": 53.023
+    },
+    {
+     "text": "there...",
+     "start": 53.023,
+     "end": 53.498
+    },
+    {
+     "text": "was",
+     "start": 53.648,
+     "end": 53.823
+    },
+    {
+     "text": "a",
+     "start": 53.823,
+     "end": 53.948
+    },
+    {
+     "text": "snail.",
+     "start": 53.948,
+     "end": 54.823
+    }
+   ]
+  },
+  {
+   "text": "It took the zigzag route. Last Tuesday.",
+   "start": 55.195,
+   "end": 58.3,
+   "words": [
+    {
+     "text": "It",
+     "start": 55.235,
+     "end": 55.36
+    },
+    {
+     "text": "took",
+     "start": 55.36,
+     "end": 55.56
+    },
+    {
+     "text": "the",
+     "start": 55.56,
+     "end": 55.697
+    },
+    {
+     "text": "zigzag",
+     "start": 55.697,
+     "end": 56.235
+    },
+    {
+     "text": "route.",
+     "start": 56.235,
+     "end": 56.71
+    },
+    {
+     "text": "Last",
+     "start": 56.847,
+     "end": 57.222
+    },
+    {
+     "text": "Tuesday.",
+     "start": 57.222,
+     "end": 58.16
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,359 @@
+{
+  "frames": 1800,
+  "shots": 21,
+  "captions": 63,
+  "inputs": {
+    "project.json": "9d1d5cc756fa1a3a5eb0f9818fee37ed196a51d7fc859c5fe806723cbae432fa",
+    "story.txt": "49485d33c7d59a801be6e7d778e6109d58dd1daa2786a88f5e8b04e42995f0fb",
+    "shots.json": "c005e539c2face8b4c6b23e935399c2df2d5c53054e1e1cea5de5abeb98524a0",
+    "mix.wav": "e74fe5a7e6049bcd02cc82fdbed885a13880ccaed9dcf98a46c6abd036911c73",
+    "captions.json": "d1212086bbacfd51be2daf2defe10576003b8c418a75f4dd0437efd400b2f37b",
+    "words.json": "07a321964f702717ae506da62b0d877e93e0f5c944f1467daac26a2550ef53b9"
+  },
+  "font": "/home/runner/work/stickman-video-director/stickman-video-director/skills/directing-stickman-videos/assets/b6/studio/src/ArchivoBlack.ttf",
+  "fingerprint": "213ef9ff1d423c06cd79cc3d8a58c9057cdecfe28070a4b64c26e3e7db76eab1",
+  "test_only": false,
+  "warnings": [
+    [
+      26,
+      27,
+      "Check the phrase across this short gap. Keep the verb, object, name or unit together."
+    ],
+    [
+      35,
+      36,
+      "Check the phrase across this short gap. Keep the verb, object, name or unit together."
+    ],
+    [
+      39,
+      40,
+      "Check the phrase across this short gap. Keep the verb, object, name or unit together."
+    ],
+    [
+      41,
+      42,
+      "Check the phrase across this short gap. Keep the verb, object, name or unit together."
+    ],
+    [
+      51,
+      52,
+      "Check the phrase across this short gap. Keep the verb, object, name or unit together."
+    ],
+    [
+      53,
+      54,
+      "Check the phrase across this short gap. Keep the verb, object, name or unit together."
+    ],
+    [
+      56,
+      57,
+      "Check the phrase across this short gap. Keep the verb, object, name or unit together."
+    ],
+    [
+      58,
+      59,
+      "Check the phrase across this short gap. Keep the verb, object, name or unit together."
+    ],
+    [
+      61,
+      62,
+      "Check the phrase across this short gap. Keep the verb, object, name or unit together."
+    ],
+    [
+      16,
+      "Inspect reading time and neighboring phrases at normal speed. No automatic retiming."
+    ],
+    [
+      18,
+      "Inspect reading time and neighboring phrases at normal speed. No automatic retiming."
+    ],
+    [
+      20,
+      "Inspect reading time and neighboring phrases at normal speed. No automatic retiming."
+    ],
+    [
+      26,
+      "Inspect reading time and neighboring phrases at normal speed. No automatic retiming."
+    ],
+    [
+      30,
+      "Inspect reading time and neighboring phrases at normal speed. No automatic retiming."
+    ],
+    [
+      31,
+      "Inspect reading time and neighboring phrases at normal speed. No automatic retiming."
+    ],
+    [
+      32,
+      "Inspect reading time and neighboring phrases at normal speed. No automatic retiming."
+    ],
+    [
+      33,
+      "Inspect reading time and neighboring phrases at normal speed. No automatic retiming."
+    ],
+    [
+      36,
+      "Inspect reading time and neighboring phrases at normal speed. No automatic retiming."
+    ],
+    [
+      46,
+      "Inspect reading time and neighboring phrases at normal speed. No automatic retiming."
+    ],
+    [
+      48,
+      "Inspect reading time and neighboring phrases at normal speed. No automatic retiming."
+    ],
+    [
+      55,
+      "Inspect reading time and neighboring phrases at normal speed. No automatic retiming."
+    ],
+    [
+      56,
+      "Inspect reading time and neighboring phrases at normal speed. No automatic retiming."
+    ],
+    [
+      61,
+      "Inspect reading time and neighboring phrases at normal speed. No automatic retiming."
+    ]
+  ],
+  "motion": {
+    "shots": [
+      {
+        "start": 0,
+        "end": 2.333,
+        "aimWidths": 0.056,
+        "turnDegrees": 4.718,
+        "logSpanTravel": 0.143,
+        "logDistanceTravel": 0.113,
+        "peakAt": 1.233,
+        "holdSeconds": 0.233
+      },
+      {
+        "start": 2.333,
+        "end": 5.3,
+        "aimWidths": 2.815,
+        "turnDegrees": 15.335,
+        "logSpanTravel": 0.882,
+        "logDistanceTravel": 0.534,
+        "peakAt": 3,
+        "holdSeconds": 0.033
+      },
+      {
+        "start": 5.3,
+        "end": 8.767,
+        "aimWidths": 0.938,
+        "turnDegrees": 8.927,
+        "logSpanTravel": 0.347,
+        "logDistanceTravel": 0.259,
+        "peakAt": 5.833,
+        "holdSeconds": 0.133
+      },
+      {
+        "start": 8.767,
+        "end": 11.767,
+        "aimWidths": 1.537,
+        "turnDegrees": 8.708,
+        "logSpanTravel": 0.22,
+        "logDistanceTravel": 0.169,
+        "peakAt": 10.467,
+        "holdSeconds": 0.2
+      },
+      {
+        "start": 11.767,
+        "end": 14.467,
+        "aimWidths": 0.073,
+        "turnDegrees": 5.385,
+        "logSpanTravel": 0.19,
+        "logDistanceTravel": 0.105,
+        "peakAt": 13.233,
+        "holdSeconds": 0.267
+      },
+      {
+        "start": 14.467,
+        "end": 17.5,
+        "aimWidths": 0.483,
+        "turnDegrees": 5.722,
+        "logSpanTravel": 0.268,
+        "logDistanceTravel": 0.182,
+        "peakAt": 16.167,
+        "holdSeconds": 0.167
+      },
+      {
+        "start": 17.5,
+        "end": 19.233,
+        "aimWidths": 0.431,
+        "turnDegrees": 8.823,
+        "logSpanTravel": 0.239,
+        "logDistanceTravel": 0.173,
+        "peakAt": 18.333,
+        "holdSeconds": 0.033
+      },
+      {
+        "start": 19.233,
+        "end": 23.167,
+        "aimWidths": 0.37,
+        "turnDegrees": 4.046,
+        "logSpanTravel": 0.091,
+        "logDistanceTravel": 0.08,
+        "peakAt": 21.2,
+        "holdSeconds": 0.4
+      },
+      {
+        "start": 23.167,
+        "end": 26,
+        "aimWidths": 0.111,
+        "turnDegrees": 2.857,
+        "logSpanTravel": 0.162,
+        "logDistanceTravel": 0.111,
+        "peakAt": 24.7,
+        "holdSeconds": 0.3
+      },
+      {
+        "start": 26,
+        "end": 28.2,
+        "aimWidths": 0.488,
+        "turnDegrees": 8.546,
+        "logSpanTravel": 0.089,
+        "logDistanceTravel": 0.05,
+        "peakAt": 27.967,
+        "holdSeconds": 0.233
+      },
+      {
+        "start": 28.2,
+        "end": 31.233,
+        "aimWidths": 0.114,
+        "turnDegrees": 5.391,
+        "logSpanTravel": 0.113,
+        "logDistanceTravel": 0.117,
+        "peakAt": 29.7,
+        "holdSeconds": 0.333
+      },
+      {
+        "start": 31.233,
+        "end": 34.2,
+        "aimWidths": 0.78,
+        "turnDegrees": 2.804,
+        "logSpanTravel": 0.085,
+        "logDistanceTravel": 0.05,
+        "peakAt": 33.5,
+        "holdSeconds": 0.167
+      },
+      {
+        "start": 34.2,
+        "end": 38.433,
+        "aimWidths": 0.177,
+        "turnDegrees": 4.011,
+        "logSpanTravel": 0.105,
+        "logDistanceTravel": 0.105,
+        "peakAt": 35.967,
+        "holdSeconds": 1.067
+      },
+      {
+        "start": 38.433,
+        "end": 41.367,
+        "aimWidths": 1.64,
+        "turnDegrees": 2.921,
+        "logSpanTravel": 0.111,
+        "logDistanceTravel": 0,
+        "peakAt": 39.767,
+        "holdSeconds": 0
+      },
+      {
+        "start": 41.367,
+        "end": 44.467,
+        "aimWidths": 0.031,
+        "turnDegrees": 1.139,
+        "logSpanTravel": 0.153,
+        "logDistanceTravel": 0.133,
+        "peakAt": 43.067,
+        "holdSeconds": 0.567
+      },
+      {
+        "start": 44.467,
+        "end": 47.4,
+        "aimWidths": 0.1,
+        "turnDegrees": 3.554,
+        "logSpanTravel": 0.2,
+        "logDistanceTravel": 0.149,
+        "peakAt": 46.2,
+        "holdSeconds": 0.333
+      },
+      {
+        "start": 47.4,
+        "end": 49.667,
+        "aimWidths": 0.07,
+        "turnDegrees": 2.808,
+        "logSpanTravel": 0.103,
+        "logDistanceTravel": 0.05,
+        "peakAt": 48.667,
+        "holdSeconds": 0.367
+      },
+      {
+        "start": 49.667,
+        "end": 52.033,
+        "aimWidths": 0.261,
+        "turnDegrees": 2.82,
+        "logSpanTravel": 0.06,
+        "logDistanceTravel": 0,
+        "peakAt": 50.933,
+        "holdSeconds": 0.267
+      },
+      {
+        "start": 52.033,
+        "end": 55.2,
+        "aimWidths": 0.578,
+        "turnDegrees": 8.815,
+        "logSpanTravel": 1.128,
+        "logDistanceTravel": 1.15,
+        "peakAt": 53.3,
+        "holdSeconds": 0.033
+      },
+      {
+        "start": 55.2,
+        "end": 56.8,
+        "aimWidths": 0.164,
+        "turnDegrees": 1.146,
+        "logSpanTravel": 0.065,
+        "logDistanceTravel": 0.095,
+        "peakAt": 56,
+        "holdSeconds": 0.133
+      },
+      {
+        "start": 56.8,
+        "end": 60,
+        "aimWidths": 0.026,
+        "turnDegrees": 1.281,
+        "logSpanTravel": 0.098,
+        "logDistanceTravel": 0.047,
+        "peakAt": 58.433,
+        "holdSeconds": 1.167
+      }
+    ],
+    "flags": [],
+    "probe_seconds": [
+      1.233,
+      3,
+      5.833,
+      10.467,
+      13.233,
+      16.167,
+      18.333,
+      21.2,
+      24.7,
+      27.967,
+      29.7,
+      33.5,
+      35.967,
+      39.767,
+      43.067,
+      46.2,
+      48.667,
+      50.933,
+      53.3,
+      56,
+      58.433
+    ],
+    "guidance": "Inspect peaks, holds and cut continuity at 1×. Show the cause, carry a visible subject through depth, reveal the result, then settle. Deliberate stillness needs visible action or a reaction. Metrics alone never certify direction."
+  },
+  "guide": "/home/runner/work/stickman-video-director/stickman-video-director/skills/directing-stickman-videos/references/b6-studio.md"
+}
