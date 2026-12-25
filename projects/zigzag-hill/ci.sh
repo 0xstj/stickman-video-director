@@ -37,21 +37,6 @@ publish() {  # copy $OUT (except big videos) to the b6-renders branch under run-
 }
 trap publish EXIT
 
-# 1. Narration (Kokoro). Recorded once and committed so later runs reuse the same take.
-if [ "$STAGE" != "calib" ] || [ ! -f "$HERE/voice/voice.wav" ]; then
-  if [ ! -f "$HERE/voice/voice.wav" ]; then
-    [ -x ~/venv-tts/bin/python ] || python3 -m venv ~/venv-tts
-    ~/venv-tts/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-    ~/venv-tts/bin/pip install -q "kokoro>=0.9.4" soundfile "misaki[en]"
-    ~/venv-tts/bin/python "$HERE/tts.py" "$HERE/voice" | tee "$OUT/tts.txt"
-    git add projects/zigzag-hill/voice
-    git -c user.name="b6-render-bot" -c user.email="b6-render-bot@users.noreply.github.com" \
-      commit -q -m "Record Kokoro narration (am_michael)"
-    git push -q origin HEAD:kiro/b6-zigzag-hill
-  fi
-  cp "$HERE/voice/timeline.json" "$HERE/voice/words.json" "$OUT/"
-fi
-
 if [ "$STAGE" = "calib" ]; then
   P=$RUNNER_TEMP/calib
   "$PY" -B "$HERE/calib.py" "$P" | tee "$OUT/calib.txt"
@@ -69,8 +54,25 @@ if [ "$STAGE" = "calib" ]; then
   cd "$REPO"
   "$PY" "$HERE/sheet.py" "$P/frames" "$OUT/calib" 5 360
   cp "$P/frames1080/"*.png "$OUT/calib-1080.png"
-  exit 0
+  cd "$REPO"
 fi
+
+# 1. Narration (Kokoro). Recorded once and committed so later runs reuse the same take.
+if true; then
+  if [ ! -f "$HERE/voice/voice.wav" ]; then
+    [ -x ~/venv-tts/bin/python ] || python3 -m venv ~/venv-tts
+    ~/venv-tts/bin/pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+    ~/venv-tts/bin/pip install -q "kokoro>=0.9.4" soundfile "misaki[en]"
+    ~/venv-tts/bin/python "$HERE/tts.py" "$HERE/voice" | tee "$OUT/tts.txt"
+    git add projects/zigzag-hill/voice
+    git -c user.name="b6-render-bot" -c user.email="b6-render-bot@users.noreply.github.com" \
+      commit -q -m "Record Kokoro narration (am_michael)"
+    git push -q origin HEAD:kiro/b6-zigzag-hill
+  fi
+  cp "$HERE/voice/timeline.json" "$HERE/voice/words.json" "$OUT/"
+fi
+
+[ "$STAGE" = "calib" ] && exit 0
 
 # 2. Build the B6 project from the recorded take.
 P=$RUNNER_TEMP/zigzag-hill
