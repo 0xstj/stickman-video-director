@@ -167,7 +167,7 @@ bruno_ball = Path2(
 )
 # Bruno copies the zigzag after the explanation
 bz_start, bz_end = w(12, 9) + 0.5, w(17, 1) - 0.25   # arrives on "eventually"
-bz_x = [LANE_B, 2.6, -1.2, 2.6, -0.2]
+bz_x = [LANE_B, 1.6, -2.4, 1.2, -0.2]
 bz_y = [Y0 + 1.35, Y0 + 3.4, Y0 + 5.6, Y0 + 7.8, YTOP + 0.15]
 bz_keys = []
 for i, (x, y) in enumerate(zip(bz_x, bz_y)):
@@ -205,10 +205,11 @@ def rotation(axis, ang):
             [z * x * C - y * s_, z * y * C + x * s_, c + z * z * C]]
 
 
-def ball_track(name, path, r, color, spot):
+def ball_track(name, path, r, color, spot, appear=None):
     """Rolling ball: centre track plus surface spots rotated by the distance travelled."""
     c = S.track(name, sample(lambda t: P(*path(t), r)))
-    S.ball(c, r, color)
+    vis = {} if appear is None else {"from": appear}
+    S.ball(c, r, color, **vis)
     pts = []
     for a in range(3):
         for b in range(4):
@@ -229,12 +230,14 @@ def ball_track(name, path, r, color, spot):
         for i, p in enumerate(pts):
             offs[i].append((t, [round(sum(rot[j][k] * p[k] for k in range(3)) * r * 0.93, 4) for j in range(3)]))
     for i in offs:
-        S.ball({"base": c, "offset": S.track(f"{name}_spot{i}", compress(offs[i]))}, [r * 0.2] * 3, spot)
+        S.ball({"base": c, "offset": S.track(f"{name}_spot{i}", compress(offs[i]))}, [r * 0.2] * 3, spot, **vis)
     return c
 
 
+n0 = len(S.items)
 bball = ball_track("bball", bruno_ball, RB, "ff7a1f", "c83a12")
-iball = ball_track("iball", ivy_ball, RI, "2fc4e0", "f5f0d8")
+BRUNO_OBJS = S.items[n0:]
+iball = ball_track("iball", ivy_ball, RI, "2fc4e0", "f5f0d8", appear=ls(5) - 0.4)
 
 
 # ---------------------------------------------------------------- people
@@ -246,7 +249,7 @@ def direction(path, t, dt=0.15):
     return (dx / n, dy / n, n / (2 * dt)) if n > 1e-4 else None
 
 
-def pusher(name, path, r, gap, rest, hands_h, side_fn, init_dir, raise_right=None):
+def pusher(name, path, r, gap, rest, hands_h, side_fn, init_dir, raise_right=None, lock=None):
     """Body follows behind its ball along the direction of travel. rest(t) -> (x, y) when not pushing.
     Hands sit on the ball while pushing and hang naturally otherwise. Lean follows the facing side."""
     state = {"dir": init_dir, "phi": 0.0, "last": None}
@@ -254,7 +257,9 @@ def pusher(name, path, r, gap, rest, hands_h, side_fn, init_dir, raise_right=Non
     for t in TS:
         rx = rest(t)
         d = direction(path, t)
-        if d and d[2] > 0.05:
+        if lock and lock(t):
+            state["dir"] = lock(t)
+        elif d and d[2] > 0.05:
             state["dir"] = d[:2]
         dx, dy = state["dir"]
         bx, by = path(t)
@@ -324,17 +329,19 @@ def bruno_rest(t):
     return None
 
 
-bruno_side = side_from(bruno_ball)
+_bs = side_from(bruno_ball)
+bruno_side = lambda t: (-1 if t_roll + 0.1 <= t < t_bottom + 0.6 else 1) if t < bz_start else _bs(t)  # noqa: E731
 bruno = pusher("bruno", bruno_ball, RB, 0.42, bruno_rest, (-0.1, 0.12), bruno_side, (0.0, 1.0),
-               raise_right=lambda t: ls(8) <= t < le(8) + 0.2)
+               raise_right=lambda t: ls(8) <= t < le(8) + 0.2,
+               lock=lambda t: (0.0, 1.0) if t < bz_start else None)
 
 
 def ivy_rest(t):
     if t < ls(5):
-        return 1.4, Y0 - 3.5
+        return 2.8, Y0 - 0.6
     if t < w(6, 0):     # walks in from the bottom of the street
         r = (t - ls(5)) / (w(6, 0) - ls(5))
-        return smooth(1.6, -0.75, r), smooth(Y0 - 3.0, IVY_BALL0[1] - 0.5, r)
+        return smooth(2.8, -0.75, r), smooth(Y0 - 0.6, IVY_BALL0[1] - 0.5, r)
     if t < t_leg0 - 0.3:
         return -0.75, IVY_BALL0[1] - 0.5
     if t >= t_arrive + 0.25:
@@ -387,12 +394,12 @@ S.ball(apple_hand, [0.085, 0.08, 0.085], "e8292f", **IVY_IN)
 S.stroke(move(apple_hand, 0, 0, 0.07), move(apple_hand, 0.02, 0, 0.12), 0.01, "5a3a22", **IVY_IN)
 S.ball(move(apple_hand, 0.045, 0, 0.11), [0.035, 0.012, 0.02], "4fc24a", **IVY_IN)
 
-S.actor("bruno", bruno["feet"], S.track("bruno_face", bruno_face), size=1.0, lean=S.track("bruno_lean", bruno["lean"]), bend=key(0, 0.02, t_bottom + 0.4, 0.02, t_bottom + 0.8, 0.32, ls(8), 0.32, ls(8) + 0.4, 0.12, ls(11), 0.04),
+BRUNO_OBJS.append(S.actor("bruno", bruno["feet"], S.track("bruno_face", bruno_face), size=1.0, lean=S.track("bruno_lean", bruno["lean"]), bend=key(0, 0.02, t_bottom + 0.4, 0.02, t_bottom + 0.8, 0.32, ls(8), 0.32, ls(8) + 0.4, 0.12, ls(11), 0.04),
         stride=S.track("bruno_stride", bruno["stride"]), phase=S.track("bruno_phase", bruno["phase"]), side=side_track(bruno_side),
         left=S.track("bruno_left", bruno["left"]), right=S.track("bruno_right", bruno["right"]),
         look=S.track("bruno_look", sample(lambda t: 0.4 * bruno_side(t))),
         gaze=key(0, 0.1, ls(1), 0.6, w(1, 8), 0.7, t_push, 0.0, t_roll, -0.3, ls(5), 0.2, ls(9), 0.5, ls(11), 0.0, ls(16), 0.2),
-        blink=key(*[v for tt in (1.3, 4.0, 15.2, 24.0, 33.4, 46.0, 52.5) if tt < DUR - 1 for v in [tt - 0.066, 0, tt, 1, tt + 0.095, 0]]))
+        blink=key(*[v for tt in (1.3, 4.0, 15.2, 24.0, 33.4, 46.0, 52.5) if tt < DUR - 1 for v in [tt - 0.066, 0, tt, 1, tt + 0.095, 0]])))
 S.actor("ivy", ivy["feet"], S.track("ivy_face", ivy_face), size=0.94, lean=S.track("ivy_lean", ivy["lean"]), stride=S.track("ivy_stride", ivy["stride"]), phase=S.track("ivy_phase", ivy["phase"]),
         side=side_track(ivy_side), right=S.track("ivy_right", ivy["right"]), left=move(apple_hand, 0.06, 0, -0.04),
         look=S.track("ivy_look", sample(lambda t: 0.4 * ivy_side(t))),
@@ -441,7 +448,8 @@ S.ball(move(flag, z=1.56), 0.045, gold)
 S.tri(move(flag, 0.02, 0, 1.5), move(flag, 0.55, 0, 1.36), move(flag, 0.02, 0, 1.18), "ff3d4f")
 
 # The snail at the summit, with its silver zigzag trail down the hill.
-snail0 = P(1.25, YTOP + 0.75, 0.016)
+SN = (0.45, YTOP + 1.9)
+snail0 = P(SN[0], SN[1], 0.016)
 s = S.track("snail", key(0, snail0, ls(18), snail0, DUR, [snail0[0] + 0.12, snail0[1], snail0[2]], e="linear"))
 
 
@@ -468,9 +476,9 @@ for d in (-1, 1):
     S.ball(move(eye, 0.026, -0.052, 0.006), 0.033, ink)
     S.ball(move(eye, 0.035, -0.076, 0.019), 0.009, white)
 S.bow(sn(0.213, -0.102, 0.173), sn(0.249, -0.129, 0.112), sn(0.298, -0.098, 0.181), 0.009, ink)
-trail = [(1.25, YTOP + 0.75)]
+trail = [SN]
 for i in range(9):
-    trail.append((3.2 if i % 2 == 0 else -3.0, YTOP + 0.4 - 1.25 * (i + 1)))
+    trail.append((3.2 if i % 2 == 0 else -3.0, SN[1] - 0.4 - 1.35 * (i + 1)))
 for a, b in zip(trail, trail[1:]):
     S.stroke(P(a[0], a[1], 0.012), P(b[0], b[1], 0.012), 0.012, "dff4ff", material="glass", **{"from": ls(18)})
 
@@ -496,8 +504,9 @@ for i in range(33):
 PI2 = math.pi / 2
 
 
-def sh(t, beat, *marks, follow=None, **lens):
-    S.shot(snap(t), beat, **travel(*marks, follow=follow, **lens))
+def sh(t, beat, *marks, follow=None, exclude=(), **lens):
+    objs = [o for o in S.items if not any(o is x for x in exclude)]
+    S.shot(snap(t), beat, **travel(*marks, follow=follow, **lens), objs=objs)
 
 
 b0 = P(LANE_B, Y0 + 0.55)
@@ -526,16 +535,16 @@ sh(ls(4) - 0.15, "Seven chalk marks and a cross",
    (le(4) + 0.3, P(LANE_B + 0.4, Y0 - 1.05, 0.4), 1.9, 3.6, 0.6, 0.7))
 # 6. Then Ivy walked by, eating an apple. She enters from the bottom of the street.
 sh(ls(5) - 0.1, "Ivy strolls in with an apple",
-   (ls(5) - 0.1, P(0.2, Y0 - 1.5, 0.9), 3.4, 6.0, 0.35, 0.1),
-   (w(6, 0), P(-0.4, Y0 - 0.2, 0.85), 2.6, 5.0, 0.45, 0.1))
+   (ls(5) - 0.1, P(1.2, Y0 - 0.3, 0.9), 3.4, 5.0, 0.95, 0.1),
+   (w(6, 0), P(-0.4, Y0 - 0.1, 0.85), 2.6, 4.4, 0.85, 0.1))
 # 7. She didn't push straight up. Low view up the steep straight line.
 sh(ls(6), "Ivy looks up the hill, then at the side of the road",
    (ls(6), P(-0.5, Y0 - 0.1, 0.9), 2.2, 4.2, 0.4, 0.06),
    (le(6) + 0.2, P(0.1, Y0 + 0.8, 1.0), 2.8, 5.0, 0.25, 0.1))
 # 8. She pushed sideways... turned... High angle so the diagonal reads.
 sh(ls(7), "First shallow leg across the road and the turn",
-   (ls(7), P(0.6, Y0 + 0.8, 0.4), 4.2, 6.0, 0.15, 0.75),
-   (le(7) + 0.3, P(1.5, Y0 + 2.2, 0.4), 4.6, 6.5, 0.1, 0.8))
+   (ls(7), [0.2, 0.3, -0.1], 3.6, 5.6, 0.15, 0.78),
+   (le(7) + 0.3, [-0.3, 0.3, -0.1], 3.8, 5.8, 0.1, 0.8), follow=iball)
 # 9. Bruno laughed. You're going the wrong way!
 sh(ls(8), "Bruno laughs from the bottom of the hill",
    (ls(8), P(LANE_B - 0.3, Y0 - 0.85, 0.75), 2.0, 3.8, 0.75, 0.08),
@@ -554,8 +563,8 @@ sh(ls(11), "Bruno tries the straight line again",
    (le(11) + 0.4, [-0.3, 0, 0.8], 2.2, 3.8, 1.35, 0.06), follow=bball)
 # 13. The zigzag path was longer, but every step was gentler. Both routes from above the bottom.
 sh(ls(12), "Both routes side by side: red straight line, white zigzag",
-   (ls(12), P(0.3, Y0 + 2.5, 0.5), 5.4, 9.0, 0.0, 0.55),
-   (w(12, 9) + 0.5, P(0.3, Y0 + 3.5, 0.5), 6.0, 10.0, 0.0, 0.62))
+   (ls(12), P(-0.2, Y0 + 2.5, 0.5), 6.6, 10.0, 0.0, 0.58),
+   (w(12, 9) + 0.5, P(-0.2, Y0 + 3.5, 0.5), 7.0, 11.0, 0.0, 0.64))
 # 14. Same height. Less force. More steps. Ivy's easy feet.
 sh(ls(13) - 0.1, "Close on Ivy: small easy steps, a bite of apple",
    (ls(13) - 0.1, [0.0, -0.5, 0.55], 1.7, 3.4, 0.3, 0.05),
@@ -571,24 +580,24 @@ sh(ls(15) - 0.05, "A giant screw twists into a plank",
 # 17. Ivy reached the top first.
 sh(ls(16) - 0.25, "Ivy and her ball arrive at the flag",
    (ls(16) - 0.25, P(1.0, YTOP - 0.2, 0.85), 3.0, 4.0, 0.9, 0.1),
-   (le(16) + 0.3, P(1.0, YTOP, 0.85), 2.7, 3.8, 0.95, 0.1))
+   (le(16) + 0.3, P(1.0, YTOP, 0.85), 2.7, 3.8, 0.95, 0.1), exclude=BRUNO_OBJS)
 # 18. Bruno, eventually, second.
 sh(ls(17), "Bruno staggers in, second",
    (ls(17), P(-0.4, YTOP - 1.0, 0.85), 3.2, 4.6, 0.9, 0.1),
    (le(17) + 0.5, P(0.0, YTOP - 0.2, 0.85), 3.4, 4.6, 0.95, 0.1))
 # 19. And waiting for them up there... was a snail. Reveal at ground level.
 sh(ls(18), "Both look down: the snail was there first",
-   (ls(18), P(0.5, YTOP + 0.2, 0.9), 3.4, 6.0, 0.45, 0.12),
-   (w(18, 8), P(1.1, YTOP + 0.7, 0.3), 1.4, 2.6, 0.35, 0.12),
-   (le(18) + 0.2, [snail0[0] + 0.05, snail0[1], snail0[2] + 0.22], 1.1, 1.9, 0.3, 0.1))
+   (ls(18), P(0.5, YTOP + 0.4, 0.9), 3.4, 4.4, 1.0, 0.12),
+   (w(18, 8) - 0.1, P(0.45, YTOP + 1.5, 0.35), 1.6, 2.4, 0.5, 0.22),
+   (le(18) + 0.2, [snail0[0] + 0.05, snail0[1], snail0[2] + 0.22], 1.1, 1.5, 0.4, 0.16))
 # 20. It took the zigzag route. Overhead of the silver trail.
 sh(ls(19), "Silver zigzag trail down the whole hill",
    (ls(19), P(0.2, YTOP - 4.0, 0), 6.4, 11.0, 0.0, 1.3),
    (w(19, 5) - 0.1, P(0.2, YTOP - 3.0, 0), 6.0, 10.0, 0.0, 1.32))
 # 21. Last Tuesday. Hold on the three of them.
 sh(w(19, 5) - 0.05, "Final tableau: Bruno caught out, Ivy winks, snail smug",
-   (w(19, 5) - 0.05, P(0.4, YTOP + 0.15, 0.75), 3.2, 4.4, 1.0, 0.1),
-   (DUR - 0.05, P(0.45, YTOP + 0.2, 0.7), 2.9, 4.2, 1.02, 0.11))
+   (w(19, 5) - 0.05, P(0.3, YTOP + 0.6, 0.75), 3.4, 4.8, 1.0, 0.12),
+   (DUR - 0.05, P(0.35, YTOP + 0.7, 0.7), 3.1, 4.6, 1.02, 0.13))
 
 S.mark(t_push, w(2, 3), t_half, t_roll, t_bottom, w(4, 0), w(4, 3), w(5, 4), t_leg0, t_turn1,
        w(8, 1), w(10, 2), w(10, 3), w(10, 4), ls(15) + 0.6, t_arrive, bz_end, w(18, 8), w(19, 5))
